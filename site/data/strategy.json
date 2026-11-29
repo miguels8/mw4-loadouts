@@ -394,5 +394,17 @@
   "model": "opencode-go pool (ask_opencode_go.py default)",
   "at": "2026-11-17T15:47:00Z",
   "attempts": 1
+ },
+ "finn-lmg-versatile-0d8f07": {
+  "text": "Use this LMG build for most fights since it's quiet and easy to handle. It unlocks at player level 4. Its Apex mode raises the fire rate but risks overheating.",
+  "model": "opencode-go pool (ask_opencode_go.py default)",
+  "at": "2026-11-29T18:47:00Z",
+  "attempts": 1
+ },
+ "type-73-versatile-c95f29": {
+  "text": "It's a fast-firing LMG, so hold down the trigger and spray. Its Apex swaps to a small top-mounted magazine of explosive rounds. That mode kicks much harder, so expect heavy recoil.",
+  "model": "opencode-go pool (ask_opencode_go.py default)",
+  "at": "2026-11-29T18:47:00Z",
+  "attempts": 1
  }
 }
