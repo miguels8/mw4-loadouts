@@ -1,6 +1,353 @@
 {
  "history": [
   {
+   "date": "2026-11-29",
+   "changes": [
+    {
+     "gun": "M4",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-13",
+     "new": "2026-11-19",
+     "kind": "patch",
+     "source_date": "2026-11-19"
+    },
+    {
+     "gun": "Han 86",
+     "build": "main",
+     "source_date": "2026-11-07",
+     "slot": "Barrel",
+     "old": "HAN 86 Silenced 413mm (Lv 55)",
+     "new": null,
+     "kind": "part"
+    },
+    {
+     "gun": "Han 86",
+     "build": "main",
+     "source_date": "2026-11-07",
+     "slot": "Ammunition",
+     "old": "5.56 NATO Overpressured (Lv 59)",
+     "new": null,
+     "kind": "part"
+    },
+    {
+     "gun": "Han 86",
+     "build": "main",
+     "source_date": "2026-11-07",
+     "slot": "Underbarrel",
+     "old": "FSS Tac90 Grip (Lv 54)",
+     "new": null,
+     "kind": "part"
+    },
+    {
+     "gun": "Han 86",
+     "build": "main",
+     "source_date": "2026-11-07",
+     "slot": "Muzzle",
+     "old": null,
+     "new": "XRK Mil-Tac Suppressor (Lv 44)",
+     "kind": "part"
+    },
+    {
+     "gun": "Han 86",
+     "build": "main",
+     "source_date": "2026-11-07",
+     "slot": "Laser",
+     "old": null,
+     "new": "Schlager Visiv-5 (Lv 46)",
+     "kind": "part"
+    },
+    {
+     "gun": "Han 86",
+     "build": "main",
+     "source_date": "2026-11-07",
+     "slot": "Magazine",
+     "old": null,
+     "new": "45 Round Mag (Lv 51)",
+     "kind": "part"
+    },
+    {
+     "gun": "Han 86",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "Apex Attachment",
+     "kind": "variant-added",
+     "source_date": "2026-11-21",
+     "sites": [
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "Hyeon Burst",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "Apex Attachment",
+     "kind": "variant-added",
+     "source_date": "2026-11-24",
+     "sites": [
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "Hyeon Burst",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-13",
+     "new": "2026-11-19",
+     "kind": "patch",
+     "source_date": "2026-11-19"
+    },
+    {
+     "gun": "Patriot XMR",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-13",
+     "new": "2026-11-19",
+     "kind": "patch",
+     "source_date": "2026-11-19"
+    },
+    {
+     "gun": "Kastov 762",
+     "build": null,
+     "slot": null,
+     "old": "Close Range",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-13",
+     "sites": [
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "Kastov 762",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-13",
+     "new": "2026-11-19",
+     "kind": "patch",
+     "source_date": "2026-11-19"
+    },
+    {
+     "gun": "Oden",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-13",
+     "new": "2026-11-19",
+     "kind": "patch",
+     "source_date": "2026-11-19"
+    },
+    {
+     "gun": "Cronen Squall",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-13",
+     "new": "2026-11-19",
+     "kind": "patch",
+     "source_date": "2026-11-19"
+    },
+    {
+     "gun": "ISO Nightshade",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-13",
+     "new": "2026-11-19",
+     "kind": "patch",
+     "source_date": "2026-11-19"
+    },
+    {
+     "gun": "PPSh-41",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-13",
+     "new": "2026-11-19",
+     "kind": "patch",
+     "source_date": "2026-11-19"
+    },
+    {
+     "gun": "X-58 Nyx",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-13",
+     "new": "2026-11-19",
+     "kind": "patch",
+     "source_date": "2026-11-19"
+    },
+    {
+     "gun": "CSG-35",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-13",
+     "new": "2026-11-19",
+     "kind": "patch",
+     "source_date": "2026-11-19"
+    },
+    {
+     "gun": "Rezi 12",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-13",
+     "new": "2026-11-19",
+     "kind": "patch",
+     "source_date": "2026-11-19"
+    },
+    {
+     "gun": "FiNN LMG",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "Versatile",
+     "kind": "variant-added",
+     "source_date": "2026-11-24",
+     "sites": [
+      "Infil",
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "FiNN LMG",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-14",
+     "sites": [
+      "Infil"
+     ]
+    },
+    {
+     "gun": "FiNN LMG",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-13",
+     "new": "2026-11-19",
+     "kind": "patch",
+     "source_date": "2026-11-19"
+    },
+    {
+     "gun": "Type 73",
+     "build": "main",
+     "source_date": "2026-11-21",
+     "slot": "Muzzle",
+     "old": "Ivanov QR600",
+     "new": "Gauge-12 Mono",
+     "kind": "part"
+    },
+    {
+     "gun": "Type 73",
+     "build": "main",
+     "source_date": "2026-11-21",
+     "slot": "Optic",
+     "old": "ZLR Type C",
+     "new": "SZ SRE-7",
+     "kind": "part"
+    },
+    {
+     "gun": "Type 73",
+     "build": "main",
+     "source_date": "2026-11-21",
+     "slot": "Apex",
+     "old": "off",
+     "new": "on",
+     "kind": "apex"
+    },
+    {
+     "gun": "Type 73",
+     "build": "close",
+     "source_date": "2026-11-20",
+     "slot": "Muzzle",
+     "old": "Ivanov QR600",
+     "new": "Gauge-12 Mono",
+     "kind": "part"
+    },
+    {
+     "gun": "Type 73",
+     "build": "close",
+     "source_date": "2026-11-20",
+     "slot": "Optic",
+     "old": "ZLR Type C",
+     "new": "SZ SRE-7",
+     "kind": "part"
+    },
+    {
+     "gun": "Type 73",
+     "build": "close",
+     "source_date": "2026-11-20",
+     "slot": "Rear Grip",
+     "old": "Assault-L9 Wood Grip (Lv 51)",
+     "new": null,
+     "kind": "part"
+    },
+    {
+     "gun": "Type 73",
+     "build": "close",
+     "source_date": "2026-11-20",
+     "slot": "Laser",
+     "old": null,
+     "new": "Schlager Visiv-5 (Lv 27)",
+     "kind": "part"
+    },
+    {
+     "gun": "Type 73",
+     "build": "close",
+     "source_date": "2026-11-20",
+     "slot": "Apex",
+     "old": "off",
+     "new": "on",
+     "kind": "apex"
+    },
+    {
+     "gun": "Type 73",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "Versatile",
+     "kind": "variant-added",
+     "source_date": "2026-11-24",
+     "sites": [
+      "Infil",
+      "CODMunity",
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "Type 73",
+     "build": null,
+     "slot": null,
+     "old": "Apex Attachment",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-14",
+     "sites": [
+      "Infil",
+      "CODMunity",
+      "CODMunity",
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "Type 73",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-06",
+     "new": "2026-11-19",
+     "kind": "patch",
+     "source_date": "2026-11-19"
+    },
+    {
+     "gun": "Mosin-Nagant",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-13",
+     "new": "2026-11-19",
+     "kind": "patch",
+     "source_date": "2026-11-19"
+    }
+   ]
+  },
+  {
    "date": "2026-11-16",
    "changes": [
     {

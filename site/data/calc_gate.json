@@ -107,30 +107,34 @@
   "of": 5,
   "calc": [
    [
+    "Laser",
+    "Schlager Visiv-5"
+   ],
+   [
     "Barrel",
-    "Hanbit Lightning-7 465mm"
+    "Hanbit Combat-S 264mm"
    ],
    [
-    "Muzzle",
-    "FSS IS300"
-   ],
-   [
-    "Stock",
-    "XRK Firewrath Stock"
+    "Underbarrel",
+    "GW Domi-9"
    ],
    [
     "Rear Grip",
     "FTAC Griplord 80"
    ],
    [
-    "Underbarrel",
-    "FSS Tac90 Grip"
+    "Stock",
+    "Meiko L9P-Fold"
    ]
   ],
   "pro": [
    [
-    "Barrel",
-    "HAN 86 Silenced 413mm"
+    "Muzzle",
+    "XRK Mil-Tac Suppressor"
+   ],
+   [
+    "Laser",
+    "Schlager Visiv-5"
    ],
    [
     "Optic",
@@ -141,15 +145,11 @@
     "FTAC Griplord 80"
    ],
    [
-    "Ammunition",
-    "5.56 NATO Overpressured"
-   ],
-   [
-    "Underbarrel",
-    "FSS Tac90 Grip"
+    "Magazine",
+    "45 Round Mag"
    ]
   ],
-  "profile": "range",
+  "profile": "close",
   "reason": "2 of 5 slots match the CODMunity build"
  },
  "hyeon-burst": {
@@ -919,7 +919,7 @@
  },
  "type-73": {
   "pass": false,
-  "matched": 2,
+  "matched": 3,
   "of": 5,
   "calc": [
    [
@@ -946,7 +946,7 @@
   "pro": [
    [
     "Muzzle",
-    "Ivanov QR600"
+    "Gauge-12 Mono"
    ],
    [
     "Laser",
@@ -954,7 +954,7 @@
    ],
    [
     "Optic",
-    "ZLR Type C"
+    "SZ SRE-7"
    ],
    [
     "Rear Grip",
@@ -966,7 +966,7 @@
    ]
   ],
   "profile": "range",
-  "reason": "2 of 5 slots match the CODMunity build"
+  "reason": "3 of 5 slots match the CODMunity build"
  },
  "apoc-338": {
   "pass": false,
