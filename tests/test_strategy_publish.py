@@ -74,6 +74,36 @@ class PublishThroughAPullRequest(unittest.TestCase):
         self.assertEqual(S.publish("/clone", NOW, sh), 1)
         self.assertIn("checkout -q main", sh.text())
 
+    def test_a_timeout_or_a_missing_program_is_a_failed_step_not_an_exception(self):
+        """Review r1 F6: exceptions used to skip the cleanup that puts the clone back on main."""
+        import subprocess
+        with mock.patch.object(S.subprocess, "run", side_effect=subprocess.TimeoutExpired("git", 1)):
+            code, out = S._sh(["git", "status"])
+        self.assertNotEqual(code, 0)
+        self.assertIn("timed out", out)
+        code, out = S._sh(["/nonexistent/program-for-test"])
+        self.assertNotEqual(code, 0)
+
+    def test_notes_stranded_by_a_failed_commit_are_published_by_the_next_run(self):
+        """Review r1 F5: a failed add or commit left strategy.json changed on main and the next run said 'nothing new'."""
+        calls = []
+
+        def sh(argv):
+            calls.append(list(argv))
+            joined = " ".join(argv)
+            if "status --porcelain" in joined:
+                return 0, " M site/data/strategy.json"
+            if "pr create" in joined:
+                return 0, "https://github.com/miguels8/mw4-loadouts/pull/98"
+            return 0, ""
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(S.C, "STATE_DIR", os.path.join(d, "state")):
+            os.makedirs(os.path.join(d, "site", "data"))
+            code = S.main(["--repo", d], now=NOW, runner=lambda p: (0, "x"), sh=sh)
+        text = "\n".join(" ".join(c) for c in calls)
+        self.assertEqual(code, 0)
+        self.assertIn("pr create", text)
+        self.assertNotRegex(text, r"push[^\n]*\bmain\b")
+
     def test_main_publishes_through_the_pull_request_when_notes_changed(self):
         sh = Recorder()
         with tempfile.TemporaryDirectory() as d, mock.patch.object(S.C, "STATE_DIR", os.path.join(d, "state")):

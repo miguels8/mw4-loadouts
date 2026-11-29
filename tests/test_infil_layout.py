@@ -53,6 +53,28 @@ class NewInfilLayout(unittest.TestCase):
         self.assertIsNone(i["endgame"]["complete_level"])
         self.assertIsNone(i["early"])
 
+    def test_one_known_level_does_not_make_up_a_completion_level(self):
+        """Review r1 F2: with no completion chip, completion is known only when every part's level is known."""
+        L = lines("infil-20261129-csg-35-no-levels.html")
+        i = L.index("EXP Forage-Hvy")
+        L = L[:i] + ["Weapon Lvl 2"] + L[i:]
+        g = P.parse_infil(L)["endgame"]
+        self.assertEqual(g["parts"][0][2], 2)
+        self.assertIsNone(g["complete_level"])
+
+    def test_early_heading_renamed_again_is_unreadable_not_an_absence(self):
+        """Review r1 F3: the 'Early game' chip says an early build exists; its heading no longer matching must not pass as
+        'no early build' (that would remove the old early build without a failure)."""
+        with open(os.path.join(FIX, "infil-20261129-m4.html"), encoding="utf-8") as f:
+            renamed = f.read().replace("Multiplayer early-game build", "MP starter build")
+        self.assertFalse(P.parse_infil(P.html_lines(renamed))["valid"])
+
+    def test_endgame_section_that_is_empty_is_unreadable(self):
+        L = lines("infil-20261129-oden-no-early.html")
+        h = L.index("Multiplayer endgame build")
+        c = L.index("Copy build", h)
+        self.assertFalse(P.parse_infil(L[:h + 1] + L[c:])["valid"])
+
     def test_old_layout_still_parses(self):
         i = P.parse_infil(lines("infil-live-m4.html"))
         self.assertTrue(i["valid"])

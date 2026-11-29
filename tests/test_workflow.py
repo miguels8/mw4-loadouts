@@ -30,7 +30,7 @@ def steps(text):
         for ln in lines:
             m = re.match(r"^(?:- |  )(name|id|uses|if|continue-on-error): ?(.*)$", ln)
             if m and not in_run:
-                k, v = m.group(1).replace("-", "_"), m.group(2).strip()
+                k, v = m.group(1).replace("-", "_"), m.group(2).split("   #")[0].strip()   # a trailing YAML comment is not the value
                 s[k] = (v == "true") if k == "continue_on_error" else v
             elif re.match(r"^  run: ?[|>]?\s*$", ln) or re.match(r"^  run: \S", ln):
                 in_run = True
@@ -64,7 +64,7 @@ class DeployDoesNotDependOnPushingToMain(unittest.TestCase):
     def test_every_step_that_writes_to_the_repo_comes_after_the_deploy_or_cannot_block_it(self):
         dep = index(self.ss, lambda s: (s["uses"] or "").startswith("actions/deploy-pages"))
         for i, s in enumerate(self.ss):
-            if re.search(r"git push|gh pr (create|merge)", s["run"]) and "heartbeat" not in s["run"]:
+            if re.search(r"git push|gh pr (create|merge)|heartbeat\.py", s["run"]):
                 self.assertTrue(i > dep or s["continue_on_error"],
                                 f"step {s['name']!r} runs before the deploy and can stop it")
 
@@ -109,6 +109,14 @@ class DeployDoesNotDependOnPushingToMain(unittest.TestCase):
 
     def test_heartbeat_step_is_kept(self):
         self.assertIsNotNone(index(self.ss, lambda s: "heartbeat.py" in s["run"]))
+
+    def test_a_failed_heartbeat_cannot_stop_the_deploy_but_still_fails_the_run(self):
+        """Review r1 F1: the heartbeat pushes to the status branch before the deploy; its failure used to skip the deploy."""
+        i = index(self.ss, lambda s: "heartbeat.py" in s["run"])
+        self.assertTrue(self.ss[i]["continue_on_error"])
+        self.assertEqual(self.ss[i]["id"], "heartbeat")
+        s = self.ss[index(self.ss, lambda s: "Fail loudly" in (s["name"] or ""))]
+        self.assertIn("steps.heartbeat.outcome == 'failure'", s["if"])
 
 
 if __name__ == "__main__":

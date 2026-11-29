@@ -50,7 +50,9 @@ jobs:
         if: github.event_name != 'push' && steps.refresh.outputs.changed == 'true'
         run: node --test tests/*.test.mjs
       - name: Heartbeat to the status branch (no Pages deploy)
+        id: heartbeat
         if: always() && github.event_name != 'push'
+        continue-on-error: true   # a status-branch push that fails must not stop the deploy; the last step still fails the run
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         # scripts/heartbeat.py runs every git call in a fresh empty directory: this repo's checkout already holds an
@@ -89,8 +91,8 @@ jobs:
           URL=$(gh pr create --base main --head "$BRANCH" --title "data: refresh $(date -u '+%F %H:%M') UTC" \
             --body "Automatic data refresh from run ${GITHUB_RUN_ID}. The refreshed data passed the app logic tests and is already live on the site.")
           gh pr merge "$URL" --squash --delete-branch
-      - name: Fail loudly when a source could not be read or the data pull request failed
-        if: always() && (steps.refresh.outcome == 'failure' || steps.datacheck.outcome == 'failure' || steps.datapr.outcome == 'failure')
+      - name: Fail loudly when a source could not be read, the data check, the heartbeat or the data pull request failed
+        if: always() && (steps.refresh.outcome == 'failure' || steps.datacheck.outcome == 'failure' || steps.heartbeat.outcome == 'failure' || steps.datapr.outcome == 'failure')
         run: |
-          echo "::error::refresh, data check or data pull request failed: see site/data/status.json (failed list) and this run's steps. The site shows the data as stale."
+          echo "::error::refresh, data check, heartbeat or data pull request failed: see site/data/status.json (failed list) and this run's steps. The site may show the data as stale."
           exit 1

@@ -96,6 +96,27 @@ class ReplayOfTheTenDayIncident(unittest.TestCase):
             self.assertEqual(len(calls), 2)
             self.assertIn("back to normal", calls[1][1])
 
+    def test_source_recovery_does_not_clear_an_alarm_while_the_site_is_still_stale(self):
+        """Review r1 F4: a failed source used to skip the copy checks, so recovery posted 'back to normal' with the site still old."""
+        with tempfile.TemporaryDirectory() as d:
+            calls = []
+
+            def at(h):
+                return dt.datetime.fromisoformat(NOW.replace("Z", "+00:00")) + dt.timedelta(hours=h)
+
+            def iso(t):
+                return t.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+            def fetch_for(t, failed):
+                status = {"failed": failed, "data_hash": "NEW", "checked_at": iso(t)}
+                return lambda url: status if "/status/" in url else (STUCK_SITE if "github.io" in url else dict(status))
+            for h, failed in ((0, ["m4:infil"]), (3, ["m4:infil"]), (4, [])):
+                A.main(["--state", os.path.join(d, "alarm.json")], now=iso(at(h)), fetch=fetch_for(at(h), failed),
+                       run=lambda cmd, text: calls.append((cmd, text)) or 0)
+            self.assertEqual(len(calls), 1, "one post for the failed source; recovery must not say back to normal")
+            self.assertIn("m4:infil", calls[0][1])
+            self.assertNotIn("back to normal", " ".join(t for _, t in calls))
+
     def test_a_stale_heartbeat_still_posts_to_alerts(self):
         with tempfile.TemporaryDirectory() as d:
             calls = []

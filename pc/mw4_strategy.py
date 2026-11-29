@@ -88,16 +88,18 @@ def _runner(prompt):
     return p.returncode, p.stdout.strip()
 
 
-def _git(repo, *args):
-    return subprocess.run(["git", "-C", repo, *args], capture_output=True, text=True, check=False)
-
-
 def _sh(argv):
-    """(exit code, stdout or stderr) of one command. gh lives in ~/.local/bin, which a systemd user unit's PATH may lack."""
+    """(exit code, stdout or stderr) of one command. gh lives in ~/.local/bin, which a systemd user unit's PATH may lack.
+    A timeout or a missing program is a failed step (124 / 127), never an exception: the cleanup after it must still run."""
     argv = list(argv)
     if argv[0] == "gh":
         argv[0] = shutil.which("gh", path=os.environ.get("PATH", "") + ":" + os.path.expanduser("~/.local/bin")) or "gh"
-    p = subprocess.run(argv, capture_output=True, text=True, check=False, timeout=120)
+    try:
+        p = subprocess.run(argv, capture_output=True, text=True, check=False, timeout=120)
+    except subprocess.TimeoutExpired:
+        return 124, f"{argv[0]} timed out after 120 s"
+    except OSError as e:
+        return 127, f"{argv[0]} could not run: {e}"
     return p.returncode, (p.stdout if p.returncode == 0 else p.stderr or p.stdout).strip()
 
 
@@ -139,12 +141,19 @@ def main(argv=None, now=None, runner=None, sh=None):
     ap.add_argument("--no-push", action="store_true")
     a = ap.parse_args(argv)
     now = now or C.utc_now()
+    run_sh = sh or _sh
     if not a.dry_run and runner is None:
-        _git(a.repo, "checkout", "-q", "main")   # a failed earlier run must not leave the clone on a data branch
-        pull = _git(a.repo, "pull", "--ff-only", "--quiet")
-        if pull.returncode != 0:
-            print("git pull failed: " + pull.stderr.strip(), file=sys.stderr)
+        run_sh(["git", "-C", a.repo, "checkout", "-q", "main"])   # a failed earlier run must not leave the clone on a data branch
+        code, out = run_sh(["git", "-C", a.repo, "pull", "--ff-only", "--quiet"])
+        if code != 0:
+            print("git pull failed: " + out, file=sys.stderr)
             return 1
+    if not a.dry_run and not a.no_push and (runner is None or sh is not None):
+        # notes a failed add or commit left changed on main are published first, whatever pending() says
+        code, out = run_sh(["git", "-C", a.repo, "status", "--porcelain", "--", "site/data/strategy.json"])
+        if code == 0 and out.strip():
+            print("publishing notes left over from a failed run")
+            return publish(a.repo, now, run_sh)
     weapons = C.read_json(os.path.join(a.repo, "site", "data", "weapons.json"), {"guns": []})
     path = os.path.join(a.repo, "site", "data", "strategy.json")
     strat = C.read_json(path, {})
@@ -170,7 +179,7 @@ def main(argv=None, now=None, runner=None, sh=None):
     C.write_json(path, res["strategy"])
     if a.no_push or (runner is not None and sh is None):
         return 0
-    return publish(a.repo, now, sh or _sh)
+    return publish(a.repo, now, run_sh)
 
 
 if __name__ == "__main__":

@@ -103,12 +103,15 @@ def main(argv=None, now=None, fetch=None, run=None):
     status = status if isinstance(status, dict) else None
     bad, reason = assess(status, now)
     last = (status or {}).get("checked_at") or (status or {}).get("checked") or "unknown"
-    drift, site_bad = None, False   # the copy-drift timers; only checked when the heartbeat itself looks fine and a real fetch is in play
-    if not bad and not a.force and not a.status_file:
+    drift, banner = None, True   # the copy-drift timers run whenever the heartbeat has a hash, so a failed source cannot hide a stale copy
+    if not a.force and not a.status_file:
         get = fetch or C.fetch_status
         drift = C.read_json(a.state, {}).get("drift") or {}
-        bad, reason, drift = assess_sites(status, {n: get(u) for n, u in SITE_COPIES.items()}, now, drift)
-        site_bad = bad
+        site_bad, site_reason, new_drift = assess_sites(status, {n: get(u) for n, u in SITE_COPIES.items()}, now, drift)
+        drift = new_drift if (status or {}).get("data_hash") else drift   # an unreadable heartbeat keeps the timers running
+        banner = not (site_bad and not bad)   # the app's red banner shows the heartbeat's problems, not a deploy gap
+        if site_bad:
+            bad, reason = True, "; ".join(x for x in (reason, site_reason) if x)
     if a.force:
         text = "TEST: " + f"MW4 Loadouts: {reason or 'forced alarm test, data is fine'} (last check {last}). Site shows a red banner."
         print(text)
@@ -116,7 +119,7 @@ def main(argv=None, now=None, fetch=None, run=None):
             return 0
         return run(["python3", TG_ROUTE, "alerts", text], text)
     state = C.read_json(a.state, {})
-    post, text, new_state = decide(state, bad, reason, now, last, banner=not site_bad)
+    post, text, new_state = decide(state, bad, reason, now, last, banner=banner)
     if drift is not None:
         new_state = {**new_state, "drift": drift}
     print(text if post else f"no post (bad={bad}, reason={reason})")

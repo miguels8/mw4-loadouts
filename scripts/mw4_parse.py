@@ -213,8 +213,9 @@ def _infil_build(L, kind):
     """One Infil build block (INFIL_EARLY / INFIL_END): ({complete_level, parts} | None, broken)."""
     headings, labels = kind
     h = _first(L, headings)
+    chip = _first(L, labels, L.index("Builds") if "Builds" in L else 0)   # the chip row above the builds lists each build that exists
     if h is None:
-        return None, False
+        return None, chip is not None   # a chip with no readable heading is an unreadable page, not "no such build"
     i = h + 1
     parts = []
     while i + 3 < len(L) and L[i] != "Copy build":
@@ -229,15 +230,16 @@ def _infil_build(L, kind):
         else:
             i += 1
     complete = None
-    j = _first(L, labels, L.index("Builds") if "Builds" in L else 0)
-    if j is not None:
-        j += 1
+    if chip is not None:
+        j = chip + 1
         if j < len(L) and L[j].startswith("Weapon Lvl ") and L[j][11:].isdigit():
             complete = int(L[j][11:])
     if not parts:
         return None, True   # heading present but nothing parses
     known = [p[2] for p in parts if p[2] is not None]
-    return {"complete_level": complete if complete is not None else max(known, default=None), "parts": parts}, False
+    if complete is None and len(known) == len(parts):
+        complete = max(known)   # no chip: the last part's level, but never a guess while any part's level is unknown
+    return {"complete_level": complete, "parts": parts}, False
 
 
 def _infil_history(L):
@@ -278,11 +280,11 @@ def parse_infil(L):
         b = L[L.index("Unlocks") - 1]
         out["blurb"] = b if " " in b and len(b) > 25 else None
     out["patch_history"] = _infil_history(L)
-    out["endgame"], _ = _infil_build(L, INFIL_END)
+    out["endgame"], broken_end = _infil_build(L, INFIL_END)
     early, broken = _infil_build(L, INFIL_EARLY)
     out["early"] = early
-    if broken:
-        out["valid"] = False   # the heading is there but its build no longer parses: unreadable, not "no early build"
+    if broken or broken_end:
+        out["valid"] = False   # a build's heading is missing or its parts no longer parse: unreadable, not "no such build"
     return out
 
 
