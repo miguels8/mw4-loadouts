@@ -13,7 +13,7 @@
 # Backup of the state before this job: git tag pre-refresh-unstick on origin, and proof/mw4-refresh-unstick/actions-permissions-before.json.
 set -euo pipefail
 REPO=miguels8/mw4-loadouts
-MERGE_SHA="__MERGE_SHA__"   # the job's squash-merge commit on main (filled in by the install step)
+MERGE_SHA="12b954831f9c3d73206406e26d6eb78214583206"   # the job's squash-merge commit on main (PR 15)
 
 case "$MERGE_SHA" in *__*) echo "UNDO not filled in: MERGE_SHA unset" >&2; exit 2;; esac
 

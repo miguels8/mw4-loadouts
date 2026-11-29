@@ -1,0 +1,11 @@
+GREEN receipt (final): full suites on the reviewed head 571b5b3894a35d93f782a9d802e27e34f685028a (through offline.sh --heavy, memory-capped scope)
+python3 -I -m unittest discover -s tests
+Ran 222 tests in 20.088s
+OK
+node --test tests/*.test.mjs (real Chromium)
+ℹ tests 95
+ℹ pass 95
+ℹ fail 0
+ℹ skipped 0
+CI on the PR head: https://github.com/miguels8/mw4-loadouts/actions/runs/46292231757 success
+fold_red_check.py: FOLD-RED OK 9 variant(s) replayed (each fails on 53a324e by assertion, passes on 571b5b3)

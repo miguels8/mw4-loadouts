@@ -1,0 +1,8 @@
+installed from 12b9548; backup of earlier units: /home/miguel/.local/state/mw4-loadouts/backup-20261129T175949Z
+NEXT                         LEFT LAST                              PASSED UNIT                  ACTIVATES
+Sun 2026-11-29 12:00:03 CST   13s Sun 2026-11-29 11:00:37 CST    59min ago mw4-stale-alarm.timer mw4-stale-alarm.service
+Sun 2026-11-29 12:00:37 CST   47s Sun 2026-11-29 11:30:27 CST    29min ago mw4-kick.timer        mw4-kick.service
+Sun 2026-11-29 12:47:00 CST 47min Sun 2026-11-29 09:47:00 CST 2h 12min ago mw4-strategy.timer    mw4-strategy.service
+Mon 2026-11-30 10:05:00 CST   22h Sun 2026-11-29 10:05:00 CST 1h 54min ago mw4-review.timer      mw4-review.service
+
+4 timers listed.
