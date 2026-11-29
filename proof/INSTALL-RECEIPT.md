@@ -66,3 +66,18 @@ Target: GitHub (workflow, Pages) and one new MiguelPC user timer (`mw4-kick`, no
 | Test of the install | the kick fired on its own at 11:30:56 CST ("kick: last check is 9 h old", `kicked refresh-and-deploy`), starting run 44137830095 (attempt 1 failed in a flaky Chromium test before any refresh, attempt 2 passed): refresh success, heartbeat step success (the step that failed in run 44126897076), Pages deployed with the 7 h threshold; `status.json` on the status branch checked_at 2026-11-17T17:52:10Z, second commit on top of the old history. Evidence: `proof/refresh-fix/live/` |
 | Live check | https://miguels8.github.io/mw4-loadouts/engine.js serves `hours > 7`; kick dry run "no kick: data is fresh"; alarm dry run "no post (bad=False)" |
 | UNDO | `UNDO-refresh-fix.sh` (removes the kick timer, opens a revert PR of e7f0fca; never resets or deletes the clone); `UNDO-build-variants.sh` now also removes the kick timer and works on a squash commit. Not run |
+
+
+## Install: refresh unstick (job mw4-refresh-unstick-20261129, 2026-11-29 CT)
+
+Targets: GitHub (workflow, Pages, one repository setting) and the MiguelPC timer clone. No root, no sudo, no new credential (the existing `gh` login).
+
+| Step | Result |
+| --- | --- |
+| Backup before change | git tag `pre-refresh-unstick` = ab32a15 (main before the job), pushed; Actions setting before the change saved in `proof/mw4-refresh-unstick/actions-permissions-before.json` (`can_approve_pull_request_reviews: false`); `pc/install.sh` copied the earlier unit files to `~/.local/state/mw4-loadouts/backup-20261129T175949Z` |
+| Reviewed PR | https://github.com/miguels8/mw4-loadouts/pull/15 squash-merged as 12b9548 on head 571b5b3 after 2 rounds (gpt-6.1-sol, risky tier): r1 7/10 NO-GO-pending (F2, F3, F4, F6 confirmed REAL by a second model; F1, F5 filed as pre-existing), all six folded test-first (RED `proof/mw4-refresh-unstick/RED-review-r1.txt`, nine Fold-RED variants), r2 GO 9.5/10 (`REVIEW-effective-verdict.md`) |
+| Setting | "Allow GitHub Actions to create and approve pull requests" turned on (`PUT repos/miguels8/mw4-loadouts/actions/permissions/workflow`, `can_approve_pull_request_reviews: true`). Branch protection on `main` untouched (enforce_admins on, PR required, 0 reviews): read back after the install |
+| PC install | `pc/install.sh` from clone commit 12b9548 at 11:59 CST: the clone fast-forwarded, the four timers re-enabled, units unchanged (`proof/mw4-refresh-unstick/live/pc-install-output.txt`). The alarm and strategy scripts run from that clone |
+| Test of the install | `refresh-and-deploy` run 46292650199 (workflow_dispatch on 12b9548) success: refresh ok with 0 failed sources, refreshed data tested (95 Node tests), heartbeat ok, Pages deployed, **bot pull request https://github.com/miguels8/mw4-loadouts/pull/16 opened and merged by github-actions** (`proof/mw4-refresh-unstick/live/run-46292650199.json`) |
+| Live check | https://miguels8.github.io/mw4-loadouts/data/status.json: `checked_at` 2026-11-29T18:07:22Z, `failed: []`, 30 guns, 78 variants, `data_hash` 245e2f8f...; `main` and the status-branch heartbeat carry the same hash (`proof/mw4-refresh-unstick/live/`). Alarm dry run on live data: healthy state posts nothing, a state left bad says "back to normal"; the next hourly run posts that once to #alerts |
+| UNDO | `UNDO-refresh-unstick.sh` (turns the Actions setting off, opens a revert PR of 12b9548; never touches branch protection, never resets the clone). Not run |
