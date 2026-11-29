@@ -197,27 +197,49 @@ def parse_codmunity(L):
             "stats": stats, "patch_dates": _patch_dates(L)}
 
 
-def _infil_build(L, heading, label):
-    """One Infil build block ('Early game build' / 'Endgame build'): ({complete_level, parts} | None, broken)."""
-    if heading not in L:
-        return None, False
-    i = L.index(heading) + 1
+# Infil's build headings and the level-chip labels above them. It renamed them on 2026-11-29 ("Multiplayer early-game
+# build", "Multiplayer endgame build", plus a Warzone build we do not read); the old names stay so saved pages and a
+# rollback of the site keep parsing. A heading that matches neither stays "unreadable", never "no early build".
+INFIL_EARLY = (("Early game build", "Multiplayer early-game build"), ("Early game",))
+INFIL_END = (("Endgame build", "Multiplayer endgame build"), ("Endgame", "Multiplayer"))
+
+
+def _first(L, names, start=0):
+    """Index of the first line equal to one of names at or after start, else None."""
+    return next((i for i in range(start, len(L)) if L[i] in names), None)
+
+
+def _infil_build(L, kind):
+    """One Infil build block (INFIL_EARLY / INFIL_END): ({complete_level, parts} | None, broken)."""
+    headings, labels = kind
+    h = _first(L, headings)
+    chip = _first(L, labels, L.index("Builds") if "Builds" in L else 0)   # the chip row above the builds lists each build that exists
+    if h is None:
+        return None, chip is not None   # a chip with no readable heading is an unreadable page, not "no such build"
+    i = h + 1
     parts = []
     while i + 3 < len(L) and L[i] != "Copy build":
         if L[i].isdigit() and L[i + 2].startswith("Weapon Lvl "):
             slot = INFIL_SLOTS.get(L[i + 1], L[i + 1])
             parts.append([slot, L[i + 3], int(L[i + 2][11:])])
             i += 4
+        elif L[i].isdigit() and (L[i + 3].isdigit() or L[i + 3] == "Copy build"):
+            # Infil leaves a part's level out when its sources disagree: still a part, level not published
+            parts.append([INFIL_SLOTS.get(L[i + 1], L[i + 1]), L[i + 2], None])
+            i += 3
         else:
             i += 1
     complete = None
-    if label in L:
-        j = L.index(label) + 1
+    if chip is not None:
+        j = chip + 1
         if j < len(L) and L[j].startswith("Weapon Lvl ") and L[j][11:].isdigit():
             complete = int(L[j][11:])
     if not parts:
         return None, True   # heading present but nothing parses
-    return {"complete_level": complete if complete is not None else max(p[2] for p in parts), "parts": parts}, False
+    known = [p[2] for p in parts if p[2] is not None]
+    if complete is None and len(known) == len(parts):
+        complete = max(known)   # no chip: the last part's level, but never a guess while any part's level is unknown
+    return {"complete_level": complete, "parts": parts}, False
 
 
 def _infil_history(L):
@@ -249,7 +271,7 @@ def parse_infil(L):
     # valid = the page is recognisably an Infil loadout page (it lists its builds); a challenge page or an error
     # page is not, so "no early build" can be told apart from "page unreadable"
     out = {"checked": None, "early": None, "endgame": None, "blurb": None, "patch_history": [],
-           "valid": "Endgame build" in L or "Early game build" in L}
+           "valid": _first(L, INFIL_END[0] + INFIL_EARLY[0]) is not None}
     for i, ln in enumerate(L):
         if ln == "Checked" and i + 1 < len(L):
             out["checked"] = _iso(L[i + 1], "%b %d, %Y")
@@ -258,11 +280,11 @@ def parse_infil(L):
         b = L[L.index("Unlocks") - 1]
         out["blurb"] = b if " " in b and len(b) > 25 else None
     out["patch_history"] = _infil_history(L)
-    out["endgame"], _ = _infil_build(L, "Endgame build", "Endgame")
-    early, broken = _infil_build(L, "Early game build", "Early game")
+    out["endgame"], broken_end = _infil_build(L, INFIL_END)
+    early, broken = _infil_build(L, INFIL_EARLY)
     out["early"] = early
-    if broken:
-        out["valid"] = False   # the heading is there but its build no longer parses: unreadable, not "no early build"
+    if broken or broken_end:
+        out["valid"] = False   # a build's heading is missing or its parts no longer parse: unreadable, not "no such build"
     return out
 
 

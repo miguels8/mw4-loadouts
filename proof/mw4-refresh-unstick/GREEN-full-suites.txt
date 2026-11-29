@@ -1,0 +1,27 @@
+GREEN receipt: full suites on the candidate (through offline.sh --heavy, memory-capped scope)
+date 2026-11-29T17:12:22Z
+base HEAD ab32a15ad71edb621b0cdfa25d4007f971e32493
+sha256 3f03969a3f10d183af80f2a6a508f70780a7ae461dd79950bb1ddd20d349ecbf  scripts/mw4_parse.py
+sha256 2fe7190d81bc2fb48ac50e42cc8966afabc725a7a57f866ae3878227a398c6a4  .github/workflows/pages.yml
+sha256 e74a3bd4edce1349d0820a0d13c5112bfb4c3f89762f4da1618e0aa965af251a  pc/mw4_alarm.py
+sha256 9e5411994efe75eb631e9d6ff11c51ebe3f47b9bf7589cfe38fcd8bf5ae46687  pc/mw4_strategy.py
+sha256 508d2bd2bf95c3197abe610ce638a839d56251db923a053c281e6539dc13caa2  tests/test_infil_layout.py
+sha256 0e45a3b616314f15bb327624d6d580fef266fbaa12cec4ba462bde11dfcbf806  tests/test_workflow.py
+sha256 e7afa69eb4600b6f9cdc706f2aa6b30b37e10752937bf335c5c3fb4ec5e37552  tests/test_alarm_site_drift.py
+sha256 b9017db4d41c6ec41cc1c4f25828f74b7b541a0c6a2ee42f78dc8ea8aae14126  tests/test_strategy_publish.py
+
+python3 -I -m unittest discover -s tests
+Ran 204 tests in 27.837s
+OK
+
+node --test tests/*.test.mjs (real Chromium)
+ℹ tests 95
+ℹ pass 95
+ℹ fail 0
+ℹ skipped 0
+
+live refresh on a scratch copy of site/data (python3 -I scripts/refresh.py --data-dir <scratch>):
+refresh 2026-11-29: 30 guns, 78 variants, 35 changes, 0 failed [], 0 MW4 Intel pages matched no gun
+DATA_CHANGED=1
+EXIT 0
+node --test on that refreshed data: 95 pass, 0 fail

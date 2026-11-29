@@ -1,0 +1,18 @@
+RED receipt: strategy publish tests against the pre-fix pc/mw4_strategy.py
+base HEAD ab32a15ad71edb621b0cdfa25d4007f971e32493
+pc/mw4_strategy.py sha256 d4a4a7cb21579f8afeb53ab90f04c0d927006654ccb4207e7ea47d31d17a0e28 (pre-fix)
+tests/test_strategy_publish.py sha256 91d50911bf7fe4f6969169101a9729c7c8d8ee49695bcd84c9e040a622815e94
+date 2026-11-29T16:58:42Z
+
+ERROR: test_a_failed_merge_leaves_the_clone_on_main_and_reports_it (test_strategy_publish.PublishThroughAPullRequest.test_a_failed_merge_leaves_the_clone_on_main_and_reports_it)
+AttributeError: module 'mw4_strategy' has no attribute 'publish'
+ERROR: test_a_failed_push_leaves_the_clone_on_main_and_reports_it (test_strategy_publish.PublishThroughAPullRequest.test_a_failed_push_leaves_the_clone_on_main_and_reports_it)
+AttributeError: module 'mw4_strategy' has no attribute 'publish'
+ERROR: test_main_publishes_through_the_pull_request_when_notes_changed (test_strategy_publish.PublishThroughAPullRequest.test_main_publishes_through_the_pull_request_when_notes_changed)
+TypeError: main() got an unexpected keyword argument 'sh'
+ERROR: test_never_pushes_main_and_never_bypasses_protection (test_strategy_publish.PublishThroughAPullRequest.test_never_pushes_main_and_never_bypasses_protection)
+AttributeError: module 'mw4_strategy' has no attribute 'publish'
+ERROR: test_pushes_a_branch_opens_and_merges_a_pull_request_and_returns_to_main (test_strategy_publish.PublishThroughAPullRequest.test_pushes_a_branch_opens_and_merges_a_pull_request_and_returns_to_main)
+AttributeError: module 'mw4_strategy' has no attribute 'publish'
+Ran 5 tests in 0.001s
+FAILED (errors=5)

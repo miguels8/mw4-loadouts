@@ -1,0 +1,22 @@
+RED receipt: alarm site-drift tests against the pre-fix pc/mw4_alarm.py
+base HEAD ab32a15ad71edb621b0cdfa25d4007f971e32493
+pc/mw4_alarm.py sha256 346285721c2fbb2f66fa85c2b40f892c93e0991f12941ea29ce8bf30ffba9cca (pre-fix)
+tests/test_alarm_site_drift.py sha256 e7afa69eb4600b6f9cdc706f2aa6b30b37e10752937bf335c5c3fb4ec5e37552
+date 2026-11-29T16:57:10Z
+
+ERROR: test_a_difference_older_than_two_hours_is_an_alarm_naming_the_stale_copy (test_alarm_site_drift.AssessSites.test_a_difference_older_than_two_hours_is_an_alarm_naming_the_stale_copy)
+AttributeError: module 'mw4_alarm' has no attribute 'assess_sites'
+ERROR: test_a_fresh_difference_starts_a_timer_but_is_not_yet_an_alarm (test_alarm_site_drift.AssessSites.test_a_fresh_difference_starts_a_timer_but_is_not_yet_an_alarm)
+AttributeError: module 'mw4_alarm' has no attribute 'assess_sites'
+ERROR: test_a_heartbeat_without_a_hash_skips_the_comparison (test_alarm_site_drift.AssessSites.test_a_heartbeat_without_a_hash_skips_the_comparison)
+AttributeError: module 'mw4_alarm' has no attribute 'assess_sites'
+ERROR: test_an_unreadable_copy_counts_as_a_difference_not_as_fine (test_alarm_site_drift.AssessSites.test_an_unreadable_copy_counts_as_a_difference_not_as_fine)
+AttributeError: module 'mw4_alarm' has no attribute 'assess_sites'
+ERROR: test_main_that_never_gets_the_data_pull_request_is_an_alarm_too (test_alarm_site_drift.AssessSites.test_main_that_never_gets_the_data_pull_request_is_an_alarm_too)
+AttributeError: module 'mw4_alarm' has no attribute 'assess_sites'
+ERROR: test_same_data_everywhere_is_fine_and_clears_any_drift_timer (test_alarm_site_drift.AssessSites.test_same_data_everywhere_is_fine_and_clears_any_drift_timer)
+AttributeError: module 'mw4_alarm' has no attribute 'assess_sites'
+FAIL: test_stuck_site_posts_to_alerts_once_after_two_hours_then_clears (test_alarm_site_drift.ReplayOfTheTenDayIncident.test_stuck_site_posts_to_alerts_once_after_two_hours_then_clears)
+AssertionError: 0 != 1 : after 2.5 h
+Ran 8 tests in 0.005s
+FAILED (failures=1, errors=6)

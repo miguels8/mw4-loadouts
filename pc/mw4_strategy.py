@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Strategy notes (Q8): for each variant that has the source site's own text and no note yet, ask the cheap OpenCode Go
-pool for a 3-sentence summary of THAT text (never Claude, never invented), write site/data/strategy.json and push it to
-main (a data-only commit; the push deploys the site). Runs every 3 h from a user timer; does nothing when no variant is new.
+pool for a 3-sentence summary of THAT text (never Claude, never invented), write site/data/strategy.json and land it on
+main through a bot pull request (branch protection refuses a direct push; the merge deploys the site). Runs every 3 h from
+a user timer; does nothing when no variant is new.
 
   mw4_strategy.py [--repo DIR] [--dry-run] [--no-push]
 
@@ -13,6 +14,7 @@ import argparse
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 
@@ -22,6 +24,7 @@ import mw4_common as C  # noqa: E402
 ASK = "/home/santo/.hermes/scripts/ask_opencode_go.py"
 MAX_CALLS = 20
 MAX_ATTEMPTS = 2
+GH_REPO = "miguels8/mw4-loadouts"
 
 
 def pending(weapons, strat):
@@ -85,22 +88,72 @@ def _runner(prompt):
     return p.returncode, p.stdout.strip()
 
 
-def _git(repo, *args):
-    return subprocess.run(["git", "-C", repo, *args], capture_output=True, text=True, check=False)
+def _sh(argv):
+    """(exit code, stdout or stderr) of one command. gh lives in ~/.local/bin, which a systemd user unit's PATH may lack.
+    A timeout or a missing program is a failed step (124 / 127), never an exception: the cleanup after it must still run."""
+    argv = list(argv)
+    if argv[0] == "gh":
+        argv[0] = shutil.which("gh", path=os.environ.get("PATH", "") + ":" + os.path.expanduser("~/.local/bin")) or "gh"
+    try:
+        p = subprocess.run(argv, capture_output=True, text=True, check=False, timeout=120)
+    except subprocess.TimeoutExpired:
+        return 124, f"{argv[0]} timed out after 120 s"
+    except OSError as e:
+        return 127, f"{argv[0]} could not run: {e}"
+    return p.returncode, (p.stdout if p.returncode == 0 else p.stderr or p.stdout).strip()
 
 
-def main(argv=None, now=None, runner=None):
+def publish(repo, now, sh=_sh):
+    """Land the strategy notes on main through a pull request: branch, commit, push the BRANCH, open the pull request, merge
+    it, come back to main. Never pushes main (branch protection, GH006). Returns 0, or 1 with the clone back on main."""
+    branch = "data/strategy-" + re.sub(r"[-:]", "", now)
+    steps = [(["git", "-C", repo, "checkout", "-q", "-b", branch], "branch"),
+             (["git", "-C", repo, "add", "site/data/strategy.json"], "add"),
+             (["git", "-C", repo, "commit", "-q", "-m", "data: strategy notes"], "commit"),
+             (["git", "-C", repo, "push", "-u", "origin", branch], "push branch")]
+    for argv, what in steps:
+        code, out = sh(argv)
+        if code != 0:
+            print(f"{what} failed: {out}", file=sys.stderr)
+            sh(["git", "-C", repo, "checkout", "-q", "main"])
+            return 1
+    # --repo: the unit's working directory is not a checkout, so gh cannot find the repository by itself
+    code, url = sh(["gh", "pr", "create", "--repo", GH_REPO, "--base", "main", "--head", branch,
+                    "--title", f"data: strategy notes {now}",
+                    "--body", "Automatic strategy notes from the MiguelPC timer: a cheap summary of each new variant's own site text."])
+    if code == 0:
+        code, out = sh(["gh", "pr", "merge", "--repo", GH_REPO, url.splitlines()[-1], "--squash", "--delete-branch"])
+        url = out if code != 0 else url
+    if code != 0:
+        print(f"pull request failed: {url}", file=sys.stderr)
+        sh(["git", "-C", repo, "checkout", "-q", "main"])
+        return 1
+    sh(["git", "-C", repo, "checkout", "-q", "main"])
+    sh(["git", "-C", repo, "pull", "--ff-only", "--quiet"])
+    sh(["git", "-C", repo, "branch", "-D", branch])
+    return 0
+
+
+def main(argv=None, now=None, runner=None, sh=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo", default=C.REPO)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--no-push", action="store_true")
     a = ap.parse_args(argv)
     now = now or C.utc_now()
+    run_sh = sh or _sh
     if not a.dry_run and runner is None:
-        pull = _git(a.repo, "pull", "--ff-only", "--quiet")
-        if pull.returncode != 0:
-            print("git pull failed: " + pull.stderr.strip(), file=sys.stderr)
+        run_sh(["git", "-C", a.repo, "checkout", "-q", "main"])   # a failed earlier run must not leave the clone on a data branch
+        code, out = run_sh(["git", "-C", a.repo, "pull", "--ff-only", "--quiet"])
+        if code != 0:
+            print("git pull failed: " + out, file=sys.stderr)
             return 1
+    if not a.dry_run and not a.no_push and (runner is None or sh is not None):
+        # notes a failed add or commit left changed on main are published first, whatever pending() says
+        code, out = run_sh(["git", "-C", a.repo, "status", "--porcelain", "--", "site/data/strategy.json"])
+        if code == 0 and out.strip():
+            print("publishing notes left over from a failed run")
+            return publish(a.repo, now, run_sh)
     weapons = C.read_json(os.path.join(a.repo, "site", "data", "weapons.json"), {"guns": []})
     path = os.path.join(a.repo, "site", "data", "strategy.json")
     strat = C.read_json(path, {})
@@ -124,21 +177,9 @@ def main(argv=None, now=None, runner=None):
     if not res["changed"]:
         return 0
     C.write_json(path, res["strategy"])
-    if a.no_push or runner is not None:
+    if a.no_push or (runner is not None and sh is None):
         return 0
-    _git(a.repo, "add", "site/data/strategy.json")
-    c = _git(a.repo, "commit", "-m", "data: strategy notes")
-    if c.returncode != 0:
-        print("commit: " + (c.stderr or c.stdout).strip(), file=sys.stderr)
-        return 1
-    p = _git(a.repo, "push", "origin", "HEAD:main")
-    if p.returncode != 0:
-        _git(a.repo, "pull", "--rebase", "--quiet")
-        p = _git(a.repo, "push", "origin", "HEAD:main")
-    if p.returncode != 0:
-        print("push failed: " + p.stderr.strip(), file=sys.stderr)
-        return 1
-    return 0
+    return publish(a.repo, now, run_sh)
 
 
 if __name__ == "__main__":

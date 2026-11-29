@@ -1,0 +1,21 @@
+RED receipt: workflow tests against the pre-fix .github/workflows/pages.yml
+base HEAD ab32a15ad71edb621b0cdfa25d4007f971e32493
+pages.yml sha256 db6a7ae9e54f29a1c398578ccd91b0f02d2ca4f8a02822352d890c90176d8d91 (pre-fix)
+tests/test_workflow.py sha256 0e45a3b616314f15bb327624d6d580fef266fbaa12cec4ba462bde11dfcbf806
+date 2026-11-29T16:55:38Z
+
+ERROR: test_data_pull_request_runs_even_when_an_earlier_source_failed_but_never_on_unchecked_data (test_workflow.DeployDoesNotDependOnPushingToMain.test_data_pull_request_runs_even_when_an_earlier_source_failed_but_never_on_unchecked_data)
+FAIL: test_data_lands_on_main_through_a_bot_pull_request (test_workflow.DeployDoesNotDependOnPushingToMain.test_data_lands_on_main_through_a_bot_pull_request)
+AssertionError: unexpectedly None : no step opens a pull request for the data commit
+FAIL: test_data_pull_request_step_runs_after_the_deploy (test_workflow.DeployDoesNotDependOnPushingToMain.test_data_pull_request_step_runs_after_the_deploy)
+AssertionError: unexpectedly None
+FAIL: test_every_step_that_writes_to_the_repo_comes_after_the_deploy_or_cannot_block_it (test_workflow.DeployDoesNotDependOnPushingToMain.test_every_step_that_writes_to_the_repo_comes_after_the_deploy_or_cannot_block_it)
+AssertionError: False is not true : step 'Commit changed data' runs before the deploy and can stop it
+FAIL: test_no_step_pushes_to_main (test_workflow.DeployDoesNotDependOnPushingToMain.test_no_step_pushes_to_main)
+AssertionError: Regex matched: 'git push origin HEAD:main' matches 'git push[^\\n]*\\bmain\\b' in '    git config user.name "mw4-loadouts-bot"\n    git config user.email "mw4-loadouts-bot@users.noreply.github.com"\n    git add site/data\n    if git diff --cached --quiet; then echo "no data change"; else\n      git commit -m "data: refresh $(date -u +%F)"\n      git push origin HEAD:main\n    fi\n' : step 'Commit changed data' pushes to main
+FAIL: test_refreshed_data_is_tested_before_anything_publishes_it (test_workflow.DeployDoesNotDependOnPushingToMain.test_refreshed_data_is_tested_before_anything_publishes_it)
+AssertionError: unexpectedly None : no step tests the refreshed data
+FAIL: test_the_run_still_fails_loudly_when_the_data_pull_request_fails (test_workflow.DeployDoesNotDependOnPushingToMain.test_the_run_still_fails_loudly_when_the_data_pull_request_fails)
+AssertionError: 'datapr' not found in "steps.refresh.outcome == 'failure'"
+Ran 9 tests in 0.003s
+FAILED (failures=6, errors=1)

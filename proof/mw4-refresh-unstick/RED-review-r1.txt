@@ -1,0 +1,18 @@
+RED receipt: review round 1 folds (F1-F6) against head 53a324e
+date 2026-11-29T17:23:54Z
+FAIL: test_early_heading_renamed_again_is_unreadable_not_an_absence (test_infil_layout.NewInfilLayout.test_early_heading_renamed_again_is_unreadable_n
+FAIL: test_endgame_section_that_is_empty_is_unreadable (test_infil_layout.NewInfilLayout.test_endgame_section_that_is_empty_is_unreadable)
+FAIL: test_one_known_level_does_not_make_up_a_completion_level (test_infil_layout.NewInfilLayout.test_one_known_level_does_not_make_up_a_completion_le
+Ran 12 tests in 0.052s
+FAILED (failures=3)
+FAIL: test_source_recovery_does_not_clear_an_alarm_while_the_site_is_still_stale (test_alarm_site_drift.ReplayOfTheTenDayIncident.test_source_recovery
+Ran 9 tests in 0.006s
+FAILED (failures=1)
+ERROR: test_a_timeout_or_a_missing_program_is_a_failed_step_not_an_exception (test_strategy_publish.PublishThroughAPullRequest.test_a_timeout_or_a_mis
+FAIL: test_notes_stranded_by_a_failed_commit_are_published_by_the_next_run (test_strategy_publish.PublishThroughAPullRequest.test_notes_stranded_by_a_
+Ran 8 tests in 0.004s
+FAILED (failures=1, errors=1)
+FAIL: test_a_failed_heartbeat_cannot_stop_the_deploy_but_still_fails_the_run (test_workflow.DeployDoesNotDependOnPushingToMain.test_a_failed_heartbeat
+FAIL: test_every_step_that_writes_to_the_repo_comes_after_the_deploy_or_cannot_block_it (test_workflow.DeployDoesNotDependOnPushingToMain.test_every_s
+Ran 11 tests in 0.004s
+FAILED (failures=2)
