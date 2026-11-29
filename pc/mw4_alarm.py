@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Hourly stale alarm (Q7): read the site's heartbeat (status.json on the status branch) and, when it is unreadable, lists
-failed sources, or the last check is more than 7 h old, post to #alerts through the existing tg_route.py.
+failed sources, or the last check is more than 7 h old, post to #alerts through the existing tg_route.py. It also
+compares the heartbeat's data_hash with the live site's and main's status.json: a copy that stays different for 2 h
+means the deploy or the data pull request failed (the heartbeat alone cannot tell).
 
   mw4_alarm.py [--status-file PATH] [--state PATH] [--force] [--dry-run]
 
@@ -18,6 +20,11 @@ import mw4_common as C  # noqa: E402
 TG_ROUTE = "/home/santo/.hermes/scripts/tg_route.py"
 REPEAT_HOURS = 12
 STALE_HOURS = 7   # two missed 3-hour cycles; the mw4-kick timer restarts a skipped run within ~4.5 h, so 7 h means that failed too
+DRIFT_HOURS = 2   # the heartbeat is written minutes before the deploy and the data pull request: a copy that still differs after 2 h never got them
+# The heartbeat only says "the refresher ran". The copies people actually use must carry the same data (job mw4-refresh-unstick:
+# 11-19 -> 11-27 the refresh worked, nothing deployed, the live site stayed on 11-19 data and this alarm stayed quiet).
+SITE_COPIES = {"live site": "https://miguels8.github.io/mw4-loadouts/data/status.json",
+               "main": "https://raw.githubusercontent.com/miguels8/mw4-loadouts/main/site/data/status.json"}
 
 
 def assess(status, now):
@@ -35,13 +42,37 @@ def assess(status, now):
     return False, None
 
 
-def decide(state, bad, reason, now, last_check_text):
-    """(post, text, new_state) from the previous alarm state."""
+def assess_sites(status, copies, now, drift):
+    """(bad, reason, drift) for the data copies. copies: name -> that copy's status.json (None = unreadable); drift: name ->
+    when it first differed from the heartbeat's data_hash. Bad when a copy has differed (or been unreadable) for DRIFT_HOURS."""
+    want = (status or {}).get("data_hash")
+    if not want:
+        return False, None, {}
+    out, why = {}, []
+    for name, doc in copies.items():
+        if isinstance(doc, dict) and doc.get("data_hash") == want:
+            continue
+        since = (drift or {}).get(name)
+        since = since if C.parse_ts(since) else now
+        out[name] = since
+        hours = C.hours_between(since, now)
+        if hours >= DRIFT_HOURS:
+            if isinstance(doc, dict):
+                shown = doc.get("checked_at") or doc.get("checked") or "an unknown time"
+                why.append(f"the {name} still shows data checked {shown}, not the latest refresh (stuck {round(hours)} h: "
+                           "the deploy or the data pull request did not happen)")
+            else:
+                why.append(f"the {name}'s check record could not be read for {round(hours)} h")
+    return bool(why), "; ".join(why) or None, out
+
+
+def decide(state, bad, reason, now, last_check_text, banner=True):
+    """(post, text, new_state) from the previous alarm state. banner: the app's red banner shows this problem too."""
     state = dict(state or {})
     if bad:
         since = C.hours_between(state.get("last_post"), now)
         post = (not state.get("bad")) or since is None or since >= REPEAT_HOURS
-        text = f"MW4 Loadouts: {reason} (last check {last_check_text}). Site shows a red banner."
+        text = f"MW4 Loadouts: {reason} (last check {last_check_text})." + (" Site shows a red banner." if banner else "")
         return post, text, {**state, "bad": True, "reason": reason}
     if state.get("bad"):
         return True, "MW4 Loadouts: back to normal, data is fresh again.", {**state, "bad": False, "reason": None}
@@ -72,6 +103,12 @@ def main(argv=None, now=None, fetch=None, run=None):
     status = status if isinstance(status, dict) else None
     bad, reason = assess(status, now)
     last = (status or {}).get("checked_at") or (status or {}).get("checked") or "unknown"
+    drift, site_bad = None, False   # the copy-drift timers; only checked when the heartbeat itself looks fine and a real fetch is in play
+    if not bad and not a.force and not a.status_file:
+        get = fetch or C.fetch_status
+        drift = C.read_json(a.state, {}).get("drift") or {}
+        bad, reason, drift = assess_sites(status, {n: get(u) for n, u in SITE_COPIES.items()}, now, drift)
+        site_bad = bad
     if a.force:
         text = "TEST: " + f"MW4 Loadouts: {reason or 'forced alarm test, data is fine'} (last check {last}). Site shows a red banner."
         print(text)
@@ -79,7 +116,9 @@ def main(argv=None, now=None, fetch=None, run=None):
             return 0
         return run(["python3", TG_ROUTE, "alerts", text], text)
     state = C.read_json(a.state, {})
-    post, text, new_state = decide(state, bad, reason, now, last)
+    post, text, new_state = decide(state, bad, reason, now, last, banner=not site_bad)
+    if drift is not None:
+        new_state = {**new_state, "drift": drift}
     print(text if post else f"no post (bad={bad}, reason={reason})")
     if not post:
         if new_state != state and not a.dry_run:

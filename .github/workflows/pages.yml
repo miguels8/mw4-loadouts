@@ -1,7 +1,10 @@
 name: refresh-and-deploy
-# Every 3 hours (GitHub schedule; the MiguelPC mw4-kick timer starts this workflow when the scheduler skips a slot): read CODMunity, Infil, MW4 Intel and Dexerto (no AI, no secrets), commit changed data to main and
-# deploy the site to GitHub Pages ONLY when a source changed. Every run, changed or not, writes the heartbeat
-# (status.json) to the `status` branch, which the app and the MiguelPC alarm read; that branch has no Pages deploy.
+# Every 3 hours (GitHub schedule; the MiguelPC mw4-kick timer starts this workflow when the scheduler skips a slot): read CODMunity, Infil, MW4 Intel and Dexerto (no AI, no secrets), test the refreshed data,
+# deploy the freshly built site to GitHub Pages ONLY when a source changed, and then land the data commit on main through a bot pull request.
+# The deploy comes from this run's artifact and never depends on main: branch protection on main stays on (GH006 refuses a direct push),
+# so a failed data pull request is loud (the run goes red) but cannot keep the site stale (job mw4-refresh-unstick, 2026-11-29).
+# Every run, changed or not, writes the heartbeat (status.json) to the `status` branch, which the app and the MiguelPC alarm read;
+# that branch has no Pages deploy and is not protected.
 # A source that cannot be read keeps its old build, marks the app's data line red, and fails this run (loud).
 on:
   push:
@@ -14,6 +17,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  pull-requests: write
 concurrency:
   group: pages
   cancel-in-progress: false
@@ -33,21 +37,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
       - name: Refresh data (scheduled and manual runs only)
         id: refresh
         if: github.event_name != 'push'
         continue-on-error: true
         run: python3 -I scripts/refresh.py   # prints DATA_CHANGED=0|1 and sets the step output changed=true|false
-      - name: Commit changed data
+      - name: Test the refreshed data (app logic on the new weapons.json; nothing publishes data that fails)
+        id: datacheck
         if: github.event_name != 'push' && steps.refresh.outputs.changed == 'true'
-        run: |
-          git config user.name "mw4-loadouts-bot"
-          git config user.email "mw4-loadouts-bot@users.noreply.github.com"
-          git add site/data
-          if git diff --cached --quiet; then echo "no data change"; else
-            git commit -m "data: refresh $(date -u +%F)"
-            git push origin HEAD:main
-          fi
+        run: node --test tests/*.test.mjs
       - name: Heartbeat to the status branch (no Pages deploy)
         if: always() && github.event_name != 'push'
         env:
@@ -66,8 +67,30 @@ jobs:
       - id: deployment
         if: github.event_name != 'schedule' || steps.refresh.outputs.changed == 'true'
         uses: actions/deploy-pages@v4
-      - name: Fail loudly when a source could not be read
-        if: steps.refresh.outcome == 'failure'
+      - name: Land the data on main through a bot pull request
+        id: datapr
+        # After the deploy, so a refused or conflicting pull request can never keep the site stale. Runs when a source
+        # failed too (the other guns still refreshed) but never on data that failed its tests.
+        if: always() && github.event_name != 'push' && steps.refresh.outputs.changed == 'true' && steps.datacheck.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          echo "::error::refresh failed: see site/data/status.json (failed list). The site shows the data as stale."
+          set -euo pipefail
+          git config user.name "mw4-loadouts-bot"
+          git config user.email "mw4-loadouts-bot@users.noreply.github.com"
+          BRANCH="data/refresh-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git checkout -b "$BRANCH"
+          git add site/data
+          if git diff --cached --quiet; then echo "no data change"; exit 0; fi
+          git commit -m "data: refresh $(date -u +%F)"
+          git push origin "$BRANCH"
+          # Branch protection asks for a pull request and nothing else (no required checks, no reviewers), and this run
+          # already tested these exact bytes, so the bot merges its own pull request. No admin bypass: protection stays on.
+          URL=$(gh pr create --base main --head "$BRANCH" --title "data: refresh $(date -u '+%F %H:%M') UTC" \
+            --body "Automatic data refresh from run ${GITHUB_RUN_ID}. The refreshed data passed the app logic tests and is already live on the site.")
+          gh pr merge "$URL" --squash --delete-branch
+      - name: Fail loudly when a source could not be read or the data pull request failed
+        if: always() && (steps.refresh.outcome == 'failure' || steps.datacheck.outcome == 'failure' || steps.datapr.outcome == 'failure')
+        run: |
+          echo "::error::refresh, data check or data pull request failed: see site/data/status.json (failed list) and this run's steps. The site shows the data as stale."
           exit 1
