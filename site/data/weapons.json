@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "checked": "2026-11-17",
+ "checked": "2026-11-29",
  "season": "Season 1",
  "sources": [
   "https://codmunity.gg/weapon/mw4/<gun>",
@@ -369,26 +369,26 @@
      ],
      "best_for_source": "type",
      "label_note": "needs max level (Apex)",
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/cronen-osprey-suppressed",
      "agree": 3,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Cronen Osprey Suppressed",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/cronen-osprey-suppressed"
       },
       {
        "site": "MW4 Intel",
        "name": "Cronen Osprey class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/cronen-osprey-class"
       },
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/cronen-osprey/"
       },
       {
@@ -956,7 +956,7 @@
     },
     "early": {
      "label": "Early game",
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/m4/",
      "complete_level": 14,
      "parts": [
@@ -1197,7 +1197,7 @@
      52
     ]
    },
-   "patch_date": "2026-11-13",
+   "patch_date": "2026-11-19",
    "variants": [
     {
      "id": "m4-versatile-1439ac",
@@ -1211,14 +1211,14 @@
      ],
      "best_for_source": "default",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/shipment-m4-suppressed-laser",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "#1 Suppressed M4",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/shipment-m4-suppressed-laser"
       }
      ],
@@ -1269,14 +1269,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/pro-dashy-m4",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Dashy M4",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/pro-dashy-m4"
       }
      ],
@@ -1327,32 +1327,32 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/m4-all-rounder",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "M4 All-Rounder",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/m4-all-rounder"
       },
       {
        "site": "MW4 Intel",
        "name": "M4 Defuse Cover",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/hijack-m4-defuse-cover"
       },
       {
        "site": "MW4 Intel",
        "name": "M4 Flag Control",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/domination-m4-flag-control"
       },
       {
        "site": "MW4 Intel",
        "name": "M4 class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/m4-class"
       }
      ],
@@ -1413,14 +1413,14 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/search-and-destroy-suppressed-m4-entry",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Suppressed M4 Entry",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/search-and-destroy-suppressed-m4-entry"
       }
      ],
@@ -1474,23 +1474,17 @@
       "Inflation",
       "Hardcore"
      ],
-     "best_for_source": "type",
+     "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/m4/",
-     "agree": 2,
+     "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/m4/"
-      },
-      {
-       "site": "CODMunity",
-       "name": "Versatile",
-       "date": "2026-11-13",
-       "url": "https://codmunity.gg/weapon/mw4/m4"
       }
      ],
      "parts": [
@@ -1532,7 +1526,7 @@
      "site": "Infil",
      "label": "Early game",
      "complete_level": 14,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/m4/",
      "parts": [
       {
@@ -1568,7 +1562,7 @@
      {
       "name": "5.56 NATO Overpressured",
       "level": 3,
-      "used": 3,
+      "used": 2,
       "types": [
        "Versatile",
        "Early game"
@@ -1600,7 +1594,7 @@
      {
       "name": "FT Cannonade 7\"",
       "level": 7,
-      "used": 3,
+      "used": 2,
       "types": [
        "Versatile",
        "Close Range"
@@ -1682,7 +1676,7 @@
      {
       "name": "FSS IS300",
       "level": 4,
-      "used": 4,
+      "used": 3,
       "types": [
        "Versatile",
        "Close Range",
@@ -1834,7 +1828,7 @@
      {
       "name": "Schlager STB Grip",
       "level": 22,
-      "used": 2,
+      "used": 1,
       "types": [
        "Versatile"
       ]
@@ -1894,7 +1888,7 @@
      {
       "name": "FSS Tac90 Grip",
       "level": 17,
-      "used": 3,
+      "used": 2,
       "types": [
        "Versatile",
        "Close Range"
@@ -1934,17 +1928,24 @@
    "dropped": [
     {
      "site": "CODMunity",
+     "name": "Versatile",
+     "date": "2026-11-13",
+     "url": "https://codmunity.gg/weapon/mw4/m4",
+     "reason": "before the 2026-11-19 patch"
+    },
+    {
+     "site": "CODMunity",
      "name": "Close Range",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/m4",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "Dexerto",
      "name": "Dexerto build",
      "date": "2026-08-21",
      "url": "https://www.dexerto.com/wikis/modern-warfare-4/weapons/assault-rifles/m4/",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     }
    ],
    "calc_gate": {
@@ -1973,14 +1974,20 @@
    },
    "builds": {
     "main": {
-     "label": "Versatile",
-     "date": "2026-11-06",
+     "label": "Close Range",
+     "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/han-86",
      "parts": [
       {
-       "slot": "Barrel",
-       "name": "HAN 86 Silenced 413mm",
-       "level": 55,
+       "slot": "Muzzle",
+       "name": "XRK Mil-Tac Suppressor",
+       "level": 44,
+       "stand_in": null
+      },
+      {
+       "slot": "Laser",
+       "name": "Schlager Visiv-5",
+       "level": 46,
        "stand_in": {
         "slot": "Laser",
         "name": "XRK Clutch-LS",
@@ -2000,19 +2007,9 @@
        "stand_in": null
       },
       {
-       "slot": "Ammunition",
-       "name": "5.56 NATO Overpressured",
-       "level": 59,
-       "stand_in": {
-        "slot": "Muzzle",
-        "name": "XRK Mil-Tac Suppressor",
-        "level": 44
-       }
-      },
-      {
-       "slot": "Underbarrel",
-       "name": "FSS Tac90 Grip",
-       "level": 54,
+       "slot": "Magazine",
+       "name": "45 Round Mag",
+       "level": 51,
        "stand_in": null
       }
      ],
@@ -2064,7 +2061,7 @@
     },
     "early": {
      "label": "Early game",
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/han-86/",
      "complete_level": 7,
      "parts": [
@@ -2323,38 +2320,38 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/shipment-han-86-fold-rush",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "#4 Han 86 Fold-Stock Rush",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/shipment-han-86-fold-rush"
       },
       {
        "site": "MW4 Intel",
        "name": "Han 86 Push",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/frontline-han-86-push"
       },
       {
        "site": "MW4 Intel",
        "name": "Han 86 Starter",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/han-86-starter"
       },
       {
        "site": "MW4 Intel",
        "name": "Han 86 class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/han-86-class"
       },
       {
        "site": "MW4 Intel",
        "name": "SANG 9mm class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/sang-9mm-class"
       }
      ],
@@ -2405,14 +2402,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/pro-alluka-han-86",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Alluka Han 86",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/pro-alluka-han-86"
       }
      ],
@@ -2459,14 +2456,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/pro-beans-han-86",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Beans Han 86",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/pro-beans-han-86"
       }
      ],
@@ -2513,14 +2510,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/pro-drazah-han-86",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Drazah Han 86",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/pro-drazah-han-86"
       }
      ],
@@ -2567,14 +2564,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/pro-ghosty-han-86",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Ghosty Han 86",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/pro-ghosty-han-86"
       }
      ],
@@ -2621,14 +2618,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/pro-simp-han-86",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Simp Han 86",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/pro-simp-han-86"
       }
      ],
@@ -2675,17 +2672,23 @@
       "Inflation",
       "Hardcore"
      ],
-     "best_for_source": "keyword",
+     "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/han-86/",
-     "agree": 1,
+     "agree": 2,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/han-86/"
+      },
+      {
+       "site": "CODMunity",
+       "name": "Versatile",
+       "date": "2026-11-21",
+       "url": "https://codmunity.gg/weapon/mw4/han-86"
       }
      ],
      "parts": [
@@ -2720,6 +2723,62 @@
      "site_kit": null,
      "notes": [],
      "source_text": "An accurate 740 RPM rifle and your other day-one gun, so level it early alongside the ISO Nightshade. The Oct 28 update cut its neck and upper-chest damage but gave it more range."
+    },
+    {
+     "id": "han-86-apex-attachment-c20792",
+     "type": "Apex Attachment",
+     "label": "Apex Attachment",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "type",
+     "label_note": "needs max level (Apex)",
+     "date": "2026-11-21",
+     "url": "https://codmunity.gg/weapon/mw4/han-86",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "CODMunity",
+       "name": "Apex Attachment",
+       "date": "2026-11-21",
+       "url": "https://codmunity.gg/weapon/mw4/han-86"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "FSS IS40",
+       "level": 48
+      },
+      {
+       "slot": "Laser",
+       "name": "XRK Clutch-LS",
+       "level": 3
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "XRK Justice II Grip",
+       "level": 14
+      },
+      {
+       "slot": "Ammunition",
+       "name": "5.56 NATO Overpressured",
+       "level": 59
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Tac90 Grip",
+       "level": 54
+      }
+     ],
+     "alternatives": [],
+     "apex_on": true,
+     "site_kit": null,
+     "notes": [],
+     "source_text": null
     }
    ],
    "published": [
@@ -2727,7 +2786,7 @@
      "site": "Infil",
      "label": "Early game",
      "complete_level": 7,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/han-86/",
      "parts": [
       {
@@ -2775,9 +2834,10 @@
      {
       "name": "5.56 NATO Overpressured",
       "level": 59,
-      "used": 1,
+      "used": 3,
       "types": [
-       "Versatile"
+       "Versatile",
+       "Apex Attachment"
       ]
      },
      {
@@ -2813,7 +2873,7 @@
      {
       "name": "HAN 86 Silenced 413mm",
       "level": 55,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -2831,8 +2891,9 @@
      {
       "name": "XRK Clutch-LS",
       "level": 3,
-      "used": 1,
+      "used": 2,
       "types": [
+       "Apex Attachment",
        "Early game"
       ]
      },
@@ -2913,7 +2974,11 @@
      },
      {
       "name": "FSS IS40",
-      "level": 48
+      "level": 48,
+      "used": 1,
+      "types": [
+       "Apex Attachment"
+      ]
      },
      {
       "name": "B16 Helical",
@@ -2964,7 +3029,7 @@
      {
       "name": "ZLR Type C",
       "level": 27,
-      "used": 2,
+      "used": 3,
       "types": [
        "Versatile",
        "Pro (Ranked)"
@@ -3043,7 +3108,7 @@
      {
       "name": "FTAC Griplord 80",
       "level": 2,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -3051,8 +3116,9 @@
      {
       "name": "XRK Justice II Grip",
       "level": 14,
-      "used": 2,
+      "used": 3,
       "types": [
+       "Apex Attachment",
        "Pro (Ranked)"
       ]
      },
@@ -3133,9 +3199,10 @@
      {
       "name": "FSS Tac90 Grip",
       "level": 54,
-      "used": 3,
+      "used": 5,
       "types": [
        "Versatile",
+       "Apex Attachment",
        "Pro (Ranked)"
       ]
      },
@@ -3158,21 +3225,7 @@
    "dropped": [
     {
      "site": "CODMunity",
-     "name": "Versatile",
-     "date": "2026-11-06",
-     "url": "https://codmunity.gg/weapon/mw4/han-86",
-     "reason": "before the 2026-11-13 patch"
-    },
-    {
-     "site": "CODMunity",
      "name": "Close Range",
-     "date": "2026-11-07",
-     "url": "https://codmunity.gg/weapon/mw4/han-86",
-     "reason": "before the 2026-11-13 patch"
-    },
-    {
-     "site": "CODMunity",
-     "name": "Apex Attachment",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/han-86",
      "reason": "before the 2026-11-13 patch"
@@ -3189,7 +3242,7 @@
     "pass": false,
     "matched": 2,
     "of": 5,
-    "profile": "range",
+    "profile": "close",
     "reason": "2 of 5 slots match the CODMunity build"
    }
   },
@@ -3494,8 +3547,66 @@
      58
     ]
    },
-   "patch_date": "2026-11-13",
+   "patch_date": "2026-11-19",
    "variants": [
+    {
+     "id": "hyeon-burst-apex-attachment-437ff3",
+     "type": "Apex Attachment",
+     "label": "Apex Attachment",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "type",
+     "label_note": "needs max level (Apex)",
+     "date": "2026-11-24",
+     "url": "https://codmunity.gg/weapon/mw4/hyeon-burst",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "CODMunity",
+       "name": "Apex Attachment",
+       "date": "2026-11-24",
+       "url": "https://codmunity.gg/weapon/mw4/hyeon-burst"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "FSS IS300",
+       "level": 67
+      },
+      {
+       "slot": "Laser",
+       "name": "SA Laz-500",
+       "level": 51
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "HYN-Meipeul",
+       "level": 8
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Tac90 Grip",
+       "level": 41
+      },
+      {
+       "slot": "Optic",
+       "name": "IOTA-D",
+       "level": 35
+      }
+     ],
+     "alternatives": [],
+     "apex_on": true,
+     "site_kit": null,
+     "notes": [
+      "IOTA-D in place of its ammunition part is Miguel's own pick"
+     ],
+     "source_text": null
+    },
     {
      "id": "hyeon-burst-versatile-afada2",
      "type": "Versatile",
@@ -3508,14 +3619,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/hyeon-burst-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Hyeon Burst class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/hyeon-burst-class"
       }
      ],
@@ -3571,14 +3682,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/hyeon-burst/",
      "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/hyeon-burst/"
       }
      ],
@@ -3692,8 +3803,9 @@
      {
       "name": "SA Laz-500",
       "level": 51,
-      "used": 1,
+      "used": 2,
       "types": [
+       "Apex Attachment",
        "Versatile"
       ]
      },
@@ -3755,7 +3867,11 @@
      },
      {
       "name": "FSS IS300",
-      "level": 67
+      "level": 67,
+      "used": 1,
+      "types": [
+       "Apex Attachment"
+      ]
      }
     ],
     "Optic": [
@@ -3818,8 +3934,9 @@
      {
       "name": "IOTA-D",
       "level": 35,
-      "used": 1,
+      "used": 2,
       "types": [
+       "Apex Attachment",
        "Versatile"
       ]
      },
@@ -3864,8 +3981,9 @@
      {
       "name": "HYN-Meipeul",
       "level": 8,
-      "used": 1,
+      "used": 2,
       "types": [
+       "Apex Attachment",
        "Versatile"
       ]
      },
@@ -3908,8 +4026,9 @@
      {
       "name": "FSS Tac90 Grip",
       "level": 41,
-      "used": 1,
+      "used": 2,
       "types": [
+       "Apex Attachment",
        "Versatile"
       ]
      },
@@ -3933,21 +4052,21 @@
      "name": "Versatile",
      "date": "2026-11-06",
      "url": "https://codmunity.gg/weapon/mw4/hyeon-burst",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "CODMunity",
      "name": "Close Range",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/hyeon-burst",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "Dexerto",
      "name": "Dexerto build",
      "date": "2026-08-21",
      "url": "https://www.dexerto.com/wikis/modern-warfare-4/weapons/assault-rifles/hyeon-burst/",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     }
    ],
    "calc_gate": {
@@ -3977,7 +4096,7 @@
    "builds": {
     "main": {
      "label": "Versatile",
-     "date": "2026-11-06",
+     "date": "2026-11-20",
      "url": "https://codmunity.gg/weapon/mw4/patriot-xmr",
      "parts": [
       {
@@ -4257,7 +4376,7 @@
      38
     ]
    },
-   "patch_date": "2026-11-13",
+   "patch_date": "2026-11-19",
    "variants": [
     {
      "id": "patriot-xmr-versatile-f6a516",
@@ -4271,14 +4390,14 @@
      ],
      "best_for_source": "default",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/shipment-patriot-xmr-red-dot",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "#5 Patriot XMR Red Dot",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/shipment-patriot-xmr-red-dot"
       }
      ],
@@ -4331,14 +4450,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/patriot-xmr-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Patriot XMR class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/patriot-xmr-class"
       }
      ],
@@ -4392,17 +4511,23 @@
       "Inflation",
       "Hardcore"
      ],
-     "best_for_source": "keyword",
+     "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/patriot-xmr/",
-     "agree": 1,
+     "agree": 2,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/patriot-xmr/"
+      },
+      {
+       "site": "CODMunity",
+       "name": "Versatile",
+       "date": "2026-11-20",
+       "url": "https://codmunity.gg/weapon/mw4/patriot-xmr"
       }
      ],
      "parts": [
@@ -4445,7 +4570,7 @@
      {
       "name": "7.62 NATO Overpressured",
       "level": 7,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -4535,7 +4660,7 @@
      {
       "name": "35 Round Mag",
       "level": 44,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -4557,7 +4682,7 @@
      {
       "name": "EXP Undertow Gen. 2",
       "level": 25,
-      "used": 2,
+      "used": 3,
       "types": [
        "Versatile"
       ]
@@ -4685,7 +4810,7 @@
      {
       "name": "EXP TR-Wrap",
       "level": 3,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -4729,7 +4854,7 @@
      {
       "name": "FSS Tac90 Grip",
       "level": 8,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -4763,24 +4888,17 @@
    "dropped": [
     {
      "site": "CODMunity",
-     "name": "Versatile",
-     "date": "2026-11-06",
-     "url": "https://codmunity.gg/weapon/mw4/patriot-xmr",
-     "reason": "before the 2026-11-13 patch"
-    },
-    {
-     "site": "CODMunity",
      "name": "Close Range",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/patriot-xmr",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "Dexerto",
      "name": "Dexerto build",
      "date": "2026-08-21",
      "url": "https://www.dexerto.com/wikis/modern-warfare-4/weapons/assault-rifles/patriot-xmr/",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     }
    ],
    "calc_gate": {
@@ -5094,7 +5212,7 @@
      12
     ]
    },
-   "patch_date": "2026-11-13",
+   "patch_date": "2026-11-19",
    "variants": [
     {
      "id": "kastov-762-long-range-8aeca7",
@@ -5111,26 +5229,26 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/kastov-762-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Kastov 762 class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/kastov-762-class"
       },
       {
        "site": "MW4 Intel",
        "name": "Kastov Lane Control",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/kastov-lane-control"
       },
       {
        "site": "MW4 Intel",
        "name": "Kastov Lane Holder",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/combat-outpost-kastov-lane-holder"
       }
      ],
@@ -5184,23 +5302,17 @@
       "Inflation",
       "Hardcore"
      ],
-     "best_for_source": "type",
+     "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/kastov-762/",
-     "agree": 2,
+     "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/kastov-762/"
-      },
-      {
-       "site": "CODMunity",
-       "name": "Versatile",
-       "date": "2026-11-13",
-       "url": "https://codmunity.gg/weapon/mw4/kastov-762"
       }
      ],
      "parts": [
@@ -5235,66 +5347,6 @@
      "site_kit": null,
      "notes": [],
      "source_text": "Slow at 600 RPM, but it hits harder than any other AR. Best for holding a lane and winning long-range fights."
-    },
-    {
-     "id": "kastov-762-close-range-9ec5c0",
-     "type": "Close Range",
-     "label": "Close Range",
-     "best_for": [
-      "Hardpoint",
-      "Hijack",
-      "Kill Confirmed",
-      "Drop Zone",
-      "Free-for-All",
-      "Grind",
-      "Possession",
-      "Infected"
-     ],
-     "best_for_source": "type",
-     "label_note": null,
-     "date": "2026-11-13",
-     "url": "https://codmunity.gg/weapon/mw4/kastov-762",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "CODMunity",
-       "name": "Close Range",
-       "date": "2026-11-13",
-       "url": "https://codmunity.gg/weapon/mw4/kastov-762"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Muzzle",
-       "name": "Ivanov QR600",
-       "level": 65
-      },
-      {
-       "slot": "Laser",
-       "name": "Schlager Visiv-5",
-       "level": 30
-      },
-      {
-       "slot": "Stock",
-       "name": "Kastov Dogfighter 27",
-       "level": 42
-      },
-      {
-       "slot": "Rear Grip",
-       "name": "Hanbit TechGrip",
-       "level": 4
-      },
-      {
-       "slot": "Magazine",
-       "name": "45 Round Mag 7.62",
-       "level": 10
-      }
-     ],
-     "alternatives": [],
-     "apex_on": true,
-     "site_kit": null,
-     "notes": [],
-     "source_text": null
     }
    ],
    "published": [],
@@ -5315,7 +5367,7 @@
      {
       "name": "7.62 Soviet Overpressured",
       "level": 48,
-      "used": 2,
+      "used": 1,
       "types": [
        "Versatile"
       ]
@@ -5341,7 +5393,7 @@
      {
       "name": "FJX Ghostfire 16.3\"",
       "level": 61,
-      "used": 2,
+      "used": 1,
       "types": [
        "Versatile"
       ]
@@ -5368,9 +5420,8 @@
      {
       "name": "Schlager Visiv-5",
       "level": 30,
-      "used": 4,
+      "used": 3,
       "types": [
-       "Close Range",
        "Long Range",
        "Versatile"
       ]
@@ -5396,10 +5447,9 @@
      {
       "name": "45 Round Mag 7.62",
       "level": 10,
-      "used": 3,
+      "used": 1,
       "types": [
-       "Versatile",
-       "Close Range"
+       "Versatile"
       ]
      },
      {
@@ -5442,11 +5492,7 @@
      },
      {
       "name": "Ivanov QR600",
-      "level": 65,
-      "used": 1,
-      "types": [
-       "Close Range"
-      ]
+      "level": 65
      }
     ],
     "Optic": [
@@ -5543,10 +5589,9 @@
      {
       "name": "Hanbit TechGrip",
       "level": 4,
-      "used": 3,
+      "used": 1,
       "types": [
-       "Versatile",
-       "Close Range"
+       "Versatile"
       ]
      },
      {
@@ -5587,11 +5632,7 @@
      },
      {
       "name": "Kastov Dogfighter 27",
-      "level": 42,
-      "used": 1,
-      "types": [
-       "Close Range"
-      ]
+      "level": 42
      },
      {
       "name": "No Stock",
@@ -5627,7 +5668,7 @@
      {
       "name": "FSS Tac90 Grip",
       "level": 47,
-      "used": 2,
+      "used": 1,
       "types": [
        "Versatile"
       ]
@@ -5648,11 +5689,25 @@
    },
    "dropped": [
     {
+     "site": "CODMunity",
+     "name": "Versatile",
+     "date": "2026-11-13",
+     "url": "https://codmunity.gg/weapon/mw4/kastov-762",
+     "reason": "before the 2026-11-19 patch"
+    },
+    {
+     "site": "CODMunity",
+     "name": "Close Range",
+     "date": "2026-11-13",
+     "url": "https://codmunity.gg/weapon/mw4/kastov-762",
+     "reason": "before the 2026-11-19 patch"
+    },
+    {
      "site": "Dexerto",
      "name": "Dexerto build",
      "date": "2026-08-21",
      "url": "https://www.dexerto.com/wikis/modern-warfare-4/weapons/assault-rifles/kastov-762/",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     }
    ],
    "calc_gate": {
@@ -5988,14 +6043,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/axion-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Axion class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/axion-class"
       }
      ],
@@ -6051,14 +6106,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/axion/",
      "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/axion/"
       }
      ],
@@ -6742,7 +6797,7 @@
      34
     ]
    },
-   "patch_date": "2026-11-13",
+   "patch_date": "2026-11-19",
    "variants": [
     {
      "id": "oden-versatile-1311f5",
@@ -6756,14 +6811,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/oden-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Oden class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/oden-class"
       }
      ],
@@ -6819,14 +6874,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/oden/",
      "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/oden/"
       }
      ],
@@ -7155,28 +7210,28 @@
      "name": "Versatile",
      "date": "2026-11-06",
      "url": "https://codmunity.gg/weapon/mw4/oden",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "CODMunity",
      "name": "Close Range",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/oden",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "CODMunity",
      "name": "Apex Attachment",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/oden",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "Dexerto",
      "name": "Dexerto build",
      "date": "2026-10-20",
      "url": "https://www.dexerto.com/wikis/modern-warfare-4/weapons/assault-rifles/oden/",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     }
    ],
    "calc_gate": {
@@ -7498,7 +7553,7 @@
      62
     ]
    },
-   "patch_date": "2026-11-13",
+   "patch_date": "2026-11-19",
    "variants": [
     {
      "id": "cronen-squall-versatile-8b24e8",
@@ -7512,14 +7567,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/cronen-squall-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Cronen Squall class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/cronen-squall-class"
       }
      ],
@@ -7575,14 +7630,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/cronen-squall/",
      "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/cronen-squall/"
       }
      ],
@@ -7931,28 +7986,28 @@
      "name": "Versatile",
      "date": "2026-11-06",
      "url": "https://codmunity.gg/weapon/mw4/cronen-squall",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "CODMunity",
      "name": "Close Range",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/cronen-squall",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "CODMunity",
      "name": "Apex Attachment",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/cronen-squall",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "Dexerto",
      "name": "Dexerto build",
      "date": "2026-10-20",
      "url": "https://www.dexerto.com/wikis/modern-warfare-4/weapons/assault-rifles/cronen-squall/",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     }
    ],
    "calc_gate": {
@@ -8252,32 +8307,32 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/shipment-vel-46-snap-shredder",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "#2 VEL 46 Snap Shredder",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/shipment-vel-46-snap-shredder"
       },
       {
        "site": "MW4 Intel",
        "name": "VEL 46 Forward Shredder",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/frontline-vel-46-forward-shredder"
       },
       {
        "site": "MW4 Intel",
        "name": "VEL 46 Shredder",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/vel-46-shredder"
       },
       {
        "site": "MW4 Intel",
        "name": "VEL 46 class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/vel-46-class"
       }
      ],
@@ -8328,14 +8383,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/pro-hydra-afro-vel-46",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "HyDra / Afro VEL 46",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/pro-hydra-afro-vel-46"
       }
      ],
@@ -8392,14 +8447,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/vel-46/",
      "agree": 2,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/vel-46/"
       },
       {
@@ -9102,7 +9157,7 @@
     },
     "early": {
      "label": "Early game",
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/iso-nightshade/",
      "complete_level": 16,
      "parts": [
@@ -9303,7 +9358,7 @@
      60
     ]
    },
-   "patch_date": "2026-11-13",
+   "patch_date": "2026-11-19",
    "variants": [
     {
      "id": "iso-nightshade-versatile-c173f2",
@@ -9317,14 +9372,14 @@
      ],
      "best_for_source": "default",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/shipment-iso-nightshade-silent",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "#3 Silent ISO Nightshade",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/shipment-iso-nightshade-silent"
       }
      ],
@@ -9375,14 +9430,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/pro-hydra-iso-nightshade",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "HyDra ISO Nightshade",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/pro-hydra-iso-nightshade"
       }
      ],
@@ -9439,32 +9494,32 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/hardpoint-iso-hill-rush",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "ISO Hill Rush",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/hardpoint-iso-hill-rush"
       },
       {
        "site": "MW4 Intel",
        "name": "ISO Nightshade Rush",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/iso-nightshade-rush"
       },
       {
        "site": "MW4 Intel",
        "name": "ISO Nightshade class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/iso-nightshade-class"
       },
       {
        "site": "MW4 Intel",
        "name": "Krait P68 class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/krait-p68-class"
       }
      ],
@@ -9518,14 +9573,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/pro-shotzzy-iso-nightshade",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Shotzzy ISO Nightshade",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/pro-shotzzy-iso-nightshade"
       }
      ],
@@ -9572,14 +9627,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/pro-simp-iso-nightshade",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Simp ISO Nightshade",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/pro-simp-iso-nightshade"
       }
      ],
@@ -9626,23 +9681,17 @@
       "Inflation",
       "Hardcore"
      ],
-     "best_for_source": "type",
+     "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/iso-nightshade/",
-     "agree": 2,
+     "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/iso-nightshade/"
-      },
-      {
-       "site": "CODMunity",
-       "name": "Versatile",
-       "date": "2026-11-13",
-       "url": "https://codmunity.gg/weapon/mw4/iso-nightshade"
       }
      ],
      "parts": [
@@ -9684,7 +9733,7 @@
      "site": "Infil",
      "label": "Early game",
      "complete_level": 16,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/iso-nightshade/",
      "parts": [
       {
@@ -9809,7 +9858,7 @@
      {
       "name": "40 Round Mag",
       "level": 10,
-      "used": 2,
+      "used": 1,
       "types": [
        "Versatile"
       ]
@@ -9841,7 +9890,7 @@
      {
       "name": "XRK Herder 40",
       "level": 17,
-      "used": 3,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -9968,7 +10017,7 @@
      {
       "name": "ZLR Veloci Gen.2",
       "level": 60,
-      "used": 2,
+      "used": 1,
       "types": [
        "Versatile"
       ]
@@ -10004,7 +10053,7 @@
      {
       "name": "Demo Kilo90 Stock",
       "level": 47,
-      "used": 2,
+      "used": 1,
       "types": [
        "Versatile"
       ]
@@ -10038,7 +10087,7 @@
      {
       "name": "FSS Tac90 Grip",
       "level": 55,
-      "used": 3,
+      "used": 2,
       "types": [
        "Versatile",
        "Pro (Ranked)"
@@ -10053,17 +10102,24 @@
    "dropped": [
     {
      "site": "CODMunity",
+     "name": "Versatile",
+     "date": "2026-11-13",
+     "url": "https://codmunity.gg/weapon/mw4/iso-nightshade",
+     "reason": "before the 2026-11-19 patch"
+    },
+    {
+     "site": "CODMunity",
      "name": "Close Range",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/iso-nightshade",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "Dexerto",
      "name": "Dexerto build",
      "date": "2026-08-21",
      "url": "https://www.dexerto.com/wikis/modern-warfare-4/weapons/submachine-guns/iso-nightshade/",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     }
    ],
    "calc_gate": {
@@ -10329,7 +10385,7 @@
      7
     ]
    },
-   "patch_date": "2026-11-13",
+   "patch_date": "2026-11-19",
    "variants": [
     {
      "id": "ppsh-41-versatile-cd68ad",
@@ -10343,14 +10399,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/ppsh-41-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "PPSh-41 class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/ppsh-41-class"
       }
      ],
@@ -10406,14 +10462,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/ppsh-41/",
      "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/ppsh-41/"
       }
      ],
@@ -10720,28 +10776,28 @@
      "name": "Versatile",
      "date": "2026-11-06",
      "url": "https://codmunity.gg/weapon/mw4/ppsh-41",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "CODMunity",
      "name": "Close Range",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/ppsh-41",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "CODMunity",
      "name": "Apex Attachment",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/ppsh-41",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "Dexerto",
      "name": "Dexerto build",
      "date": "2026-08-21",
      "url": "https://www.dexerto.com/wikis/modern-warfare-4/weapons/submachine-guns/pp-41/",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     }
    ],
    "calc_gate": {
@@ -10771,7 +10827,7 @@
    "builds": {
     "main": {
      "label": "Versatile",
-     "date": "2026-11-13",
+     "date": "2026-11-20",
      "url": "https://codmunity.gg/weapon/mw4/wz-55-striga",
      "parts": [
       {
@@ -11037,20 +11093,20 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/hijack-striga-spike-runner",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Striga Spike Runner",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/hijack-striga-spike-runner"
       },
       {
        "site": "MW4 Intel",
        "name": "Wz.55 Striga class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/wz55-striga-class"
       }
      ],
@@ -11106,20 +11162,20 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/wz55-striga/",
      "agree": 2,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/wz55-striga/"
       },
       {
        "site": "CODMunity",
        "name": "Versatile",
-       "date": "2026-11-13",
+       "date": "2026-11-20",
        "url": "https://codmunity.gg/weapon/mw4/wz-55-striga"
       }
      ],
@@ -11686,7 +11742,7 @@
      10
     ]
    },
-   "patch_date": "2026-11-13",
+   "patch_date": "2026-11-19",
    "variants": [
     {
      "id": "x-58-nyx-versatile-e5812c",
@@ -11700,14 +11756,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/x-58-nyx-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "X-58 Nyx class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/x-58-nyx-class"
       }
      ],
@@ -11763,14 +11819,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/x-58-nyx/",
      "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/x-58-nyx/"
       }
      ],
@@ -12053,21 +12109,21 @@
      "name": "Versatile",
      "date": "2026-11-06",
      "url": "https://codmunity.gg/weapon/mw4/x-58-nyx",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "CODMunity",
      "name": "Close Range",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/x-58-nyx",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "Dexerto",
      "name": "Dexerto build",
      "date": "2026-08-21",
      "url": "https://www.dexerto.com/wikis/modern-warfare-4/weapons/submachine-guns/x-58-nyx/",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     }
    ],
    "calc_gate": {
@@ -12305,7 +12361,7 @@
      38
     ]
    },
-   "patch_date": "2026-11-13",
+   "patch_date": "2026-11-19",
    "variants": [
     {
      "id": "csg-35-versatile-93245e",
@@ -12319,14 +12375,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/csg-35-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "CSG-35 class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/csg-35-class"
       }
      ],
@@ -12382,14 +12438,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/csg-35/",
      "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/csg-35/"
       }
      ],
@@ -12642,14 +12698,14 @@
      "name": "Close Range",
      "date": "2026-11-08",
      "url": "https://codmunity.gg/weapon/mw4/csg-35",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "CODMunity",
      "name": "Versatile",
      "date": "2026-11-08",
      "url": "https://codmunity.gg/weapon/mw4/csg-35",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     }
    ],
    "calc_gate": {
@@ -12773,7 +12829,7 @@
     },
     "early": {
      "label": "Early game",
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/rezi-12/",
      "complete_level": 14,
      "parts": [
@@ -12980,7 +13036,7 @@
      14
     ]
    },
-   "patch_date": "2026-11-13",
+   "patch_date": "2026-11-19",
    "variants": [
     {
      "id": "rezi-12-close-range-949503",
@@ -13002,20 +13058,20 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/rezi-12-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Rezi 12 class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/rezi-12-class"
       },
       {
        "site": "MW4 Intel",
        "name": "Rezi Enforcer Breacher",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/hardpoint-rezi-enforcer-breacher"
       }
      ],
@@ -13071,14 +13127,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/rezi-12/",
      "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/rezi-12/"
       }
      ],
@@ -13121,7 +13177,7 @@
      "site": "Infil",
      "label": "Early game",
      "complete_level": 14,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/rezi-12/",
      "parts": [
       {
@@ -13475,21 +13531,21 @@
      "name": "Versatile",
      "date": "2026-11-06",
      "url": "https://codmunity.gg/weapon/mw4/rezi-12",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "CODMunity",
      "name": "Close Range",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/rezi-12",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "Dexerto",
      "name": "Dexerto build",
      "date": "2026-08-21",
      "url": "https://www.dexerto.com/wikis/modern-warfare-4/weapons/shotguns/rezi-12/",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     }
    ],
    "calc_gate": {
@@ -13777,20 +13833,20 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/warlord-class",
      "agree": 2,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Warlord class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/warlord-class"
       },
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/warlord/"
       }
      ],
@@ -14126,7 +14182,7 @@
    "builds": {
     "main": {
      "label": "Versatile",
-     "date": "2026-11-06",
+     "date": "2026-11-21",
      "url": "https://codmunity.gg/weapon/mw4/finn-lmg",
      "parts": [
       {
@@ -14368,7 +14424,7 @@
      29
     ]
    },
-   "patch_date": "2026-11-13",
+   "patch_date": "2026-11-19",
    "variants": [
     {
      "id": "finn-lmg-long-range-3218a0",
@@ -14385,20 +14441,20 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/domination-finn-flag-anchor",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "FiNN Flag Anchor",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/domination-finn-flag-anchor"
       },
       {
        "site": "MW4 Intel",
        "name": "FiNN LMG class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/finn-lmg-class"
       }
      ],
@@ -14443,7 +14499,7 @@
      "source_text": "Big belt and a mine on the flank route let one player lock down a held flag. Pre-aim before contact to hide the slow aim time. Use the 100 rounds to hold objectives without reloading. Fire in bursts with the Apex to avoid overheating."
     },
     {
-     "id": "finn-lmg-versatile-77d041",
+     "id": "finn-lmg-versatile-0d8f07",
      "type": "Versatile",
      "label": "Versatile",
      "best_for": [
@@ -14452,20 +14508,31 @@
       "Inflation",
       "Hardcore"
      ],
-     "best_for_source": "keyword",
+     "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/finn-lmg/",
-     "agree": 1,
+     "agree": 2,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/finn-lmg/"
+      },
+      {
+       "site": "CODMunity",
+       "name": "Versatile",
+       "date": "2026-11-21",
+       "url": "https://codmunity.gg/weapon/mw4/finn-lmg"
       }
      ],
      "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "EXP V-TAC Suppressor",
+       "level": 0
+      },
       {
        "slot": "Laser",
        "name": "SZ Gen.6 PEQ",
@@ -14597,7 +14664,7 @@
        "close": 72.0,
        "range": 18.5
       },
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -14673,7 +14740,11 @@
       "score": {
        "close": -25.6,
        "range": 73.1
-      }
+      },
+      "used": 2,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "FSS IS300",
@@ -14880,7 +14951,7 @@
        "close": 20.6,
        "range": 68.0
       },
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -14910,7 +14981,7 @@
        "close": 15.6,
        "range": 51.7
       },
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -14940,7 +15011,7 @@
        "close": 10.0,
        "range": 40.0
       },
-      "used": 3,
+      "used": 4,
       "types": [
        "Versatile",
        "Long Range"
@@ -14967,31 +15038,24 @@
    "dropped": [
     {
      "site": "CODMunity",
-     "name": "Versatile",
-     "date": "2026-11-06",
-     "url": "https://codmunity.gg/weapon/mw4/finn-lmg",
-     "reason": "before the 2026-11-13 patch"
-    },
-    {
-     "site": "CODMunity",
      "name": "Close Range",
      "date": "2026-11-11",
      "url": "https://codmunity.gg/weapon/mw4/finn-lmg",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "CODMunity",
      "name": "Apex Attachment",
      "date": "2026-11-11",
      "url": "https://codmunity.gg/weapon/mw4/finn-lmg",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     },
     {
      "site": "Dexerto",
      "name": "Dexerto build",
      "date": "2026-08-21",
      "url": "https://www.dexerto.com/wikis/modern-warfare-4/weapons/light-machine-guns/finn-lmg/",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     }
    ],
    "calc_gate": {
@@ -15021,13 +15085,13 @@
    "builds": {
     "main": {
      "label": "Versatile",
-     "date": "2026-11-06",
+     "date": "2026-11-21",
      "url": "https://codmunity.gg/weapon/mw4/type-73",
      "parts": [
       {
        "slot": "Muzzle",
-       "name": "Ivanov QR600",
-       "level": 12,
+       "name": "Gauge-12 Mono",
+       "level": 43,
        "stand_in": {
         "slot": "Stock",
         "name": "No Stock",
@@ -15042,8 +15106,8 @@
       },
       {
        "slot": "Optic",
-       "name": "ZLR Type C",
-       "level": 49,
+       "name": "SZ SRE-7",
+       "level": 23,
        "stand_in": null
       },
       {
@@ -15063,24 +15127,30 @@
        "stand_in": null
       }
      ],
-     "apex_on": false,
+     "apex_on": true,
      "notes": []
     },
     "close": {
      "label": "Close Range",
-     "date": "2026-11-07",
+     "date": "2026-11-20",
      "url": "https://codmunity.gg/weapon/mw4/type-73",
      "parts": [
       {
        "slot": "Muzzle",
-       "name": "Ivanov QR600",
-       "level": 12,
+       "name": "Gauge-12 Mono",
+       "level": 43,
+       "stand_in": null
+      },
+      {
+       "slot": "Laser",
+       "name": "Schlager Visiv-5",
+       "level": 27,
        "stand_in": null
       },
       {
        "slot": "Optic",
-       "name": "ZLR Type C",
-       "level": 49,
+       "name": "SZ SRE-7",
+       "level": 23,
        "stand_in": null
       },
       {
@@ -15090,32 +15160,18 @@
        "stand_in": null
       },
       {
-       "slot": "Rear Grip",
-       "name": "Assault-L9 Wood Grip",
-       "level": 51,
-       "stand_in": {
-        "slot": "Rear Grip",
-        "name": "Assault-L5 Grip",
-        "level": 44
-       }
-      },
-      {
        "slot": "Underbarrel",
        "name": "Bruen Renegade Grip",
        "level": 50,
-       "stand_in": {
-        "slot": "Laser",
-        "name": "Schlager Visiv-5",
-        "level": 27
-       }
+       "stand_in": null
       }
      ],
-     "apex_on": false,
+     "apex_on": true,
      "notes": []
     },
     "early": {
      "label": "Early game",
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/type-73/",
      "complete_level": 12,
      "parts": [
@@ -15324,7 +15380,7 @@
      49
     ]
    },
-   "patch_date": "2026-11-06",
+   "patch_date": "2026-11-19",
    "variants": [
     {
      "id": "type-73-long-range-0f960d",
@@ -15341,20 +15397,20 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/type-73-hardpoint-anchor",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Type 73 Hardpoint Anchor",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/type-73-hardpoint-anchor"
       },
       {
        "site": "MW4 Intel",
        "name": "Type 73 class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/type-73-class"
       }
      ],
@@ -15399,9 +15455,9 @@
      "source_text": "Bomb Squad + Trophy keep you alive on a contested hill. Pre-aim the routes into the objective. Use the Assault Apex for mid-range fights rather than holding points. Carry a fast secondary for close threats."
     },
     {
-     "id": "type-73-apex-attachment-3a4758",
-     "type": "Apex Attachment",
-     "label": "Apex Attachment",
+     "id": "type-73-versatile-c95f29",
+     "type": "Versatile",
+     "label": "Versatile",
      "best_for": [
       "TDM",
       "Frontline",
@@ -15417,41 +15473,35 @@
       "Infected"
      ],
      "best_for_source": "type",
-     "label_note": "needs max level (Apex)",
-     "date": "2026-11-14",
+     "label_note": null,
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/type-73/",
      "agree": 2,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/type-73/"
       },
       {
        "site": "CODMunity",
-       "name": "Apex Attachment",
-       "date": "2026-11-07",
+       "name": "Versatile",
+       "date": "2026-11-21",
        "url": "https://codmunity.gg/weapon/mw4/type-73"
       },
       {
        "site": "CODMunity",
        "name": "Close Range",
-       "date": "2026-11-07",
-       "url": "https://codmunity.gg/weapon/mw4/type-73"
-      },
-      {
-       "site": "CODMunity",
-       "name": "Versatile",
-       "date": "2026-11-06",
+       "date": "2026-11-20",
        "url": "https://codmunity.gg/weapon/mw4/type-73"
       }
      ],
      "parts": [
       {
        "slot": "Muzzle",
-       "name": "Ivanov QR600",
-       "level": 12
+       "name": "Gauge-12 Mono",
+       "level": 43
       },
       {
        "slot": "Laser",
@@ -15460,8 +15510,8 @@
       },
       {
        "slot": "Optic",
-       "name": "ZLR Type C",
-       "level": 49
+       "name": "SZ SRE-7",
+       "level": 23
       },
       {
        "slot": "Rear Grip",
@@ -15475,12 +15525,6 @@
       }
      ],
      "alternatives": [
-      {
-       "slot": "Optic",
-       "name": "SZ SRE-7",
-       "level": 23,
-       "site": "CODMunity"
-      },
       {
        "slot": "Stock",
        "name": "No Stock",
@@ -15499,7 +15543,7 @@
      "site": "Infil",
      "label": "Early game",
      "complete_level": 12,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/type-73/",
      "parts": [
       {
@@ -15603,7 +15647,7 @@
       "used": 3,
       "types": [
        "Versatile",
-       "Apex Attachment"
+       "Close Range"
       ]
      },
      {
@@ -15638,11 +15682,8 @@
      {
       "name": "Ivanov QR600",
       "level": 12,
-      "used": 5,
+      "used": 1,
       "types": [
-       "Versatile",
-       "Close Range",
-       "Apex Attachment",
        "Early game"
       ]
      },
@@ -15660,7 +15701,12 @@
      },
      {
       "name": "Gauge-12 Mono",
-      "level": 43
+      "level": 43,
+      "used": 3,
+      "types": [
+       "Versatile",
+       "Close Range"
+      ]
      },
      {
       "name": "EXP R3000-V",
@@ -15708,9 +15754,10 @@
      {
       "name": "SZ SRE-7",
       "level": 23,
-      "used": 1,
+      "used": 3,
       "types": [
-       "Apex Attachment"
+       "Versatile",
+       "Close Range"
       ]
      },
      {
@@ -15751,12 +15798,7 @@
      },
      {
       "name": "ZLR Type C",
-      "level": 49,
-      "used": 3,
-      "types": [
-       "Versatile",
-       "Close Range"
-      ]
+      "level": 49
      },
      {
       "name": "VLK Rize-40",
@@ -15800,11 +15842,9 @@
      {
       "name": "Assault-L9 Wood Grip",
       "level": 51,
-      "used": 4,
+      "used": 2,
       "types": [
-       "Versatile",
-       "Close Range",
-       "Apex Attachment"
+       "Versatile"
       ]
      }
     ],
@@ -15834,11 +15874,10 @@
      {
       "name": "Bruen Renegade Grip",
       "level": 50,
-      "used": 6,
+      "used": 5,
       "types": [
        "Versatile",
        "Close Range",
-       "Apex Attachment",
        "Long Range"
       ]
      }
@@ -15850,15 +15889,15 @@
      "name": "Dexerto build",
      "date": "2026-08-21",
      "url": "https://www.dexerto.com/wikis/modern-warfare-4/weapons/light-machine-guns/type-73/",
-     "reason": "before the 2026-11-06 patch"
+     "reason": "before the 2026-11-19 patch"
     }
    ],
    "calc_gate": {
     "pass": false,
-    "matched": 2,
+    "matched": 3,
     "of": 5,
     "profile": "range",
-    "reason": "2 of 5 slots match the CODMunity build"
+    "reason": "3 of 5 slots match the CODMunity build"
    }
   },
   {
@@ -16142,14 +16181,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/apoc-338-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "APOC-338 class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/apoc-338-class"
       }
      ],
@@ -16213,14 +16252,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/apoc-338/",
      "agree": 2,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/apoc-338/"
       },
       {
@@ -16714,7 +16753,7 @@
     },
     "early": {
      "label": "Early game",
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/oris-8-6/",
      "complete_level": 14,
      "parts": [
@@ -16978,26 +17017,26 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/mojave-357-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Mojave .357 class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/mojave-357-class"
       },
       {
        "site": "MW4 Intel",
        "name": "Oris 8.6 Aggressive Sniper",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/oris-8-6-aggressive-sniper"
       },
       {
        "site": "MW4 Intel",
        "name": "Oris 8.6 class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/oris-86-class"
       }
      ],
@@ -17055,14 +17094,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/oris-8-6/",
      "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/oris-8-6/"
       }
      ],
@@ -17107,7 +17146,7 @@
      "site": "Infil",
      "label": "Early game",
      "complete_level": 14,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/oris-8-6/",
      "parts": [
       {
@@ -17801,7 +17840,7 @@
    "builds": {
     "main": {
      "label": "Versatile",
-     "date": "2026-11-14",
+     "date": "2026-11-20",
      "url": "https://codmunity.gg/weapon/mw4/mosin-nagant",
      "parts": [
       {
@@ -17848,7 +17887,7 @@
     },
     "close": {
      "label": "Close Range",
-     "date": "2026-11-14",
+     "date": "2026-11-20",
      "url": "https://codmunity.gg/weapon/mw4/mosin-nagant",
      "parts": [
       {
@@ -18077,7 +18116,7 @@
      43
     ]
    },
-   "patch_date": "2026-11-13",
+   "patch_date": "2026-11-19",
    "variants": [
     {
      "id": "mosin-nagant-versatile-3f3ef6",
@@ -18091,14 +18130,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/mosin-nagant-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Mosin-Nagant class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/mosin-nagant-class"
       }
      ],
@@ -18143,6 +18182,65 @@
      "source_text": "Bolt-action marksman; the Harpoon Apex adds a retrievable bayonet shot. Stay within about 40 metres to keep the one-shot kill. Pre-aim common routes instead of reacting. Carry a fast sidearm for anyone who closes the distance."
     },
     {
+     "id": "mosin-nagant-versatile-b06282",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "type",
+     "label_note": null,
+     "date": "2026-11-24",
+     "url": "https://infil.app/loadouts/mosin-nagant/",
+     "agree": 2,
+     "sources": [
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-11-24",
+       "url": "https://infil.app/loadouts/mosin-nagant/"
+      },
+      {
+       "site": "CODMunity",
+       "name": "Versatile",
+       "date": "2026-11-20",
+       "url": "https://codmunity.gg/weapon/mw4/mosin-nagant"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "330TC2 Gridlock",
+       "level": 37
+      },
+      {
+       "slot": "Barrel",
+       "name": "Mosin S762 Barrel",
+       "level": 60
+      },
+      {
+       "slot": "Bolt",
+       "name": "TV-Light 7-Bolt",
+       "level": 57
+      },
+      {
+       "slot": "Stock",
+       "name": "Lockwood Eagle Stock",
+       "level": 27
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": null,
+     "notes": [
+      "Cronen R808 dropped: iron sights only (no big scope rule)"
+     ],
+     "source_text": "An old bolt-action that still hits hard at long range. It is the last marksman rifle to unlock, and its Apex adds a bayonet you can fire at people and pick back up."
+    },
+    {
      "id": "mosin-nagant-apex-attachment-fa5877",
      "type": "Apex Attachment",
      "label": "Apex Attachment",
@@ -18154,14 +18252,14 @@
      ],
      "best_for_source": "type",
      "label_note": "needs max level (Apex)",
-     "date": "2026-11-14",
+     "date": "2026-11-20",
      "url": "https://codmunity.gg/weapon/mw4/mosin-nagant",
      "agree": 1,
      "sources": [
       {
        "site": "CODMunity",
        "name": "Apex Attachment",
-       "date": "2026-11-14",
+       "date": "2026-11-20",
        "url": "https://codmunity.gg/weapon/mw4/mosin-nagant"
       }
      ],
@@ -18214,14 +18312,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-20",
      "url": "https://codmunity.gg/weapon/mw4/mosin-nagant",
      "agree": 1,
      "sources": [
       {
        "site": "CODMunity",
        "name": "Close Range",
-       "date": "2026-11-14",
+       "date": "2026-11-20",
        "url": "https://codmunity.gg/weapon/mw4/mosin-nagant"
       }
      ],
@@ -18254,65 +18352,6 @@
       "Cronen R808 dropped: iron sights only (no big scope rule)"
      ],
      "source_text": null
-    },
-    {
-     "id": "mosin-nagant-versatile-b06282",
-     "type": "Versatile",
-     "label": "Versatile",
-     "best_for": [
-      "TDM",
-      "Frontline",
-      "Inflation",
-      "Hardcore"
-     ],
-     "best_for_source": "type",
-     "label_note": null,
-     "date": "2026-11-14",
-     "url": "https://codmunity.gg/weapon/mw4/mosin-nagant",
-     "agree": 2,
-     "sources": [
-      {
-       "site": "CODMunity",
-       "name": "Versatile",
-       "date": "2026-11-14",
-       "url": "https://codmunity.gg/weapon/mw4/mosin-nagant"
-      },
-      {
-       "site": "Infil",
-       "name": "Endgame",
-       "date": "2026-11-14",
-       "url": "https://infil.app/loadouts/mosin-nagant/"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Muzzle",
-       "name": "330TC2 Gridlock",
-       "level": 37
-      },
-      {
-       "slot": "Barrel",
-       "name": "Mosin S762 Barrel",
-       "level": 60
-      },
-      {
-       "slot": "Bolt",
-       "name": "TV-Light 7-Bolt",
-       "level": 57
-      },
-      {
-       "slot": "Stock",
-       "name": "Lockwood Eagle Stock",
-       "level": 27
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": null,
-     "notes": [
-      "Cronen R808 dropped: iron sights only (no big scope rule)"
-     ],
-     "source_text": "An old bolt-action that still hits hard at long range. It is the last marksman rifle to unlock, and its Apex adds a bayonet you can fire at people and pick back up."
     }
    ],
    "published": [],
@@ -18639,7 +18678,7 @@
      "name": "Dexerto build",
      "date": "2026-10-20",
      "url": "https://www.dexerto.com/wikis/modern-warfare-4/weapons/marksman-rifles/mosin-nagant/",
-     "reason": "before the 2026-11-13 patch"
+     "reason": "before the 2026-11-19 patch"
     }
    ],
    "calc_gate": {
@@ -19183,7 +19222,7 @@
     },
     "early": {
      "label": "Early game",
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/kg-7-vulcan/",
      "complete_level": 14,
      "parts": [
@@ -19441,32 +19480,32 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/50-gs-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": ".50 GS class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/50-gs-class"
       },
       {
        "site": "MW4 Intel",
        "name": "KG-7 + ISO Overkill",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/search-and-destroy-kg-7-iso-overkill"
       },
       {
        "site": "MW4 Intel",
        "name": "KG-7 Vulcan + ISO (Overkill)",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/kg-7-vulcan-iso-overkill"
       },
       {
        "site": "MW4 Intel",
        "name": "KG-7 Vulcan class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/kg-7-vulcan-class"
       }
      ],
@@ -19525,14 +19564,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/kg-7-vulcan/",
      "agree": 2,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/kg-7-vulcan/"
       },
       {
@@ -19701,7 +19740,7 @@
      "site": "Infil",
      "label": "Early game",
      "complete_level": 14,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/kg-7-vulcan/",
      "parts": [
       {
@@ -20461,20 +20500,20 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/combat-outpost-signal-50-support",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Signal 50 Support",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/combat-outpost-signal-50-support"
       },
       {
        "site": "MW4 Intel",
        "name": "Signal 50 class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/signal-50-class"
       }
      ],
@@ -20533,14 +20572,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/signal-50/",
      "agree": 2,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/signal-50/"
       },
       {
@@ -21354,20 +21393,20 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-16",
+     "date": "2026-11-24",
      "url": "https://mw4intel.app/loadouts/astaroth-57-class",
      "agree": 4,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Astaroth .57 class",
-       "date": "2026-11-16",
+       "date": "2026-11-24",
        "url": "https://mw4intel.app/loadouts/astaroth-57-class"
       },
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/astaroth-57/"
       },
       {
@@ -21957,14 +21996,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/sang-9mm/",
      "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/sang-9mm/"
       }
      ],
@@ -22393,14 +22432,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/krait-p68/",
      "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/krait-p68/"
       }
      ],
@@ -22893,14 +22932,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/50-gs/",
      "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/50-gs/"
       }
      ],
@@ -23443,14 +23482,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-14",
+     "date": "2026-11-24",
      "url": "https://infil.app/loadouts/mojave-357/",
      "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-14",
+       "date": "2026-11-24",
        "url": "https://infil.app/loadouts/mojave-357/"
       }
      ],
