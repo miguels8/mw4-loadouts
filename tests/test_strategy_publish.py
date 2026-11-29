@@ -41,11 +41,20 @@ class PublishThroughAPullRequest(unittest.TestCase):
         self.assertIn("push -u origin data/strategy-20261129T180000Z", t)
         self.assertIn("pr create", t)
         self.assertIn("--base main", t)
-        self.assertIn("pr merge https://github.com/miguels8/mw4-loadouts/pull/99 --squash --delete-branch", t)
+        self.assertIn("pr merge --repo miguels8/mw4-loadouts https://github.com/miguels8/mw4-loadouts/pull/99 --squash --delete-branch", t)
         order = [" ".join(c) for c in sh.calls]
         merged = next(i for i, c in enumerate(order) if "pr merge" in c)
         self.assertTrue(any("checkout -q main" in c for c in order[merged:]), "back on main after the merge")
         self.assertTrue(any(" pull --ff-only" in c for c in order[merged:]), "main brought up to date after the merge")
+
+    def test_gh_names_the_repository_because_a_systemd_unit_has_no_checkout_as_its_working_directory(self):
+        sh = Recorder()
+        S.publish("/clone", NOW, sh)
+        gh = [c for c in sh.calls if c[0] == "gh" and c[1:3] in (["pr", "create"], ["pr", "merge"])]
+        self.assertEqual(len(gh), 2)
+        for c in gh:
+            self.assertIn("--repo", c)
+            self.assertEqual(c[c.index("--repo") + 1], "miguels8/mw4-loadouts")
 
     def test_never_pushes_main_and_never_bypasses_protection(self):
         sh = Recorder()

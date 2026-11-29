@@ -71,7 +71,7 @@ jobs:
         id: datapr
         # After the deploy, so a refused or conflicting pull request can never keep the site stale. Runs when a source
         # failed too (the other guns still refreshed) but never on data that failed its tests.
-        if: always() && github.event_name != 'push' && steps.refresh.outputs.changed == 'true' && steps.datacheck.outcome == 'success'
+        if: always() && github.event_name != 'push' && github.ref == 'refs/heads/main' && steps.refresh.outputs.changed == 'true' && steps.datacheck.outcome == 'success'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |

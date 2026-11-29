@@ -24,6 +24,7 @@ import mw4_common as C  # noqa: E402
 ASK = "/home/santo/.hermes/scripts/ask_opencode_go.py"
 MAX_CALLS = 20
 MAX_ATTEMPTS = 2
+GH_REPO = "miguels8/mw4-loadouts"
 
 
 def pending(weapons, strat):
@@ -114,10 +115,12 @@ def publish(repo, now, sh=_sh):
             print(f"{what} failed: {out}", file=sys.stderr)
             sh(["git", "-C", repo, "checkout", "-q", "main"])
             return 1
-    code, url = sh(["gh", "pr", "create", "--base", "main", "--head", branch, "--title", f"data: strategy notes {now}",
+    # --repo: the unit's working directory is not a checkout, so gh cannot find the repository by itself
+    code, url = sh(["gh", "pr", "create", "--repo", GH_REPO, "--base", "main", "--head", branch,
+                    "--title", f"data: strategy notes {now}",
                     "--body", "Automatic strategy notes from the MiguelPC timer: a cheap summary of each new variant's own site text."])
     if code == 0:
-        code, out = sh(["gh", "pr", "merge", url.splitlines()[-1], "--squash", "--delete-branch"])
+        code, out = sh(["gh", "pr", "merge", "--repo", GH_REPO, url.splitlines()[-1], "--squash", "--delete-branch"])
         url = out if code != 0 else url
     if code != 0:
         print(f"pull request failed: {url}", file=sys.stderr)

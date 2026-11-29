@@ -90,6 +90,11 @@ class DeployDoesNotDependOnPushingToMain(unittest.TestCase):
         self.assertIn("changed == 'true'", s["if"])
         self.assertIn("datacheck", s["if"])           # the refreshed data passed its tests
 
+    def test_data_pull_request_only_from_main(self):
+        """A manual run of another branch must never open a "data" pull request that carries that branch's code."""
+        s = self.ss[index(self.ss, lambda s: "gh pr create" in s["run"])]
+        self.assertIn("github.ref == 'refs/heads/main'", s["if"])
+
     def test_refreshed_data_is_tested_before_anything_publishes_it(self):
         chk = index(self.ss, lambda s: s["id"] == "datacheck")
         self.assertIsNotNone(chk, "no step tests the refreshed data")
