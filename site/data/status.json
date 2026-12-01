@@ -1,11 +1,11 @@
 {
- "checked_at": "2026-11-29T18:07:22Z",
- "checked": "2026-11-29",
- "last_attempt": "2026-11-29T18:07:22Z",
+ "checked_at": "2026-12-01T02:34:59Z",
+ "checked": "2026-12-01",
+ "last_attempt": "2026-12-01T02:34:59Z",
  "failed": [],
  "guns": 30,
- "changes": 35,
- "data_hash": "245e2f8fcf9ef5ccbf5c40f7db90614acf68728c0791106a844d513b1d3e9257",
+ "changes": 0,
+ "data_hash": "6b2b7d2d406d6218a3bd246235d0e217ddf9f643a98c3de46e03e63bb8709523",
  "patch": {
   "date": "2026-11-19",
   "name": "Nov 19 tuning update",
