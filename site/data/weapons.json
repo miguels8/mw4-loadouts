@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "checked": "2026-11-29",
+ "checked": "2026-12-01",
  "season": "Season 1",
  "sources": [
   "https://codmunity.gg/weapon/mw4/<gun>",
@@ -369,20 +369,20 @@
      ],
      "best_for_source": "type",
      "label_note": "needs max level (Apex)",
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/cronen-osprey-suppressed",
      "agree": 3,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Cronen Osprey Suppressed",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/cronen-osprey-suppressed"
       },
       {
        "site": "MW4 Intel",
        "name": "Cronen Osprey class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/cronen-osprey-class"
       },
       {
@@ -1211,14 +1211,14 @@
      ],
      "best_for_source": "default",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/shipment-m4-suppressed-laser",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "#1 Suppressed M4",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/shipment-m4-suppressed-laser"
       }
      ],
@@ -1269,14 +1269,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/pro-dashy-m4",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Dashy M4",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/pro-dashy-m4"
       }
      ],
@@ -1327,32 +1327,32 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/m4-all-rounder",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "M4 All-Rounder",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/m4-all-rounder"
       },
       {
        "site": "MW4 Intel",
        "name": "M4 Defuse Cover",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/hijack-m4-defuse-cover"
       },
       {
        "site": "MW4 Intel",
        "name": "M4 Flag Control",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/domination-m4-flag-control"
       },
       {
        "site": "MW4 Intel",
        "name": "M4 class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/m4-class"
       }
      ],
@@ -1413,14 +1413,14 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/search-and-destroy-suppressed-m4-entry",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Suppressed M4 Entry",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/search-and-destroy-suppressed-m4-entry"
       }
      ],
@@ -2320,38 +2320,38 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/shipment-han-86-fold-rush",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "#4 Han 86 Fold-Stock Rush",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/shipment-han-86-fold-rush"
       },
       {
        "site": "MW4 Intel",
        "name": "Han 86 Push",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/frontline-han-86-push"
       },
       {
        "site": "MW4 Intel",
        "name": "Han 86 Starter",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/han-86-starter"
       },
       {
        "site": "MW4 Intel",
        "name": "Han 86 class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/han-86-class"
       },
       {
        "site": "MW4 Intel",
        "name": "SANG 9mm class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/sang-9mm-class"
       }
      ],
@@ -2402,14 +2402,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/pro-alluka-han-86",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Alluka Han 86",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/pro-alluka-han-86"
       }
      ],
@@ -2456,14 +2456,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/pro-beans-han-86",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Beans Han 86",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/pro-beans-han-86"
       }
      ],
@@ -2510,14 +2510,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/pro-drazah-han-86",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Drazah Han 86",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/pro-drazah-han-86"
       }
      ],
@@ -2564,14 +2564,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/pro-ghosty-han-86",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Ghosty Han 86",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/pro-ghosty-han-86"
       }
      ],
@@ -2618,14 +2618,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/pro-simp-han-86",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Simp Han 86",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/pro-simp-han-86"
       }
      ],
@@ -3550,6 +3550,69 @@
    "patch_date": "2026-11-19",
    "variants": [
     {
+     "id": "hyeon-burst-versatile-afada2",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-11-30",
+     "url": "https://mw4intel.app/loadouts/hyeon-burst-class",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "Hyeon Burst class",
+       "date": "2026-11-30",
+       "url": "https://mw4intel.app/loadouts/hyeon-burst-class"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Optic",
+       "name": "SZ Prima-4 Dot",
+       "level": 30
+      },
+      {
+       "slot": "Laser",
+       "name": "SA Laz-500",
+       "level": 51
+      },
+      {
+       "slot": "Barrel",
+       "name": "Mugi Hwando-Z3 520.7mm",
+       "level": null
+      },
+      {
+       "slot": "Muzzle",
+       "name": "ZLR Reverb90",
+       "level": 19
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Fireline Grip",
+       "level": 7
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": {
+      "perk1": "Ghost",
+      "perk2": "Ninja",
+      "perk3": "Battle Hardened",
+      "tactical": "Flash Grenade",
+      "lethal": "Frag Grenade",
+      "field": "Portable Radar"
+     },
+     "notes": [],
+     "source_text": "Ranged burst rifle; missed bursts hurt its TTK, so fight from mid-range lanes. Fire your second burst as the first one's recoil settles, not as fast as you can press. Run a fast sidearm or Overkill SMG for doorways where the burst delay gets you killed. Hold lanes rather than pushing; let enemies walk into your first burst."
+    },
+    {
      "id": "hyeon-burst-apex-attachment-437ff3",
      "type": "Apex Attachment",
      "label": "Apex Attachment",
@@ -3606,69 +3669,6 @@
       "IOTA-D in place of its ammunition part is Miguel's own pick"
      ],
      "source_text": null
-    },
-    {
-     "id": "hyeon-burst-versatile-afada2",
-     "type": "Versatile",
-     "label": "Versatile",
-     "best_for": [
-      "TDM",
-      "Frontline",
-      "Inflation",
-      "Hardcore"
-     ],
-     "best_for_source": "keyword",
-     "label_note": null,
-     "date": "2026-11-24",
-     "url": "https://mw4intel.app/loadouts/hyeon-burst-class",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "Hyeon Burst class",
-       "date": "2026-11-24",
-       "url": "https://mw4intel.app/loadouts/hyeon-burst-class"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Optic",
-       "name": "SZ Prima-4 Dot",
-       "level": 30
-      },
-      {
-       "slot": "Laser",
-       "name": "SA Laz-500",
-       "level": 51
-      },
-      {
-       "slot": "Barrel",
-       "name": "Mugi Hwando-Z3 520.7mm",
-       "level": null
-      },
-      {
-       "slot": "Muzzle",
-       "name": "ZLR Reverb90",
-       "level": 19
-      },
-      {
-       "slot": "Underbarrel",
-       "name": "FSS Fireline Grip",
-       "level": 7
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": {
-      "perk1": "Ghost",
-      "perk2": "Ninja",
-      "perk3": "Battle Hardened",
-      "tactical": "Flash Grenade",
-      "lethal": "Frag Grenade",
-      "field": "Portable Radar"
-     },
-     "notes": [],
-     "source_text": "Ranged burst rifle; missed bursts hurt its TTK, so fight from mid-range lanes. Fire your second burst as the first one's recoil settles, not as fast as you can press. Run a fast sidearm or Overkill SMG for doorways where the burst delay gets you killed. Hold lanes rather than pushing; let enemies walk into your first burst."
     },
     {
      "id": "hyeon-burst-versatile-9ba8b8",
@@ -4390,14 +4390,14 @@
      ],
      "best_for_source": "default",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/shipment-patriot-xmr-red-dot",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "#5 Patriot XMR Red Dot",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/shipment-patriot-xmr-red-dot"
       }
      ],
@@ -4450,14 +4450,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/patriot-xmr-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Patriot XMR class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/patriot-xmr-class"
       }
      ],
@@ -5229,26 +5229,26 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/kastov-762-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Kastov 762 class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/kastov-762-class"
       },
       {
        "site": "MW4 Intel",
        "name": "Kastov Lane Control",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/kastov-lane-control"
       },
       {
        "site": "MW4 Intel",
        "name": "Kastov Lane Holder",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/combat-outpost-kastov-lane-holder"
       }
      ],
@@ -6043,14 +6043,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/axion-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Axion class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/axion-class"
       }
      ],
@@ -6811,14 +6811,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/oden-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Oden class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/oden-class"
       }
      ],
@@ -7567,14 +7567,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/cronen-squall-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Cronen Squall class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/cronen-squall-class"
       }
      ],
@@ -8307,32 +8307,32 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/shipment-vel-46-snap-shredder",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "#2 VEL 46 Snap Shredder",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/shipment-vel-46-snap-shredder"
       },
       {
        "site": "MW4 Intel",
        "name": "VEL 46 Forward Shredder",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/frontline-vel-46-forward-shredder"
       },
       {
        "site": "MW4 Intel",
        "name": "VEL 46 Shredder",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/vel-46-shredder"
       },
       {
        "site": "MW4 Intel",
        "name": "VEL 46 class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/vel-46-class"
       }
      ],
@@ -8383,14 +8383,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/pro-hydra-afro-vel-46",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "HyDra / Afro VEL 46",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/pro-hydra-afro-vel-46"
       }
      ],
@@ -9372,14 +9372,14 @@
      ],
      "best_for_source": "default",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/shipment-iso-nightshade-silent",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "#3 Silent ISO Nightshade",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/shipment-iso-nightshade-silent"
       }
      ],
@@ -9430,14 +9430,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/pro-hydra-iso-nightshade",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "HyDra ISO Nightshade",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/pro-hydra-iso-nightshade"
       }
      ],
@@ -9494,32 +9494,32 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/hardpoint-iso-hill-rush",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "ISO Hill Rush",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/hardpoint-iso-hill-rush"
       },
       {
        "site": "MW4 Intel",
        "name": "ISO Nightshade Rush",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/iso-nightshade-rush"
       },
       {
        "site": "MW4 Intel",
        "name": "ISO Nightshade class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/iso-nightshade-class"
       },
       {
        "site": "MW4 Intel",
        "name": "Krait P68 class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/krait-p68-class"
       }
      ],
@@ -9573,14 +9573,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/pro-shotzzy-iso-nightshade",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Shotzzy ISO Nightshade",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/pro-shotzzy-iso-nightshade"
       }
      ],
@@ -9627,14 +9627,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/pro-simp-iso-nightshade",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Simp ISO Nightshade",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/pro-simp-iso-nightshade"
       }
      ],
@@ -10399,14 +10399,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/ppsh-41-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "PPSh-41 class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/ppsh-41-class"
       }
      ],
@@ -11093,20 +11093,20 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/hijack-striga-spike-runner",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Striga Spike Runner",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/hijack-striga-spike-runner"
       },
       {
        "site": "MW4 Intel",
        "name": "Wz.55 Striga class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/wz55-striga-class"
       }
      ],
@@ -11756,14 +11756,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/x-58-nyx-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "X-58 Nyx class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/x-58-nyx-class"
       }
      ],
@@ -12375,14 +12375,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/csg-35-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "CSG-35 class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/csg-35-class"
       }
      ],
@@ -13058,20 +13058,20 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/rezi-12-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Rezi 12 class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/rezi-12-class"
       },
       {
        "site": "MW4 Intel",
        "name": "Rezi Enforcer Breacher",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/hardpoint-rezi-enforcer-breacher"
       }
      ],
@@ -13833,14 +13833,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/warlord-class",
      "agree": 2,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Warlord class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/warlord-class"
       },
       {
@@ -14441,20 +14441,20 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/domination-finn-flag-anchor",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "FiNN Flag Anchor",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/domination-finn-flag-anchor"
       },
       {
        "site": "MW4 Intel",
        "name": "FiNN LMG class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/finn-lmg-class"
       }
      ],
@@ -15397,20 +15397,20 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/type-73-hardpoint-anchor",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Type 73 Hardpoint Anchor",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/type-73-hardpoint-anchor"
       },
       {
        "site": "MW4 Intel",
        "name": "Type 73 class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/type-73-class"
       }
      ],
@@ -16181,14 +16181,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/apoc-338-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "APOC-338 class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/apoc-338-class"
       }
      ],
@@ -17017,26 +17017,26 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/mojave-357-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Mojave .357 class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/mojave-357-class"
       },
       {
        "site": "MW4 Intel",
        "name": "Oris 8.6 Aggressive Sniper",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/oris-8-6-aggressive-sniper"
       },
       {
        "site": "MW4 Intel",
        "name": "Oris 8.6 class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/oris-86-class"
       }
      ],
@@ -18130,14 +18130,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/mosin-nagant-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Mosin-Nagant class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/mosin-nagant-class"
       }
      ],
@@ -19480,32 +19480,32 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/50-gs-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": ".50 GS class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/50-gs-class"
       },
       {
        "site": "MW4 Intel",
        "name": "KG-7 + ISO Overkill",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/search-and-destroy-kg-7-iso-overkill"
       },
       {
        "site": "MW4 Intel",
        "name": "KG-7 Vulcan + ISO (Overkill)",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/kg-7-vulcan-iso-overkill"
       },
       {
        "site": "MW4 Intel",
        "name": "KG-7 Vulcan class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/kg-7-vulcan-class"
       }
      ],
@@ -20500,20 +20500,20 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/combat-outpost-signal-50-support",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Signal 50 Support",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/combat-outpost-signal-50-support"
       },
       {
        "site": "MW4 Intel",
        "name": "Signal 50 class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/signal-50-class"
       }
      ],
@@ -21393,14 +21393,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-11-30",
      "url": "https://mw4intel.app/loadouts/astaroth-57-class",
      "agree": 4,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Astaroth .57 class",
-       "date": "2026-11-24",
+       "date": "2026-11-30",
        "url": "https://mw4intel.app/loadouts/astaroth-57-class"
       },
       {
