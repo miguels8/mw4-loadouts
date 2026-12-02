@@ -1,17 +1,17 @@
 {
- "checked_at": "2026-12-02T15:09:29Z",
+ "checked_at": "2026-12-02T19:05:09Z",
  "checked": "2026-12-02",
- "last_attempt": "2026-12-02T15:09:29Z",
+ "last_attempt": "2026-12-02T19:05:09Z",
  "failed": [],
  "guns": 30,
- "changes": 0,
- "data_hash": "6b2b7d2d406d6218a3bd246235d0e217ddf9f643a98c3de46e03e63bb8709523",
+ "changes": 72,
+ "data_hash": "e547150603221e32c200d7798bbbb1f16dbf91686d7d5c037ba3793e7a698438",
  "patch": {
-  "date": "2026-11-19",
-  "name": "Nov 19 tuning update",
-  "source": "https://infil.app/patches/",
-  "seen_at": "2026-11-29T18:07:22Z"
+  "date": "2026-12-02",
+  "name": "Balance change on CODMunity",
+  "source": "https://codmunity.gg/weapon/mw4/",
+  "seen_at": "2026-12-02T19:05:09Z"
  },
- "variants": 78,
- "dropped": 71
+ "variants": 30,
+ "dropped": 153
 }
