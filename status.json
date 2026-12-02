@@ -1,17 +1,17 @@
 {
- "checked_at": "2026-12-02T19:05:09Z",
+ "checked_at": "2026-12-02T23:04:27Z",
  "checked": "2026-12-02",
- "last_attempt": "2026-12-02T19:05:09Z",
+ "last_attempt": "2026-12-02T23:04:27Z",
  "failed": [],
  "guns": 30,
- "changes": 72,
- "data_hash": "e547150603221e32c200d7798bbbb1f16dbf91686d7d5c037ba3793e7a698438",
+ "changes": 71,
+ "data_hash": "ec048de211e1d30bce4fbe3a098abca1e3f170622d4abe2177f708af23fe4e11",
  "patch": {
   "date": "2026-12-02",
-  "name": "Balance change on CODMunity",
-  "source": "https://codmunity.gg/weapon/mw4/",
-  "seen_at": "2026-12-02T19:05:09Z"
+  "name": "Season 1 Reloaded",
+  "source": "https://infil.app/patches/",
+  "seen_at": "2026-12-02T23:04:27Z"
  },
- "variants": 30,
- "dropped": 153
+ "variants": 35,
+ "dropped": 147
 }
