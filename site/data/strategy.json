@@ -424,5 +424,11 @@
   "model": "opencode-go pool (ask_opencode_go.py default)",
   "at": "2026-12-03T03:47:00Z",
   "attempts": 1
+ },
+ "type-73-close-range-785673": {
+  "text": "Use this LMG for close-range fights and lean on its high fire rate. Activate Apex to switch to a small top-mounted magazine of explosive rounds. Expect much heavier recoil while Apex is active.",
+  "model": "opencode-go pool (ask_opencode_go.py default)",
+  "at": "2026-12-03T15:47:00Z",
+  "attempts": 1
  }
 }
