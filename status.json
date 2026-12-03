@@ -1,11 +1,11 @@
 {
- "checked_at": "2026-12-03T07:04:13Z",
+ "checked_at": "2026-12-03T11:04:41Z",
  "checked": "2026-12-03",
- "last_attempt": "2026-12-03T07:04:13Z",
+ "last_attempt": "2026-12-03T11:04:41Z",
  "failed": [],
  "guns": 30,
  "changes": 0,
- "data_hash": "815b99d56b383fded74c804ae799681e6619735a17b45051e0b9ae6970f24a6c",
+ "data_hash": "b947c17fa319b4827fa11154afdc989339604049018d13d6aea3e08b5fb9e41f",
  "patch": {
   "date": "2026-12-02",
   "name": "Season 1 Reloaded",
