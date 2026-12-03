@@ -363,7 +363,7 @@
      "label_note": null,
      "date": "2026-12-03",
      "url": "https://mw4intel.app/loadouts/cronen-osprey-suppressed",
-     "agree": 2,
+     "agree": 3,
      "sources": [
       {
        "site": "MW4 Intel",
@@ -376,6 +376,12 @@
        "name": "Cronen Osprey class",
        "date": "2026-12-03",
        "url": "https://mw4intel.app/loadouts/cronen-osprey-class"
+      },
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/cronen-osprey/"
       },
       {
        "site": "CODMunity",
@@ -443,7 +449,7 @@
      {
       "name": "5.56 NATO Overpressured",
       "level": 63,
-      "used": 3,
+      "used": 4,
       "types": [
        "Versatile"
       ]
@@ -501,7 +507,7 @@
      {
       "name": "60 Round Mag",
       "level": 42,
-      "used": 3,
+      "used": 4,
       "types": [
        "Versatile"
       ]
@@ -535,7 +541,7 @@
      {
       "name": "XRK Mil-Tac Suppressor",
       "level": 34,
-      "used": 3,
+      "used": 4,
       "types": [
        "Versatile"
       ]
@@ -651,7 +657,7 @@
      {
       "name": "Cronen 56",
       "level": 67,
-      "used": 3,
+      "used": 4,
       "types": [
        "Versatile"
       ]
@@ -683,7 +689,7 @@
      {
       "name": "FSS Tac90 Grip",
       "level": 6,
-      "used": 3,
+      "used": 4,
       "types": [
        "Versatile"
       ]
@@ -727,13 +733,6 @@
      "name": "Apex Attachment",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/cronen-osprey",
-     "reason": "before the 2026-12-02 patch"
-    },
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/cronen-osprey/",
      "reason": "before the 2026-12-02 patch"
     },
     {
@@ -1976,7 +1975,7 @@
     },
     "early": {
      "label": "Early game",
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/han-86/",
      "complete_level": 7,
      "parts": [
@@ -2578,7 +2577,7 @@
      "source_text": "Aim for the head; Season 1 made headshots worth more. Use it to learn recoil and range before moving to harder rifles. A strong DMZ choice where control beats raw speed."
     },
     {
-     "id": "han-86-versatile-0e89c7",
+     "id": "han-86-versatile-ebcbf8",
      "type": "Versatile",
      "label": "Versatile",
      "best_for": [
@@ -2587,30 +2586,29 @@
       "Inflation",
       "Hardcore"
      ],
-     "best_for_source": "type",
+     "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/han-86/",
-     "agree": 2,
+     "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-24",
+       "date": "2026-12-03",
        "url": "https://infil.app/loadouts/han-86/"
-      },
-      {
-       "site": "CODMunity",
-       "name": "Versatile",
-       "date": "2026-11-21",
-       "url": "https://codmunity.gg/weapon/mw4/han-86"
       }
      ],
      "parts": [
       {
-       "slot": "Barrel",
-       "name": "HAN 86 Silenced 413mm",
-       "level": 55
+       "slot": "Muzzle",
+       "name": "XRK Mil-Tac Suppressor",
+       "level": 44
+      },
+      {
+       "slot": "Laser",
+       "name": "Schlager Visiv-5",
+       "level": 46
       },
       {
        "slot": "Optic",
@@ -2623,14 +2621,9 @@
        "level": 2
       },
       {
-       "slot": "Ammunition",
-       "name": "5.56 NATO Overpressured",
-       "level": 59
-      },
-      {
-       "slot": "Underbarrel",
-       "name": "FSS Tac90 Grip",
-       "level": 54
+       "slot": "Magazine",
+       "name": "45 Round Mag",
+       "level": 51
       }
      ],
      "alternatives": [],
@@ -2694,6 +2687,62 @@
      "site_kit": null,
      "notes": [],
      "source_text": null
+    },
+    {
+     "id": "han-86-versatile-0e89c7",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "type",
+     "label_note": null,
+     "date": "2026-11-21",
+     "url": "https://codmunity.gg/weapon/mw4/han-86",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "CODMunity",
+       "name": "Versatile",
+       "date": "2026-11-21",
+       "url": "https://codmunity.gg/weapon/mw4/han-86"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Barrel",
+       "name": "HAN 86 Silenced 413mm",
+       "level": 55
+      },
+      {
+       "slot": "Optic",
+       "name": "ZLR Type C",
+       "level": 27
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "FTAC Griplord 80",
+       "level": 2
+      },
+      {
+       "slot": "Ammunition",
+       "name": "5.56 NATO Overpressured",
+       "level": 59
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Tac90 Grip",
+       "level": 54
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": null,
+     "notes": [],
+     "source_text": null
     }
    ],
    "published": [
@@ -2701,7 +2750,7 @@
      "site": "Infil",
      "label": "Early game",
      "complete_level": 7,
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/han-86/",
      "parts": [
       {
@@ -2749,7 +2798,7 @@
      {
       "name": "5.56 NATO Overpressured",
       "level": 59,
-      "used": 3,
+      "used": 2,
       "types": [
        "Versatile",
        "Apex Attachment"
@@ -2788,7 +2837,7 @@
      {
       "name": "HAN 86 Silenced 413mm",
       "level": 55,
-      "used": 2,
+      "used": 1,
       "types": [
        "Versatile"
       ]
@@ -2831,7 +2880,7 @@
      {
       "name": "Schlager Visiv-5",
       "level": 46,
-      "used": 5,
+      "used": 6,
       "types": [
        "Versatile",
        "Close Range"
@@ -2849,7 +2898,11 @@
      },
      {
       "name": "45 Round Mag",
-      "level": 51
+      "level": 51,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      }
     ],
     "Muzzle": [
@@ -2885,7 +2938,11 @@
      },
      {
       "name": "XRK Mil-Tac Suppressor",
-      "level": 44
+      "level": 44,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "FSS IS40",
@@ -3114,7 +3171,7 @@
      {
       "name": "FSS Tac90 Grip",
       "level": 54,
-      "used": 5,
+      "used": 4,
       "types": [
        "Versatile",
        "Apex Attachment",
@@ -3539,10 +3596,16 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-12-02",
-     "url": "https://codmunity.gg/weapon/mw4/hyeon-burst",
-     "agree": 1,
+     "date": "2026-12-03",
+     "url": "https://infil.app/loadouts/hyeon-burst/",
+     "agree": 2,
      "sources": [
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/hyeon-burst/"
+      },
       {
        "site": "CODMunity",
        "name": "Versatile",
@@ -3578,12 +3641,12 @@
       }
      ],
      "alternatives": [],
-     "apex_on": true,
+     "apex_on": false,
      "site_kit": null,
      "notes": [
       "IOTA-D in place of its ammunition part is Miguel's own pick"
      ],
-     "source_text": null
+     "source_text": "A burst-fire rifle for players who aim carefully and pace their shots. At Lvl 68 its Hyperburst Apex adds full-auto fire after the opening burst, so you can keep shooting without re-pulling the trigger."
     }
    ],
    "published": [],
@@ -3614,7 +3677,7 @@
      {
       "name": "Mugi Hwando-Z3 521mm",
       "level": 3,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -3700,7 +3763,7 @@
      {
       "name": "FSS IS40",
       "level": 20,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -3786,7 +3849,7 @@
      {
       "name": "IOTA-D",
       "level": 35,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -3832,7 +3895,7 @@
      {
       "name": "HYN-Meipeul",
       "level": 8,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -3876,7 +3939,7 @@
      {
       "name": "FSS Tac90 Grip",
       "level": 41,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -3908,13 +3971,6 @@
      "name": "Close Range",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/hyeon-burst",
-     "reason": "before the 2026-12-02 patch"
-    },
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/hyeon-burst/",
      "reason": "before the 2026-12-02 patch"
     },
     {
@@ -4356,6 +4412,62 @@
      },
      "notes": [],
      "source_text": "Hard-hitting mid-to-long rifle; carry the pistol for SMG and shotgun range. Fit a larger magazine; 25 rounds disappear in Hardpoint. Play the long lane, not the doorway. Prioritise vertical recoil and aim stability in the build."
+    },
+    {
+     "id": "patriot-xmr-versatile-52265b",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-03",
+     "url": "https://infil.app/loadouts/patriot-xmr/",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/patriot-xmr/"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "EXP Undertow Gen. 2",
+       "level": 25
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "EXP TR-Wrap",
+       "level": 3
+      },
+      {
+       "slot": "Ammunition",
+       "name": "7.62 NATO Overpressured",
+       "level": 7
+      },
+      {
+       "slot": "Magazine",
+       "name": "35 Round Mag",
+       "level": 44
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Tac90 Grip",
+       "level": 8
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": null,
+     "notes": [],
+     "source_text": "A predictable mid-range rifle. Its top build runs a 35-round magazine with Overpressured rounds."
     }
    ],
    "published": [],
@@ -4363,7 +4475,11 @@
     "Ammunition": [
      {
       "name": "7.62 NATO Overpressured",
-      "level": 7
+      "level": 7,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "7.62 NATO High Velocity",
@@ -4449,7 +4565,11 @@
      },
      {
       "name": "35 Round Mag",
-      "level": 44
+      "level": 44,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      }
     ],
     "Muzzle": [
@@ -4468,7 +4588,7 @@
      {
       "name": "EXP Undertow Gen. 2",
       "level": 25,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -4595,7 +4715,11 @@
     "Rear Grip": [
      {
       "name": "EXP TR-Wrap",
-      "level": 3
+      "level": 3,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "Schlager Attack-7 Grip",
@@ -4635,7 +4759,11 @@
     "Underbarrel": [
      {
       "name": "FSS Tac90 Grip",
-      "level": 8
+      "level": 8,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "FSS Beargrip",
@@ -4676,13 +4804,6 @@
      "name": "Close Range",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/patriot-xmr",
-     "reason": "before the 2026-12-02 patch"
-    },
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/patriot-xmr/",
      "reason": "before the 2026-12-02 patch"
     },
     {
@@ -5096,14 +5217,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/kastov-762/",
      "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-24",
+       "date": "2026-12-03",
        "url": "https://infil.app/loadouts/kastov-762/"
       }
      ],
@@ -6652,6 +6773,62 @@
      },
      "notes": [],
      "source_text": "Slow, heavy-hitting rifle for lanes; Fast Hands covers its sluggish reloads. Aim before you peek; its aim speed can't win reaction fights. Count your shots; 20 rounds is only a few kills. Avoid tight maps where SMGs reach you before you can aim."
+    },
+    {
+     "id": "oden-versatile-a2fc2b",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-03",
+     "url": "https://infil.app/loadouts/oden/",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/oden/"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "TV Multical-77",
+       "level": 4
+      },
+      {
+       "slot": "Comb",
+       "name": "NXK-9F Comb",
+       "level": 2
+      },
+      {
+       "slot": "Ammunition",
+       "name": "12.7x55mm Overpressured",
+       "level": 49
+      },
+      {
+       "slot": "Magazine",
+       "name": "30 Round Mag",
+       "level": 10
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Tac90 Grip",
+       "level": 38
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": null,
+     "notes": [],
+     "source_text": "A slower-firing rifle with a low pick rate (about 3%). Its Apex turns it into a semi-automatic sniper rifle, so expect it to play very differently once you reach Lvl 65."
     }
    ],
    "published": [],
@@ -6671,7 +6848,11 @@
      },
      {
       "name": "12.7x55mm Overpressured",
-      "level": 49
+      "level": 49,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "12.7x55mm High Velocity",
@@ -6695,7 +6876,11 @@
     "Comb": [
      {
       "name": "NXK-9F Comb",
-      "level": 2
+      "level": 2,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "KV-R98 Comb",
@@ -6728,7 +6913,7 @@
      {
       "name": "30 Round Mag",
       "level": 10,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -6737,7 +6922,11 @@
     "Muzzle": [
      {
       "name": "TV Multical-77",
-      "level": 4
+      "level": 4,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "Oden Thunder-S",
@@ -6907,7 +7096,11 @@
      },
      {
       "name": "FSS Tac90 Grip",
-      "level": 38
+      "level": 38,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "TV Judicator",
@@ -6943,13 +7136,6 @@
      "name": "Apex Attachment",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/oden",
-     "reason": "before the 2026-12-02 patch"
-    },
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/oden/",
      "reason": "before the 2026-12-02 patch"
     },
     {
@@ -7343,6 +7529,62 @@
      },
      "notes": [],
      "source_text": "The 30-round mag is essential; Munitions Box mainly for ammo-hungry modes. Upgrade the magazine first; 20 rounds is its biggest weakness. Play long lanes where its consistency pays off. Don't challenge SMGs around corners; reposition instead."
+    },
+    {
+     "id": "cronen-squall-versatile-d9ab89",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-03",
+     "url": "https://infil.app/loadouts/cronen-squall/",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/cronen-squall/"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "ZLR Cold Echo",
+       "level": 32
+      },
+      {
+       "slot": "Optic",
+       "name": "ZLR Type C",
+       "level": 62
+      },
+      {
+       "slot": "Comb",
+       "name": "Bryson N40 Comb",
+       "level": 7
+      },
+      {
+       "slot": "Magazine",
+       "name": "30 Round Mag",
+       "level": 10
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Tac90 Grip",
+       "level": 53
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": null,
+     "notes": [],
+     "source_text": "The last assault rifle to unlock. It kills quickly up close and pairs well with a large magazine, and its Apex adds a guided missile you steer with the laser."
     }
    ],
    "published": [],
@@ -7390,7 +7632,11 @@
     "Comb": [
      {
       "name": "Bryson N40 Comb",
-      "level": 7
+      "level": 7,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "EXP FCO-44",
@@ -7439,7 +7685,7 @@
      {
       "name": "30 Round Mag",
       "level": 10,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -7472,7 +7718,11 @@
      },
      {
       "name": "ZLR Cold Echo",
-      "level": 32
+      "level": 32,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "TV Bitelock",
@@ -7571,7 +7821,7 @@
      {
       "name": "ZLR Type C",
       "level": 62,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -7634,7 +7884,11 @@
      },
      {
       "name": "FSS Tac90 Grip",
-      "level": 53
+      "level": 53,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      }
     ]
    },
@@ -7658,13 +7912,6 @@
      "name": "Apex Attachment",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/cronen-squall",
-     "reason": "before the 2026-12-02 patch"
-    },
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/cronen-squall/",
      "reason": "before the 2026-12-02 patch"
     },
     {
@@ -8104,10 +8351,16 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-12-02",
-     "url": "https://codmunity.gg/weapon/mw4/vel-46",
-     "agree": 1,
+     "date": "2026-12-03",
+     "url": "https://infil.app/loadouts/vel-46/",
+     "agree": 2,
      "sources": [
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/vel-46/"
+      },
       {
        "site": "CODMunity",
        "name": "Versatile",
@@ -8143,10 +8396,10 @@
       }
      ],
      "alternatives": [],
-     "apex_on": true,
+     "apex_on": false,
      "site_kit": null,
      "notes": [],
-     "source_text": null
+     "source_text": "The fastest-firing gun on this list. Suited to flanking around the edges of the map and picking up multi-kills."
     }
    ],
    "published": [],
@@ -8183,7 +8436,7 @@
        "close": -6.0,
        "range": -9.0
       },
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -8205,7 +8458,7 @@
        "close": -61.4,
        "range": 74.8
       },
-      "used": 6,
+      "used": 7,
       "types": [
        "Versatile",
        "Close Range",
@@ -8318,7 +8571,7 @@
        "close": -33.9,
        "range": 70.5
       },
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -8543,7 +8796,7 @@
        "close": 22.5,
        "range": 45.0
       },
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -8620,7 +8873,7 @@
        "close": 14.0,
        "range": 42.0
       },
-      "used": 2,
+      "used": 3,
       "types": [
        "Versatile",
        "Pro (Ranked)"
@@ -8663,13 +8916,6 @@
      "name": "Close Range",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/vel-46",
-     "reason": "before the 2026-12-02 patch"
-    },
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/vel-46/",
      "reason": "before the 2026-12-02 patch"
     },
     {
@@ -8801,7 +9047,7 @@
     },
     "early": {
      "label": "Early game",
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/iso-nightshade/",
      "complete_level": 16,
      "parts": [
@@ -9314,6 +9560,62 @@
      "site_kit": null,
      "notes": [],
      "source_text": "Level it first: it's free, it's meta, and it carries you to the later unlocks. Pick 30-round fights carefully; reload behind cover between engagements. Pair it with a rifle through Overkill on maps with long lanes."
+    },
+    {
+     "id": "iso-nightshade-versatile-58eb1e",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-03",
+     "url": "https://infil.app/loadouts/iso-nightshade/",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/iso-nightshade/"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "XRK Herder 40",
+       "level": 17
+      },
+      {
+       "slot": "Stock",
+       "name": "Demo Kilo90 Stock",
+       "level": 47
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "ZLR Veloci Gen.2",
+       "level": 60
+      },
+      {
+       "slot": "Magazine",
+       "name": "40 Round Mag",
+       "level": 10
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Tac90 Grip",
+       "level": 55
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": null,
+     "notes": [],
+     "source_text": "The strongest close-range gun at launch, and one of your two day-one guns. Level it early so its attachment unlocks carry over to compatible guns."
     }
    ],
    "published": [
@@ -9321,7 +9623,7 @@
      "site": "Infil",
      "label": "Early game",
      "complete_level": 16,
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/iso-nightshade/",
      "parts": [
       {
@@ -9445,7 +9747,11 @@
     "Magazine": [
      {
       "name": "40 Round Mag",
-      "level": 10
+      "level": 10,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "50 Round Drum Mag",
@@ -9474,7 +9780,7 @@
      {
       "name": "XRK Herder 40",
       "level": 17,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -9600,7 +9906,11 @@
      },
      {
       "name": "ZLR Veloci Gen.2",
-      "level": 60
+      "level": 60,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      }
     ],
     "Stock": [
@@ -9632,7 +9942,11 @@
      },
      {
       "name": "Demo Kilo90 Stock",
-      "level": 47
+      "level": 47,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "G1-80 Milspec Stock",
@@ -9663,8 +9977,9 @@
      {
       "name": "FSS Tac90 Grip",
       "level": 55,
-      "used": 1,
+      "used": 2,
       "types": [
+       "Versatile",
        "Pro (Ranked)"
       ]
      },
@@ -9687,13 +10002,6 @@
      "name": "Close Range",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/iso-nightshade",
-     "reason": "before the 2026-12-02 patch"
-    },
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/iso-nightshade/",
      "reason": "before the 2026-12-02 patch"
     },
     {
@@ -10031,6 +10339,62 @@
      },
      "notes": [],
      "source_text": "Point-blank shredder; the 53-round mag offsets its fire rate. Build for recoil control; range comes second. Pre-aim before contact to hide its slow aim time. Stay inside its range; switch to a sidearm or Overkill rifle for long lanes."
+    },
+    {
+     "id": "ppsh-41-versatile-83ba9b",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-03",
+     "url": "https://infil.app/loadouts/ppsh-41/",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/ppsh-41/"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "Haebang BAM70",
+       "level": 37
+      },
+      {
+       "slot": "Barrel",
+       "name": "Hanbit RDR-Tiger 50",
+       "level": 33
+      },
+      {
+       "slot": "Stock",
+       "name": "Hanbit Janggun-H9",
+       "level": 25
+      },
+      {
+       "slot": "Ammunition",
+       "name": "7.62 Tokarev Overpressured",
+       "level": 9
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Tac90 Grip",
+       "level": 2
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": null,
+     "notes": [],
+     "source_text": "Fires at 1,110 RPM and is built for fights inside rooms. The top build adds a stock and an underbarrel grip to keep it steady a little further out."
     }
    ],
    "published": [],
@@ -10038,7 +10402,11 @@
     "Ammunition": [
      {
       "name": "7.62 Tokarev Overpressured",
-      "level": 9
+      "level": 9,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "7.62 Tokarev Hollow Point",
@@ -10069,7 +10437,7 @@
      {
       "name": "Hanbit RDR-Tiger 50",
       "level": 33,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -10146,7 +10514,11 @@
      },
      {
       "name": "Haebang BAM70",
-      "level": 37
+      "level": 37,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "RX-5 Overstrike",
@@ -10246,7 +10618,11 @@
      },
      {
       "name": "Hanbit Janggun-H9",
-      "level": 25
+      "level": 25,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "MT-L5 Jinhwa",
@@ -10260,7 +10636,11 @@
     "Underbarrel": [
      {
       "name": "FSS Tac90 Grip",
-      "level": 2
+      "level": 2,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "GW Domi-9",
@@ -10300,13 +10680,6 @@
      "name": "Apex Attachment",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/ppsh-41",
-     "reason": "before the 2026-12-02 patch"
-    },
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/ppsh-41/",
      "reason": "before the 2026-12-02 patch"
     },
     {
@@ -10666,6 +11039,62 @@
      },
      "notes": [],
      "source_text": "Blood Rush and Stim keep the Data Spike carrier moving and healed on the run to the Comm Station. Fit a 35 or 50-round magazine as soon as you can. Fight on the move; its mobility is the whole point. Save the Rampage akimbo build for small maps like Shipment."
+    },
+    {
+     "id": "wz-55-striga-versatile-0716c7",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-03",
+     "url": "https://infil.app/loadouts/wz55-striga/",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/wz55-striga/"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "FTAC Silent Recon",
+       "level": 13
+      },
+      {
+       "slot": "Optic",
+       "name": "ZLR Type C",
+       "level": 48
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "Striga Wood Grip",
+       "level": 4
+      },
+      {
+       "slot": "Ammunition",
+       "name": "9mm Makarov Overpressured",
+       "level": 9
+      },
+      {
+       "slot": "Magazine",
+       "name": "35 Round Mag",
+       "level": 10
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": null,
+     "notes": [],
+     "source_text": "Slow for an SMG at 651 RPM, but easy to control and quick to handle. Suits players who prefer accurate shots to spraying."
     }
    ],
    "published": [],
@@ -10673,7 +11102,11 @@
     "Ammunition": [
      {
       "name": "9mm Makarov Overpressured",
-      "level": 9
+      "level": 9,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "9mm Makarov Hollow Point",
@@ -10746,7 +11179,7 @@
      {
       "name": "35 Round Mag",
       "level": 10,
-      "used": 2,
+      "used": 3,
       "types": [
        "Versatile",
        "Close Range"
@@ -10764,7 +11197,11 @@
      },
      {
       "name": "FTAC Silent Recon",
-      "level": 13
+      "level": 13,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "XRK Rampage",
@@ -10843,7 +11280,11 @@
      },
      {
       "name": "ZLR Type C",
-      "level": 48
+      "level": 48,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "Bruen THRM-60 Optic",
@@ -10865,7 +11306,11 @@
     "Rear Grip": [
      {
       "name": "Striga Wood Grip",
-      "level": 4
+      "level": 4,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "Matuzek 532-L Grip",
@@ -10927,13 +11372,6 @@
      "name": "Close Range",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/wz-55-striga",
-     "reason": "before the 2026-12-02 patch"
-    },
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/wz55-striga/",
      "reason": "before the 2026-12-02 patch"
     },
     {
@@ -11259,6 +11697,62 @@
      },
      "notes": [],
      "source_text": "Internally suppressed flanker; low recoil but short damage range. Flank; don't take fair head-on fights. Run Ghost to make full use of the built-in suppressor. The Void Apex is the reason to level it."
+    },
+    {
+     "id": "x-58-nyx-versatile-bdff14",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-03",
+     "url": "https://infil.app/loadouts/x-58-nyx/",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/x-58-nyx/"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Barrel",
+       "name": "Mugi HYU-90 228mm",
+       "level": 5
+      },
+      {
+       "slot": "Stock",
+       "name": "No Stock",
+       "level": 17
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "Mugi-X Wrap",
+       "level": 40
+      },
+      {
+       "slot": "Ammunition",
+       "name": "5.8x21mm Overpressured",
+       "level": 8
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Tac90 Grip",
+       "level": 39
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": null,
+     "notes": [],
+     "source_text": "A steady 800 RPM with very little recoil. None of the top builds bother with a muzzle, which leaves all five slots for handling."
     }
    ],
    "published": [],
@@ -11266,7 +11760,11 @@
     "Ammunition": [
      {
       "name": "5.8x21mm Overpressured",
-      "level": 8
+      "level": 8,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "5.8x21mm Armor Piercing",
@@ -11284,7 +11782,11 @@
     "Barrel": [
      {
       "name": "Mugi HYU-90 228mm",
-      "level": 5
+      "level": 5,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "Eunmil 898 355mm",
@@ -11436,7 +11938,11 @@
      },
      {
       "name": "Mugi-X Wrap",
-      "level": 40
+      "level": 40,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      }
     ],
     "Stock": [
@@ -11447,7 +11953,7 @@
      {
       "name": "No Stock",
       "level": 17,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -11476,7 +11982,11 @@
      },
      {
       "name": "FSS Tac90 Grip",
-      "level": 39
+      "level": 39,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "GW Domi-9",
@@ -11497,13 +12007,6 @@
      "name": "Close Range",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/x-58-nyx",
-     "reason": "before the 2026-12-02 patch"
-    },
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/x-58-nyx/",
      "reason": "before the 2026-12-02 patch"
     },
     {
@@ -11763,19 +12266,29 @@
       "Free-for-All",
       "Grind",
       "Possession",
-      "Infected"
+      "Infected",
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
      ],
      "best_for_source": "type",
      "label_note": null,
      "date": "2026-12-03",
      "url": "https://codmunity.gg/weapon/mw4/csg-35",
-     "agree": 1,
+     "agree": 2,
      "sources": [
       {
        "site": "CODMunity",
        "name": "Close Range",
        "date": "2026-12-03",
        "url": "https://codmunity.gg/weapon/mw4/csg-35"
+      },
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/csg-35/"
       }
      ],
      "parts": [
@@ -11902,7 +12415,7 @@
      {
       "name": "9mm Parabellum Overpressured",
       "level": 6,
-      "used": 3,
+      "used": 4,
       "types": [
        "Close Range",
        "Versatile"
@@ -11965,7 +12478,7 @@
      {
       "name": "40 Round Mag",
       "level": 17,
-      "used": 3,
+      "used": 4,
       "types": [
        "Close Range",
        "Versatile"
@@ -11996,9 +12509,10 @@
      {
       "name": "EXP Forage-Hvy",
       "level": 35,
-      "used": 1,
+      "used": 2,
       "types": [
-       "Close Range"
+       "Close Range",
+       "Versatile"
       ]
      },
      {
@@ -12056,9 +12570,10 @@
      {
       "name": "Matuzek Fire-Pro",
       "level": 39,
-      "used": 1,
+      "used": 2,
       "types": [
-       "Close Range"
+       "Close Range",
+       "Versatile"
       ]
      }
     ],
@@ -12074,9 +12589,10 @@
      {
       "name": "XRK Slight Stock",
       "level": 26,
-      "used": 1,
+      "used": 2,
       "types": [
-       "Close Range"
+       "Close Range",
+       "Versatile"
       ]
      },
      {
@@ -12103,15 +12619,7 @@
      }
     ]
    },
-   "dropped": [
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/csg-35/",
-     "reason": "before the 2026-12-02 patch"
-    }
-   ],
+   "dropped": [],
    "calc_gate": {
     "pass": false,
     "matched": 1,
@@ -12233,7 +12741,7 @@
     },
     "early": {
      "label": "Early game",
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/rezi-12/",
      "complete_level": 14,
      "parts": [
@@ -12518,6 +13026,62 @@
      },
      "notes": [],
      "source_text": "Enforcer objective breacher for explosive-heavy points and tight interiors. Run Ghost and Ninja to reach close range unseen. Use slugs or the Enforcer Apex if you play mid-size maps. Don't challenge long lanes; flank instead."
+    },
+    {
+     "id": "rezi-12-versatile-ecc60c",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-03",
+     "url": "https://infil.app/loadouts/rezi-12/",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/rezi-12/"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "FTAC LTS-707",
+       "level": 45
+      },
+      {
+       "slot": "Bolt",
+       "name": "XRK Quad-80",
+       "level": 49
+      },
+      {
+       "slot": "Stock",
+       "name": "ZLR Tac12 Pro",
+       "level": 34
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "XRK Bygone-39",
+       "level": 51
+      },
+      {
+       "slot": "Guard",
+       "name": "Demo Service-12G",
+       "level": 60
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": null,
+     "notes": [],
+     "source_text": "A shotgun you can use from the first few levels. At the very end of the weapon ladder its Apex turns it into a pump-action that can fire explosive slugs, which reach well past normal shotgun range."
     }
    ],
    "published": [
@@ -12525,7 +13089,7 @@
      "site": "Infil",
      "label": "Early game",
      "complete_level": 14,
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/rezi-12/",
      "parts": [
       {
@@ -12596,7 +13160,11 @@
      },
      {
       "name": "XRK Quad-80",
-      "level": 49
+      "level": 49,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      }
     ],
     "Comb": [
@@ -12616,7 +13184,11 @@
     "Guard": [
      {
       "name": "Demo Service-12G",
-      "level": 60
+      "level": 60,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "Rushline L-WATT20",
@@ -12703,7 +13275,11 @@
      },
      {
       "name": "FTAC LTS-707",
-      "level": 45
+      "level": 45,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "XRK Spine Ripper",
@@ -12808,7 +13384,7 @@
      {
       "name": "XRK Bygone-39",
       "level": 51,
-      "used": 2,
+      "used": 3,
       "types": [
        "Versatile",
        "Close Range"
@@ -12831,7 +13407,11 @@
      },
      {
       "name": "ZLR Tac12 Pro",
-      "level": 34
+      "level": 34,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "TV XR-14 Kilo",
@@ -12870,13 +13450,6 @@
      "name": "Close Range",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/rezi-12",
-     "reason": "before the 2026-12-02 patch"
-    },
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/rezi-12/",
      "reason": "before the 2026-12-02 patch"
     },
     {
@@ -13174,13 +13747,19 @@
      "label_note": null,
      "date": "2026-12-03",
      "url": "https://mw4intel.app/loadouts/warlord-class",
-     "agree": 1,
+     "agree": 2,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Warlord class",
        "date": "2026-12-03",
        "url": "https://mw4intel.app/loadouts/warlord-class"
+      },
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/warlord/"
       }
      ],
      "parts": [
@@ -13244,7 +13823,7 @@
      {
       "name": "NK Gangta-12G",
       "level": 40,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -13254,7 +13833,7 @@
      {
       "name": "L-Strike Bolt",
       "level": 31,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -13326,7 +13905,7 @@
      {
       "name": "Mugi Kalnal-T 12G",
       "level": 46,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -13418,7 +13997,7 @@
      {
       "name": "DV3-Sinsok Grip",
       "level": 8,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -13436,7 +14015,7 @@
      {
       "name": "Mugi Tac-717 Stock",
       "level": 31,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -13478,13 +14057,6 @@
      "name": "Close Range",
      "date": "2026-11-10",
      "url": "https://codmunity.gg/weapon/mw4/warlord",
-     "reason": "before the 2026-12-02 patch"
-    },
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/warlord/",
      "reason": "before the 2026-12-02 patch"
     },
     {
@@ -13837,6 +14409,62 @@
      },
      "notes": [],
      "source_text": "Big belt and a mine on the flank route let one player lock down a held flag. Pre-aim before contact to hide the slow aim time. Use the 100 rounds to hold objectives without reloading. Fire in bursts with the Apex to avoid overheating."
+    },
+    {
+     "id": "finn-lmg-versatile-0d8f07",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-03",
+     "url": "https://infil.app/loadouts/finn-lmg/",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/finn-lmg/"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "EXP V-TAC Suppressor",
+       "level": 0
+      },
+      {
+       "slot": "Laser",
+       "name": "SZ Gen.6 PEQ",
+       "level": 50
+      },
+      {
+       "slot": "Stock",
+       "name": "EXP Bulldog-9",
+       "level": 55
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "FTAC R7 Wrap",
+       "level": 44
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "Bruen Renegade Grip",
+       "level": 51
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": null,
+     "notes": [],
+     "source_text": "The first LMG, open from player Lvl 4. A quiet, easy-to-handle build covers most fights, and its Apex pushes the fire rate higher at the risk of overheating."
     }
    ],
    "published": [],
@@ -13941,7 +14569,11 @@
       "score": {
        "close": 72.0,
        "range": 18.5
-      }
+      },
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "STOVL IRX-6",
@@ -14014,7 +14646,11 @@
       "score": {
        "close": -25.6,
        "range": 73.1
-      }
+      },
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "FSS IS300",
@@ -14220,7 +14856,11 @@
       "score": {
        "close": 20.6,
        "range": 68.0
-      }
+      },
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "Schlager KM60-G",
@@ -14246,7 +14886,11 @@
       "score": {
        "close": 15.6,
        "range": 51.7
-      }
+      },
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "Hanbit Tech50 Gen.5",
@@ -14273,7 +14917,7 @@
        "close": 10.0,
        "range": 40.0
       },
-      "used": 2,
+      "used": 3,
       "types": [
        "Versatile",
        "Long Range"
@@ -14317,13 +14961,6 @@
      "name": "Apex Attachment",
      "date": "2026-11-11",
      "url": "https://codmunity.gg/weapon/mw4/finn-lmg",
-     "reason": "before the 2026-12-02 patch"
-    },
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/finn-lmg/",
      "reason": "before the 2026-12-02 patch"
     },
     {
@@ -15534,14 +16171,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/apoc-338/",
      "agree": 2,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-24",
+       "date": "2026-12-03",
        "url": "https://infil.app/loadouts/apoc-338/"
       },
       {
@@ -16035,7 +16672,7 @@
     },
     "early": {
      "label": "Early game",
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/oris-8-6/",
      "complete_level": 14,
      "parts": [
@@ -16363,6 +17000,64 @@
       "Schlager 7x (a scope above 1x) swapped for ZLR Type C (1x dot, Lv 40): no big scope rule"
      ],
      "source_text": "Revolver sidearm for marksman classes; Fast Hands hides its slow reload. Play inside about 22 metres, where one shot kills. Pre-aim chest height on corners and fire as soon as you aim. Practise in private matches; precision is everything."
+    },
+    {
+     "id": "oris-8-6-versatile-d11d48",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-03",
+     "url": "https://infil.app/loadouts/oris-8-6/",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/oris-8-6/"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "EXP Undertow Gen. 2",
+       "level": 56
+      },
+      {
+       "slot": "Optic",
+       "name": "ZLR Type C",
+       "level": 40
+      },
+      {
+       "slot": "Stock",
+       "name": "SA Dynamo-90 Stock",
+       "level": 66
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "Bruen R7-TC Grip",
+       "level": 30
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Tac90 Grip",
+       "level": 41
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": null,
+     "notes": [
+      "Cronen R808 (a scope above 1x) swapped for ZLR Type C (1x dot, Lv 40): no big scope rule"
+     ],
+     "source_text": "A ten-round marksman rifle built for careful shots at mid range. Its Apex adds three throwing knives on the receiver for quiet kills up close."
     }
    ],
    "published": [
@@ -16370,7 +17065,7 @@
      "site": "Infil",
      "label": "Early game",
      "complete_level": 14,
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/oris-8-6/",
      "parts": [
       {
@@ -16562,7 +17257,11 @@
       "score": {
        "close": -23.4,
        "range": 65.0
-      }
+      },
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "Bruen R12 Gen. 4",
@@ -16825,10 +17524,10 @@
        "close": 0.0,
        "range": 0.0
       },
-      "used": 4,
+      "used": 5,
       "types": [
-       "Long Range",
        "Versatile",
+       "Long Range",
        "Early game"
       ]
      },
@@ -16881,10 +17580,10 @@
        "close": 24.5,
        "range": 49.0
       },
-      "used": 3,
+      "used": 4,
       "types": [
-       "Long Range",
-       "Versatile"
+       "Versatile",
+       "Long Range"
       ]
      },
      {
@@ -16911,7 +17610,11 @@
       "score": {
        "close": 9.6,
        "range": 43.1
-      }
+      },
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "Vectorlite-80S",
@@ -16949,7 +17652,11 @@
       "score": {
        "close": 14.0,
        "range": 42.0
-      }
+      },
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      },
      {
       "name": "FSS Fireline Grip",
@@ -17013,13 +17720,6 @@
      "name": "Apex Attachment",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/oris-8-6",
-     "reason": "before the 2026-12-02 patch"
-    },
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/oris-8-6/",
      "reason": "before the 2026-12-02 patch"
     },
     {
@@ -17399,6 +18099,59 @@
      },
      "notes": [],
      "source_text": "Bolt-action marksman; the Harpoon Apex adds a retrievable bayonet shot. Stay within about 40 metres to keep the one-shot kill. Pre-aim common routes instead of reacting. Carry a fast sidearm for anyone who closes the distance."
+    },
+    {
+     "id": "mosin-nagant-versatile-b06282",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-03",
+     "url": "https://infil.app/loadouts/mosin-nagant/",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/mosin-nagant/"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "330TC2 Gridlock",
+       "level": 37
+      },
+      {
+       "slot": "Barrel",
+       "name": "Mosin S762 Barrel",
+       "level": 60
+      },
+      {
+       "slot": "Bolt",
+       "name": "TV-Light 7-Bolt",
+       "level": 57
+      },
+      {
+       "slot": "Stock",
+       "name": "Lockwood Eagle Stock",
+       "level": 27
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": null,
+     "notes": [
+      "Cronen R808 dropped: iron sights only (no big scope rule)"
+     ],
+     "source_text": "An old bolt-action that still hits hard at long range. It is the last marksman rifle to unlock, and its Apex adds a bayonet you can fire at people and pick back up."
     }
    ],
    "published": [],
@@ -17444,7 +18197,11 @@
      },
      {
       "name": "Mosin S762 Barrel",
-      "level": 60
+      "level": 60,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      }
     ],
     "Bolt": [
@@ -17455,7 +18212,7 @@
      {
       "name": "TV-Light 7-Bolt",
       "level": 57,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -17517,7 +18274,7 @@
      {
       "name": "330TC2 Gridlock",
       "level": 37,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -17653,7 +18410,7 @@
      {
       "name": "Lockwood Eagle Stock",
       "level": 27,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -17714,13 +18471,6 @@
      "name": "Apex Attachment",
      "date": "2026-11-20",
      "url": "https://codmunity.gg/weapon/mw4/mosin-nagant",
-     "reason": "before the 2026-12-02 patch"
-    },
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/mosin-nagant/",
      "reason": "before the 2026-12-02 patch"
     },
     {
@@ -18268,7 +19018,7 @@
     },
     "early": {
      "label": "Early game",
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/kg-7-vulcan/",
      "complete_level": 14,
      "parts": [
@@ -18600,16 +19350,26 @@
      "type": "Sniper",
      "label": "Sniper",
      "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore",
       "S&D",
       "Ground War",
       "Domination"
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-12-02",
-     "url": "https://codmunity.gg/weapon/mw4/kg-7-vulcan",
-     "agree": 1,
+     "date": "2026-12-03",
+     "url": "https://infil.app/loadouts/kg-7-vulcan/",
+     "agree": 2,
      "sources": [
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/kg-7-vulcan/"
+      },
       {
        "site": "CODMunity",
        "name": "Sniper",
@@ -18645,10 +19405,10 @@
       }
      ],
      "alternatives": [],
-     "apex_on": true,
+     "apex_on": false,
      "site_kit": null,
      "notes": [],
-     "source_text": null
+     "source_text": "The sniper rifle you start with, and the one both stat trackers rate highest at launch. It holds ten rounds, more than the other two snipers. Its ladder is long, though: 75 levels to the Apex."
     }
    ],
    "published": [
@@ -18656,7 +19416,7 @@
      "site": "Infil",
      "label": "Early game",
      "complete_level": 14,
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/kg-7-vulcan/",
      "parts": [
       {
@@ -18714,9 +19474,10 @@
      {
       "name": "TT Baem 12\"",
       "level": 5,
-      "used": 2,
+      "used": 3,
       "types": [
        "Sniper",
+       "Versatile",
        "Early game"
       ]
      },
@@ -18757,9 +19518,10 @@
      {
       "name": "TT Type 40 Comb",
       "level": 6,
-      "used": 2,
+      "used": 3,
       "types": [
        "Sniper",
+       "Versatile",
        "Early game"
       ]
      },
@@ -18845,9 +19607,10 @@
      {
       "name": "Ivanov QR600",
       "level": 64,
-      "used": 1,
+      "used": 2,
       "types": [
-       "Sniper"
+       "Sniper",
+       "Versatile"
       ]
      },
      {
@@ -18887,9 +19650,10 @@
      {
       "name": "Schlager 7x",
       "level": 19,
-      "used": 1,
+      "used": 2,
       "types": [
-       "Sniper"
+       "Sniper",
+       "Versatile"
       ]
      },
      {
@@ -19022,9 +19786,10 @@
      {
       "name": "Bruen KG-7 Mk. IV",
       "level": 28,
-      "used": 1,
+      "used": 2,
       "types": [
-       "Sniper"
+       "Sniper",
+       "Versatile"
       ]
      },
      {
@@ -19050,13 +19815,6 @@
      "name": "Close Range",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/kg-7-vulcan",
-     "reason": "before the 2026-12-02 patch"
-    },
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/kg-7-vulcan/",
      "reason": "before the 2026-12-02 patch"
     },
     {
@@ -19495,14 +20253,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/signal-50/",
      "agree": 2,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-24",
+       "date": "2026-12-03",
        "url": "https://infil.app/loadouts/signal-50/"
       },
       {
@@ -20307,13 +21065,19 @@
      "label_note": null,
      "date": "2026-12-03",
      "url": "https://mw4intel.app/loadouts/astaroth-57-class",
-     "agree": 1,
+     "agree": 2,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Astaroth .57 class",
        "date": "2026-12-03",
        "url": "https://mw4intel.app/loadouts/astaroth-57-class"
+      },
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/astaroth-57/"
       }
      ],
      "parts": [
@@ -20343,7 +21107,14 @@
        "level": 44
       }
      ],
-     "alternatives": [],
+     "alternatives": [
+      {
+       "slot": "Stock",
+       "name": "Cronen Strand-BG Stock",
+       "level": 28,
+       "site": "Infil"
+      }
+     ],
      "apex_on": false,
      "site_kit": {
       "perk1": "Ghost",
@@ -20377,7 +21148,7 @@
      {
       "name": "FTAC Crosswind 30\"",
       "level": 4,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -20409,7 +21180,7 @@
      {
       "name": "FSS Moodkiller",
       "level": 5,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -20451,7 +21222,7 @@
      {
       "name": "Schlager 7x",
       "level": 9,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -20545,7 +21316,7 @@
      {
       "name": "FJX S-TAC Grip",
       "level": 44,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -20566,7 +21337,11 @@
      },
      {
       "name": "Cronen Strand-BG Stock",
-      "level": 28
+      "level": 28,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
      }
     ]
    },
@@ -20590,13 +21365,6 @@
      "name": "Apex Attachment",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/astaroth-57",
-     "reason": "before the 2026-12-02 patch"
-    },
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/astaroth-57/",
      "reason": "before the 2026-12-02 patch"
     },
     {
@@ -20820,14 +21588,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/sang-9mm/",
      "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-24",
+       "date": "2026-12-03",
        "url": "https://infil.app/loadouts/sang-9mm/"
       }
      ],
@@ -21256,14 +22024,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/krait-p68/",
      "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-24",
+       "date": "2026-12-03",
        "url": "https://infil.app/loadouts/krait-p68/"
       }
      ],
@@ -21756,14 +22524,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/50-gs/",
      "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-24",
+       "date": "2026-12-03",
        "url": "https://infil.app/loadouts/50-gs/"
       }
      ],
@@ -22306,14 +23074,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/mojave-357/",
      "agree": 1,
      "sources": [
       {
        "site": "Infil",
        "name": "Endgame",
-       "date": "2026-11-24",
+       "date": "2026-12-03",
        "url": "https://infil.app/loadouts/mojave-357/"
       }
      ],
