@@ -1,17 +1,17 @@
 {
- "checked_at": "2026-12-03T15:04:41Z",
+ "checked_at": "2026-12-03T23:20:23Z",
  "checked": "2026-12-03",
- "last_attempt": "2026-12-03T15:04:41Z",
+ "last_attempt": "2026-12-03T23:20:23Z",
  "failed": [],
  "guns": 30,
- "changes": 0,
- "data_hash": "b5ee87b97de0db62b68a84c3e3e09abeaf2879ef0d4e50c8331cf931c9a6fb5e",
+ "changes": 12,
+ "data_hash": "62dca553064a089d7faf4a1fd5678eac6b22d8d2433c0616ff82075595b953e8",
  "patch": {
   "date": "2026-12-02",
   "name": "Season 1 Reloaded",
   "source": "https://infil.app/patches/",
   "seen_at": "2026-12-03T03:04:57Z"
  },
- "variants": 60,
- "dropped": 102
+ "variants": 72,
+ "dropped": 84
 }
