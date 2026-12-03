@@ -1,6 +1,599 @@
 {
  "history": [
   {
+   "date": "2026-12-03",
+   "changes": [
+    {
+     "gun": "Cronen Osprey",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "Versatile",
+     "kind": "variant-added",
+     "source_date": "2026-12-03",
+     "sites": [
+      "MW4 Intel",
+      "MW4 Intel",
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "Cronen Osprey",
+     "build": null,
+     "slot": null,
+     "old": "Apex Attachment",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-30",
+     "sites": [
+      "MW4 Intel",
+      "MW4 Intel",
+      "Infil",
+      "CODMunity",
+      "CODMunity",
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "Cronen Osprey",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-10-28",
+     "sites": [
+      "Dexerto"
+     ]
+    },
+    {
+     "gun": "Cronen Osprey",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    },
+    {
+     "gun": "Hyeon Burst",
+     "build": null,
+     "slot": null,
+     "old": "Apex Attachment",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-24",
+     "sites": [
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "Hyeon Burst",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-19",
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    },
+    {
+     "gun": "Patriot XMR",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-24",
+     "sites": [
+      "Infil",
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "Patriot XMR",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-19",
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    },
+    {
+     "gun": "Axion",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-13",
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    },
+    {
+     "gun": "Oden",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-24",
+     "sites": [
+      "Infil"
+     ]
+    },
+    {
+     "gun": "Oden",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-19",
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    },
+    {
+     "gun": "Cronen Squall",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-24",
+     "sites": [
+      "Infil"
+     ]
+    },
+    {
+     "gun": "Cronen Squall",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-19",
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    },
+    {
+     "gun": "VEL 46",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "Versatile",
+     "kind": "variant-added",
+     "source_date": "2026-12-02",
+     "sites": [
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "VEL 46",
+     "build": null,
+     "slot": null,
+     "old": "Close Range",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-24",
+     "sites": [
+      "Infil",
+      "CODMunity",
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "VEL 46",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-06",
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    },
+    {
+     "gun": "ISO Nightshade",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-24",
+     "sites": [
+      "Infil"
+     ]
+    },
+    {
+     "gun": "ISO Nightshade",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-19",
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    },
+    {
+     "gun": "PPSh-41",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-24",
+     "sites": [
+      "Infil"
+     ]
+    },
+    {
+     "gun": "PPSh-41",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-19",
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    },
+    {
+     "gun": "Wz.55 Striga",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-24",
+     "sites": [
+      "Infil",
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "Wz.55 Striga",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-13",
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    },
+    {
+     "gun": "X-58 Nyx",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-24",
+     "sites": [
+      "Infil"
+     ]
+    },
+    {
+     "gun": "X-58 Nyx",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-19",
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    },
+    {
+     "gun": "CSG-35",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "Versatile",
+     "kind": "variant-added",
+     "source_date": "2026-12-03",
+     "sites": [
+      "CODMunity",
+      "MW4 Intel"
+     ]
+    },
+    {
+     "gun": "CSG-35",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "Close Range",
+     "kind": "variant-added",
+     "source_date": "2026-12-02",
+     "sites": [
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "CSG-35",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-30",
+     "sites": [
+      "MW4 Intel"
+     ]
+    },
+    {
+     "gun": "CSG-35",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-24",
+     "sites": [
+      "Infil"
+     ]
+    },
+    {
+     "gun": "CSG-35",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-19",
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    },
+    {
+     "gun": "Rezi 12",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-24",
+     "sites": [
+      "Infil"
+     ]
+    },
+    {
+     "gun": "Rezi 12",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-19",
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    },
+    {
+     "gun": "Warlord",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-13",
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    },
+    {
+     "gun": "FiNN LMG",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-24",
+     "sites": [
+      "Infil",
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "FiNN LMG",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-19",
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    },
+    {
+     "gun": "Type 73",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "Close Range",
+     "kind": "variant-added",
+     "source_date": "2026-12-03",
+     "sites": [
+      "CODMunity",
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "Type 73",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-24",
+     "sites": [
+      "Infil",
+      "CODMunity",
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "Type 73",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-19",
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    },
+    {
+     "gun": "Oris 8.6",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-24",
+     "sites": [
+      "Infil"
+     ]
+    },
+    {
+     "gun": "Oris 8.6",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-13",
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    },
+    {
+     "gun": "Mosin-Nagant",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-24",
+     "sites": [
+      "Infil",
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "Mosin-Nagant",
+     "build": null,
+     "slot": null,
+     "old": "Apex Attachment",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-20",
+     "sites": [
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "Mosin-Nagant",
+     "build": null,
+     "slot": null,
+     "old": "Close Range",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-20",
+     "sites": [
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "Mosin-Nagant",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-19",
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    },
+    {
+     "gun": "MAR-9",
+     "build": "main",
+     "source_date": "2026-12-03",
+     "slot": "Muzzle",
+     "old": "Meiko 30CAL-SP (Lv 2)",
+     "new": null,
+     "kind": "part"
+    },
+    {
+     "gun": "MAR-9",
+     "build": "main",
+     "source_date": "2026-12-03",
+     "slot": "Barrel",
+     "old": "Bruen Ironhide 76",
+     "new": "Bruen Reaper-X",
+     "kind": "part"
+    },
+    {
+     "gun": "MAR-9",
+     "build": "main",
+     "source_date": "2026-12-03",
+     "slot": "Underbarrel",
+     "old": null,
+     "new": "FSS Tac90 Grip",
+     "kind": "part"
+    },
+    {
+     "gun": "KG-7 Vulcan",
+     "build": null,
+     "slot": null,
+     "old": "Close Range",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-07",
+     "sites": [
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "KG-7 Vulcan",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-08-21",
+     "sites": [
+      "Dexerto"
+     ]
+    },
+    {
+     "gun": "KG-7 Vulcan",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    },
+    {
+     "gun": "Astaroth .57",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "Versatile",
+     "kind": "variant-added",
+     "source_date": "2026-12-03",
+     "sites": [
+      "MW4 Intel"
+     ]
+    },
+    {
+     "gun": "Astaroth .57",
+     "build": null,
+     "slot": null,
+     "old": "Sniper",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-30",
+     "sites": [
+      "MW4 Intel",
+      "Infil",
+      "CODMunity",
+      "CODMunity",
+      "Dexerto"
+     ]
+    },
+    {
+     "gun": "Astaroth .57",
+     "build": null,
+     "slot": null,
+     "old": "Apex Attachment",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-07",
+     "sites": [
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "Astaroth .57",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "2026-12-02",
+     "kind": "patch",
+     "source_date": "2026-12-02"
+    }
+   ]
+  },
+  {
    "date": "2026-11-29",
    "changes": [
     {

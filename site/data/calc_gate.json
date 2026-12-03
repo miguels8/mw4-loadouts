@@ -209,6 +209,10 @@
   "of": 5,
   "calc": [
    [
+    "Barrel",
+    "SO 898F 19\""
+   ],
+   [
     "Muzzle",
     "EXP Undertow Gen. 2"
    ],
@@ -223,10 +227,6 @@
    [
     "Underbarrel",
     "FSS Tac90 Grip"
-   ],
-   [
-    "Ammunition",
-    "7.62 NATO High Velocity"
    ]
   ],
   "pro": [
@@ -307,12 +307,12 @@
  },
  "axion": {
   "pass": false,
-  "matched": 3,
+  "matched": 2,
   "of": 5,
   "calc": [
    [
     "Barrel",
-    "Matuzek S5-Brace"
+    "SA DMN-L 30\""
    ],
    [
     "Rear Grip",
@@ -354,7 +354,7 @@
    ]
   ],
   "profile": "range",
-  "reason": "3 of 5 slots match the CODMunity build"
+  "reason": "2 of 5 slots match the CODMunity build"
  },
  "oden": {
   "pass": false,

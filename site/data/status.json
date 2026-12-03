@@ -1,17 +1,17 @@
 {
- "checked_at": "2026-12-01T02:34:59Z",
- "checked": "2026-12-01",
- "last_attempt": "2026-12-01T02:34:59Z",
+ "checked_at": "2026-12-03T03:04:57Z",
+ "checked": "2026-12-03",
+ "last_attempt": "2026-12-03T03:04:57Z",
  "failed": [],
  "guns": 30,
- "changes": 0,
- "data_hash": "6b2b7d2d406d6218a3bd246235d0e217ddf9f643a98c3de46e03e63bb8709523",
+ "changes": 53,
+ "data_hash": "815b99d56b383fded74c804ae799681e6619735a17b45051e0b9ae6970f24a6c",
  "patch": {
-  "date": "2026-11-19",
-  "name": "Nov 19 tuning update",
+  "date": "2026-12-02",
+  "name": "Season 1 Reloaded",
   "source": "https://infil.app/patches/",
-  "seen_at": "2026-11-29T18:07:22Z"
+  "seen_at": "2026-12-03T03:04:57Z"
  },
- "variants": 78,
- "dropped": 71
+ "variants": 60,
+ "dropped": 104
 }
