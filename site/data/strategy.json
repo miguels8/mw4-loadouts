@@ -406,5 +406,23 @@
   "model": "opencode-go pool (ask_opencode_go.py default)",
   "at": "2026-11-29T18:47:00Z",
   "attempts": 1
+ },
+ "cronen-osprey-versatile-2277ca": {
+  "text": "Use the suppressed 60-round build with Ghost to stay off the radar and have plenty of ammo. Tap or short-burst past 30 metres, and only go full-auto up close. Fit a larger magazine since 30 rounds go fast, and grind the Battle Pass early to unlock it at tier 16.",
+  "model": "opencode-go pool (ask_opencode_go.py default)",
+  "at": "2026-12-03T03:47:00Z",
+  "attempts": 1
+ },
+ "csg-35-versatile-04eaac": {
+  "text": "Use the 40-round magazine first. Stay within 10 metres, where it matches the VEL. Try it in Warzone, where it performs better.",
+  "model": "opencode-go pool (ask_opencode_go.py default)",
+  "at": "2026-12-03T03:47:00Z",
+  "attempts": 1
+ },
+ "astaroth-57-versatile-7dbf8a": {
+  "text": "Use this build as a heavy anchor sniper: hold the longest lanes and let Claymore watch your flank. Don't quickscope, and reposition between shots because the reload is slow. Use the KG-7 Vulcan for more consistent results.",
+  "model": "opencode-go pool (ask_opencode_go.py default)",
+  "at": "2026-12-03T03:47:00Z",
+  "attempts": 1
  }
 }
