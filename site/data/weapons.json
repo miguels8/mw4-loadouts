@@ -865,7 +865,7 @@
     },
     "early": {
      "label": "Early game",
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/m4/",
      "complete_level": 14,
      "parts": [
@@ -1385,21 +1385,21 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-12-02",
-     "url": "https://codmunity.gg/weapon/mw4/m4",
+     "date": "2026-12-03",
+     "url": "https://infil.app/loadouts/m4/",
      "agree": 2,
      "sources": [
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/m4/"
+      },
       {
        "site": "CODMunity",
        "name": "Versatile",
        "date": "2026-12-02",
        "url": "https://codmunity.gg/weapon/mw4/m4"
-      },
-      {
-       "site": "Infil",
-       "name": "Endgame",
-       "date": "2026-11-24",
-       "url": "https://infil.app/loadouts/m4/"
       }
      ],
      "parts": [
@@ -1441,7 +1441,7 @@
      "site": "Infil",
      "label": "Early game",
      "complete_level": 14,
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/m4/",
      "parts": [
       {
@@ -5898,10 +5898,16 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-12-02",
-     "url": "https://codmunity.gg/weapon/mw4/axion",
-     "agree": 1,
+     "date": "2026-12-03",
+     "url": "https://infil.app/loadouts/axion/",
+     "agree": 2,
      "sources": [
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/axion/"
+      },
       {
        "site": "CODMunity",
        "name": "Versatile",
@@ -5940,7 +5946,7 @@
      "apex_on": false,
      "site_kit": null,
      "notes": [],
-     "source_text": null
+     "source_text": "A late-unlocking rifle suited to slower, long-range fights. Its Apex swaps in a different attachment set, so most players switch builds once they reach Lvl 69."
     }
    ],
    "published": [],
@@ -5953,7 +5959,7 @@
      {
       "name": ".300 BLK Overpressured",
       "level": 19,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -5979,7 +5985,7 @@
      {
       "name": "Matuzek S5-Brace",
       "level": 29,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -6039,7 +6045,7 @@
      {
       "name": "40 Round Mag",
       "level": 65,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -6189,7 +6195,7 @@
      {
       "name": "Matuzek Lockgrip",
       "level": 23,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -6241,7 +6247,7 @@
      {
       "name": "FSS Tac90 Grip",
       "level": 31,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -6277,13 +6283,6 @@
      "name": "Apex Attachment",
      "date": "2026-11-07",
      "url": "https://codmunity.gg/weapon/mw4/axion",
-     "reason": "before the 2026-12-02 patch"
-    },
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/axion/",
      "reason": "before the 2026-12-02 patch"
     },
     {
@@ -14448,7 +14447,7 @@
     },
     "early": {
      "label": "Early game",
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/type-73/",
      "complete_level": 12,
      "parts": [
@@ -14681,7 +14680,7 @@
      "label_note": null,
      "date": "2026-12-03",
      "url": "https://codmunity.gg/weapon/mw4/type-73",
-     "agree": 1,
+     "agree": 2,
      "sources": [
       {
        "site": "CODMunity",
@@ -14694,6 +14693,12 @@
        "name": "Versatile",
        "date": "2026-12-03",
        "url": "https://codmunity.gg/weapon/mw4/type-73"
+      },
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-03",
+       "url": "https://infil.app/loadouts/type-73/"
       }
      ],
      "parts": [
@@ -14729,12 +14734,18 @@
        "name": "Assault-L9 Wood Grip",
        "level": 51,
        "site": "CODMunity"
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "Assault-L9 Wood Grip",
+       "level": 51,
+       "site": "Infil"
       }
      ],
      "apex_on": true,
      "site_kit": null,
      "notes": [],
-     "source_text": null
+     "source_text": "A high-fire-rate LMG. Its Apex swaps in a small top-mounted magazine of explosive rounds, at the cost of much heavier recoil."
     },
     {
      "id": "type-73-long-range-0f960d",
@@ -14814,7 +14825,7 @@
      "site": "Infil",
      "label": "Early game",
      "complete_level": 12,
-     "date": "2026-11-24",
+     "date": "2026-12-03",
      "url": "https://infil.app/loadouts/type-73/",
      "parts": [
       {
@@ -14915,7 +14926,7 @@
      {
       "name": "Schlager Visiv-5",
       "level": 27,
-      "used": 2,
+      "used": 3,
       "types": [
        "Versatile",
        "Close Range"
@@ -14973,7 +14984,7 @@
      {
       "name": "Gauge-12 Mono",
       "level": 43,
-      "used": 2,
+      "used": 3,
       "types": [
        "Versatile",
        "Close Range"
@@ -15025,7 +15036,7 @@
      {
       "name": "SZ SRE-7",
       "level": 23,
-      "used": 2,
+      "used": 3,
       "types": [
        "Versatile",
        "Close Range"
@@ -15113,7 +15124,7 @@
      {
       "name": "Assault-L9 Wood Grip",
       "level": 51,
-      "used": 1,
+      "used": 2,
       "types": [
        "Versatile"
       ]
@@ -15145,7 +15156,7 @@
      {
       "name": "Bruen Renegade Grip",
       "level": 50,
-      "used": 4,
+      "used": 5,
       "types": [
        "Versatile",
        "Close Range",
@@ -15155,13 +15166,6 @@
     ]
    },
    "dropped": [
-    {
-     "site": "Infil",
-     "name": "Endgame",
-     "date": "2026-11-24",
-     "url": "https://infil.app/loadouts/type-73/",
-     "reason": "before the 2026-12-02 patch"
-    },
     {
      "site": "Dexerto",
      "name": "Dexerto build",
