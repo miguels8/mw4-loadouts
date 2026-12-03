@@ -11542,7 +11542,7 @@
    "builds": {
     "main": {
      "label": "Close Range",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "url": "https://codmunity.gg/weapon/mw4/csg-35",
      "parts": [
       {
@@ -11589,7 +11589,7 @@
     },
     "close": {
      "label": "Close Range",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "url": "https://codmunity.gg/weapon/mw4/csg-35",
      "parts": [
       {
@@ -11753,6 +11753,66 @@
    "patch_date": "2026-12-02",
    "variants": [
     {
+     "id": "csg-35-close-range-e94ad7",
+     "type": "Close Range",
+     "label": "Close Range",
+     "best_for": [
+      "Hardpoint",
+      "Hijack",
+      "Kill Confirmed",
+      "Drop Zone",
+      "Free-for-All",
+      "Grind",
+      "Possession",
+      "Infected"
+     ],
+     "best_for_source": "type",
+     "label_note": null,
+     "date": "2026-12-03",
+     "url": "https://codmunity.gg/weapon/mw4/csg-35",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "CODMunity",
+       "name": "Close Range",
+       "date": "2026-12-03",
+       "url": "https://codmunity.gg/weapon/mw4/csg-35"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "EXP Forage-Hvy",
+       "level": 35
+      },
+      {
+       "slot": "Stock",
+       "name": "XRK Slight Stock",
+       "level": 26
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "Matuzek Fire-Pro",
+       "level": 39
+      },
+      {
+       "slot": "Ammunition",
+       "name": "9mm Parabellum Overpressured",
+       "level": 6
+      },
+      {
+       "slot": "Magazine",
+       "name": "40 Round Mag",
+       "level": 17
+      }
+     ],
+     "alternatives": [],
+     "apex_on": true,
+     "site_kit": null,
+     "notes": [],
+     "source_text": null
+    },
+    {
      "id": "csg-35-versatile-04eaac",
      "type": "Versatile",
      "label": "Versatile",
@@ -11827,66 +11887,6 @@
      },
      "notes": [],
      "source_text": "Close-range flanker; the 40-round mags let you clear a room without reloading. Fit the 40-round magazine first. Stay inside 10 metres where it matches the VEL. Try it in Warzone, where it performs better."
-    },
-    {
-     "id": "csg-35-close-range-e94ad7",
-     "type": "Close Range",
-     "label": "Close Range",
-     "best_for": [
-      "Hardpoint",
-      "Hijack",
-      "Kill Confirmed",
-      "Drop Zone",
-      "Free-for-All",
-      "Grind",
-      "Possession",
-      "Infected"
-     ],
-     "best_for_source": "type",
-     "label_note": null,
-     "date": "2026-12-02",
-     "url": "https://codmunity.gg/weapon/mw4/csg-35",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "CODMunity",
-       "name": "Close Range",
-       "date": "2026-12-02",
-       "url": "https://codmunity.gg/weapon/mw4/csg-35"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Muzzle",
-       "name": "EXP Forage-Hvy",
-       "level": 35
-      },
-      {
-       "slot": "Stock",
-       "name": "XRK Slight Stock",
-       "level": 26
-      },
-      {
-       "slot": "Rear Grip",
-       "name": "Matuzek Fire-Pro",
-       "level": 39
-      },
-      {
-       "slot": "Ammunition",
-       "name": "9mm Parabellum Overpressured",
-       "level": 6
-      },
-      {
-       "slot": "Magazine",
-       "name": "40 Round Mag",
-       "level": 17
-      }
-     ],
-     "alternatives": [],
-     "apex_on": true,
-     "site_kit": null,
-     "notes": [],
-     "source_text": null
     }
    ],
    "published": [],
