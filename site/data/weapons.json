@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "checked": "2026-12-03",
+ "checked": "2026-12-04",
  "season": "Season 1",
  "sources": [
   "https://codmunity.gg/weapon/mw4/<gun>",
@@ -12044,7 +12044,7 @@
    "builds": {
     "main": {
      "label": "Close Range",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "url": "https://codmunity.gg/weapon/mw4/csg-35",
      "parts": [
       {
@@ -12091,7 +12091,7 @@
     },
     "close": {
      "label": "Close Range",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "url": "https://codmunity.gg/weapon/mw4/csg-35",
      "parts": [
       {
@@ -12274,14 +12274,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "url": "https://codmunity.gg/weapon/mw4/csg-35",
      "agree": 2,
      "sources": [
       {
        "site": "CODMunity",
        "name": "Close Range",
-       "date": "2026-12-03",
+       "date": "2026-12-04",
        "url": "https://codmunity.gg/weapon/mw4/csg-35"
       },
       {
