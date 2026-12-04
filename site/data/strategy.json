@@ -430,5 +430,17 @@
   "model": "opencode-go pool (ask_opencode_go.py default)",
   "at": "2026-12-03T18:47:00Z",
   "attempts": 1
+ },
+ "han-86-versatile-ebcbf8": {
+  "text": "Level this gun early alongside the ISO Nightshade since it's one of your day-one weapons. It's an accurate 740 RPM rifle. The Oct 28 update reduced its neck and upper-chest damage but increased its range.",
+  "model": "opencode-go pool (ask_opencode_go.py default)",
+  "at": "2026-12-04T00:47:00Z",
+  "attempts": 1
+ },
+ "vel-46-versatile-799a75": {
+  "text": "This is the fastest-firing gun on the list. Use it to flank around the edges of the map. It's great for picking up multi-kills.",
+  "model": "opencode-go pool (ask_opencode_go.py default)",
+  "at": "2026-12-04T00:47:00Z",
+  "attempts": 1
  }
 }
