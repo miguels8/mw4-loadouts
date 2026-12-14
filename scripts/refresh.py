@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Daily data refresher for MW4 Loadouts. No AI, stdlib only.
+"""Daily data refresher for MW4 Loadouts. No AI, Python stdlib and curl.
 
   refresh.py [--data-dir data] [--offline DIR] [--today YYYY-MM-DD] [--only slug ...]
 
-Pulls every gun's CODMunity page (mirror as fallback) and Infil page, writes data/weapons.json,
+Pulls every gun's CODMunity page and Infil page, writes data/weapons.json,
 data/changes.json (the "What changed" history) and data/status.json. A page that cannot be read or no longer
 parses is a FAILURE: the gun keeps its previous build, status.json lists it, and the exit code is 1, so the
 scheduled run goes red and the app shows the data as stale. It never silently keeps old data as if it were new.
@@ -14,10 +14,9 @@ import datetime as dt
 import hashlib
 import json
 import os
+import subprocess
 import sys
 import time
-import urllib.error
-import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import calc as C  # noqa: E402
@@ -25,7 +24,6 @@ import mw4_parse as P  # noqa: E402
 import variants as V  # noqa: E402
 
 CODMUNITY = "https://codmunity.gg/weapon/mw4/{slug}"
-MIRROR = "https://codloadout.gitlab.io/mw4/weapons/{slug}/"
 INFIL = "https://infil.app/loadouts/{slug}/"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/126 Safari/537.36"
 NO_BIG_SCOPE = V.NO_BIG_SCOPE
@@ -350,27 +348,39 @@ def exit_code(failed):
 
 
 # ------------------------------------------------------------------ fetching
-def fetch_status(url, tries=3, wait=3.0):
+def fetch_status(url, tries=2, wait=1.0):
     """('ok', text) | ('absent', None) for HTTP 404/410 (the site has no page) | ('error', None)."""
+    argv = ["curl", "--disable", "--http2", "--silent", "--show-error", "--location",
+            "--max-redirs", "4", "--proto", "=https", "--globoff", "--compressed",
+            "--connect-timeout", "4", "--max-time", "12", "--user-agent", UA,
+            "--header", "Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "--header", "Accept-Language: en", "--write-out", "\n%{response_code}", "--", url]
     last = None
+    tries = min(tries, 2)
     for i in range(tries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en"})
-            with urllib.request.urlopen(req, timeout=60) as r:
-                return "ok", r.read().decode("utf-8", errors="replace")
-        except urllib.error.HTTPError as e:
-            last = e
-            if e.code in (404, 410):
+            result = subprocess.run(argv, capture_output=True, timeout=15)
+            body, sep, code = result.stdout.rpartition(b"\n")
+            if sep and code.startswith(b"4") and code not in (b"408", b"429", b"404", b"410"):
+                last = f"HTTP {code.decode(errors='replace')}"
+                break
+            if result.returncode:
+                last = f"curl exit {result.returncode}: {result.stderr.decode(errors='replace').strip()}"
+            elif sep and code == b"200":
+                return "ok", body.decode("utf-8", errors="replace")
+            elif code in (b"404", b"410"):
                 return "absent", None
-            time.sleep(wait * (i + 1))
-        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            else:
+                last = f"HTTP {code.decode(errors='replace')}"
+        except (subprocess.TimeoutExpired, OSError) as e:
             last = e
-            time.sleep(wait * (i + 1))
+        if i + 1 < tries:
+            time.sleep(wait)
     print(f"  fetch failed {url}: {last}", file=sys.stderr)
     return "error", None
 
 
-def fetch(url, tries=3, wait=3.0):
+def fetch(url, tries=2, wait=1.0):
     return fetch_status(url, tries, wait)[1]
 
 
@@ -399,9 +409,6 @@ def load_pages(registry, offline=None, pause=1.5):
             inf_status = "ok" if inf else "absent"
         else:
             cm = fetch(CODMUNITY.format(slug=slug))
-            parsed = P.parse_codmunity(P.html_lines(cm)) if cm else None
-            if not parsed or not parsed["builds"]:
-                cm = fetch(MIRROR.format(slug=slug))
             inf_status, inf = fetch_status(INFIL.format(slug=reg.get("infil_slug", slug)))
             _save(f"codmunity-{slug}.html", cm)
             _save(f"infil-{slug}.html", inf)
