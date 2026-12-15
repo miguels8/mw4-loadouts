@@ -3,10 +3,8 @@
 
   refresh.py [--data-dir data] [--offline DIR] [--today YYYY-MM-DD] [--only slug ...]
 
-Pulls every gun's CODMunity page and Infil page, writes data/weapons.json,
-data/changes.json (the "What changed" history) and data/status.json. A page that cannot be read or no longer
-parses is a FAILURE: the gun keeps its previous build, status.json lists it, and the exit code is 1, so the
-scheduled run goes red and the app shows the data as stale. It never silently keeps old data as if it were new.
+Refresh from Infil and MW4 Intel. CODMunity adds optional builds and attachment data.
+If neither primary supplies a usable build, keep the last gun and report the failure.
 --offline DIR reads DIR/codmunity-<slug>.html and DIR/infil-<slug>.html instead of the network (tests, replays)."""
 import argparse
 import copy
@@ -152,7 +150,7 @@ def _gun_extras(reg, pg, c, optics, use, ctx, prev, builds, listed0, gates):
     """Variants, published builds, candidate parts and the Q4 gate for one gun (schema 2)."""
     slug = reg["slug"]
     table = c["table"]
-    if not table and prev and "variants" in prev:   # the page lost its attachment table: keep the last full answer
+    if not table and c["builds"] and prev and "variants" in prev:   # the page lost its attachment table: keep the last full answer
         return {k: prev[k] for k in EXTRA_KEYS if k in prev}
     page = {"codmunity": c, "infil": pg.get("infil"), "mw4intel": pg.get("mw4intel") or [],
             "mw4intel_weapon": pg.get("mw4intel_weapon"), "dexerto": pg.get("dexerto")}
@@ -217,23 +215,37 @@ def build_data(registry, pages, old, today, ctx=None):
     for reg in registry:
         slug, pg, prev = reg["slug"], pages.get(reg["slug"]), old_by.get(reg["slug"])
         c = pg["codmunity"] if pg else None
-        if not c or not c["builds"]:
-            failed.append(slug)
-            if prev:
-                guns.append(prev)
-            continue
-        listed = [b for b in c["builds"] if b["name"] != "Apex Attachment"] or c["builds"]
-        close_raw = next((b for b in c["builds"] if b["name"] == "Close Range"), None)
-        if not all(_build_ok(b) for b in (listed[0], close_raw) if b):   # layout changed: say so loudly
+        primary = None
+        if ctx and pg and "mw4intel" in pg:
+            inf = pg.get("infil") or {}
+            if not inf.get("valid"):
+                pg = {**pg, "infil": None}
+            candidates = V.collect(reg, {"infil": pg["infil"], "mw4intel": pg["mw4intel"]},
+                                   c["table"] or (prev or {}).get("table", {}), ctx["bf"], ctx["modes"])
+            if not candidates:
+                failed.append(slug)
+                if pg.get("mw4intel_failed"):
+                    failed.append(f"{slug}:mw4intel")
+                if prev:
+                    guns.append(prev)
+                continue
+            primary = candidates[0]
+            c = {**c, "builds": [b for b in c["builds"] if _build_ok(b)]}
+        if not primary and (not c or not c["builds"]):
             failed.append(slug)
             if prev:
                 guns.append(prev)
             continue
         c = _fill_levels(c, prev)
         listed = [b for b in c["builds"] if b["name"] != "Apex Attachment"] or c["builds"]
-        main_b = listed[0]
+        main_b = listed[0] if listed else {**primary, "levels_missing": True}
         close_b = next((b for b in c["builds"] if b["name"] == "Close Range"), None)
-        url = CODMUNITY.format(slug=slug)
+        if not all(_build_ok(b) for b in (main_b, close_b) if b):
+            failed.append(slug)
+            if prev:
+                guns.append(prev)
+            continue
+        url = CODMUNITY.format(slug=slug) if listed else primary["url"]
         table = c["table"] or (prev or {}).get("table", {})
         cand_all = {}
         for b in c["builds"]:
@@ -248,14 +260,15 @@ def build_data(registry, pages, old, today, ctx=None):
         if pi is None or not (pi.get("absent") or pi.get("valid")):
             # Infil unreadable or not recognisable as an Infil page (error, challenge page): keep the old early build
             # and report it, never present it as freshly checked
-            failed.append(f"{slug}:infil")
+            if not primary:
+                failed.append(f"{slug}:infil")
             builds["early"] = (prev or {}).get("builds", {}).get("early")
         elif pi.get("early"):
             builds["early"] = _early(reg, pi, table, optics, use, INFIL.format(slug=reg.get("infil_slug", slug)))
         gun = {k: reg[k] for k in ("slug", "name", "type", "tier", "unlock", "line", "iron_sights") if k in reg}
         if reg.get("note"):
             gun["note"] = reg["note"]
-        apex_name = apex[0] if apex else (prev or {}).get("apex", {}).get("name")
+        apex_name = apex[0] if apex else ((prev or {}).get("apex") or {}).get("name")
         apex_level = (apex[1] if apex and apex[1] else None) or ((prev or {}).get("apex") or {}).get("level") \
             or reg.get("max_level")
         gun["max_level"] = apex_level
@@ -264,13 +277,7 @@ def build_data(registry, pages, old, today, ctx=None):
         gun["table"] = {n: e for n, e in table.items() if e[0] in SHARE_SLOTS} or (prev or {}).get("table", {})
         if ctx:
             cm_dates += c.get("patch_dates") or []
-            for src in ("mw4intel", "dexerto"):
-                if pg.get(f"{src}_failed"):
-                    failed.append(f"{slug}:{src}")
-            if (pg.get("mw4intel_failed") or pg.get("dexerto_failed")) and prev and "variants" in prev:
-                gun.update({k: prev[k] for k in EXTRA_KEYS if k in prev})   # a source page could not be read: keep the last answer
-            else:
-                gun.update(_gun_extras(reg, pg, c, optics, use, ctx, prev, builds, listed[0], gates))
+            gun.update(_gun_extras(reg, pg, c, optics, use, ctx, prev, builds, main_b, gates))
         guns.append(gun)
         changes += diff_gun(prev, gun)
     sources = ["https://codmunity.gg/weapon/mw4/<gun>", "https://infil.app/loadouts/<gun>/"]
@@ -368,7 +375,7 @@ def fetch_status(url, tries=2, wait=1.0):
                 last = f"curl exit {result.returncode}: {result.stderr.decode(errors='replace').strip()}"
             elif sep and code == b"200":
                 return "ok", body.decode("utf-8", errors="replace")
-            elif code in (b"404", b"410"):
+            elif sep and code in (b"404", b"410"):
                 return "absent", None
             else:
                 last = f"HTTP {code.decode(errors='replace')}"
@@ -419,7 +426,7 @@ def load_pages(registry, offline=None, pause=1.5):
             infil = {"absent": True, "valid": False, "checked": None, "early": None}
         else:
             infil = None   # unreadable: build_data reports it
-        pages[slug] = {"codmunity": P.parse_codmunity(P.html_lines(cm)), "infil": infil} if cm else None
+        pages[slug] = {"codmunity": P.parse_codmunity(P.html_lines(cm or "")), "infil": infil}
     return pages
 
 
@@ -574,7 +581,12 @@ def main(argv=None):
     if a.only:
         registry = [g for g in registry if g["slug"] in a.only]
     old = read_json(os.path.join(d, "weapons.json"), {"guns": []})
-    old_status = read_json(os.path.join(d, "status.json"), {})
+    try:
+        old_status = read_json(os.path.join(d, "status.json"), {})
+    except (json.JSONDecodeError, UnicodeDecodeError):
+        old_status = {}
+    if not isinstance(old_status, dict):
+        old_status = {}
     pages = load_pages(registry, a.offline)
     ex = load_extras(registry, pages, a.offline, old)
     for slug, e in ex["extras"].items():
@@ -582,7 +594,7 @@ def main(argv=None):
             pages[slug].update(e)
     ctx = make_ctx(d, ex["patches"], a.now)
     res = build_data(registry, pages, old, a.today, ctx)
-    failed = sorted(set(res["failed"]) | set(ex["failed"]))
+    failed = sorted(set(res["failed"]))
     if a.only:   # a partial run keeps the other guns exactly as they were
         keep = [g for g in old.get("guns", []) if g["slug"] not in a.only]
         res["data"]["guns"] = keep + res["data"]["guns"]
@@ -600,6 +612,8 @@ def main(argv=None):
     # the freshest balance patch: Infil's recap list and every CODMunity per-gun date; never older than the last one seen
     latest = V.latest_patch(ex["patches"], res["cm_dates"])
     prev_patch = old_status.get("patch")
+    if not isinstance(prev_patch, dict) or not all(isinstance(prev_patch.get(k), str) for k in ("date", "name")):
+        prev_patch = None
     if latest is None or (prev_patch and prev_patch["date"] > latest["date"]):
         latest = prev_patch
     elif prev_patch and (prev_patch["date"], prev_patch["name"]) == (latest["date"], latest["name"]):
@@ -610,6 +624,9 @@ def main(argv=None):
     status = {"checked_at": a.now if not failed else old_status.get("checked_at"),
               "checked": a.today if not failed else old_status.get("checked", data.get("checked")),
               "last_attempt": a.now, "failed": failed, "guns": len(guns), "changes": len(res["changes"]),
+              "codmunity_skipped": any(not any(_build_ok(b) for b in pg["codmunity"]["builds"])
+                                       for pg in pages.values()),
+              "source_warnings": ex["failed"],
               "data_hash": _hash(_strip(data)), "patch": latest,
               "variants": sum(len(g.get("variants", [])) for g in guns),
               "dropped": sum(len(g.get("dropped", [])) for g in guns)}
