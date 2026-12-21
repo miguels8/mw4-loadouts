@@ -116,3 +116,96 @@ class RefreshFetch(unittest.TestCase):
         # external-boundary: curl omitted its status separator.
         with patch("subprocess.run", return_value=result):
             self.assertEqual(R.fetch_status("https://example.invalid", tries=1), ("error", None))
+
+
+class PreviousData(unittest.TestCase):
+    def setUp(self):
+        import tempfile
+        from test_refresh_variants import make_data, make_offline
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.data = Path(make_data(tmp.name))
+        self.pages = Path(make_offline(tmp.name))
+        self.urls = []
+        self.assertEqual(R.main(["--data-dir", str(self.data), "--offline", str(self.pages),
+                                 "--only", "m4", "--now", "2026-11-17T12:00:00Z"]), 0)
+        self.old = self.gun()
+        self.gates = self.read("calc_gate")
+
+    def read(self, name):
+        return R.read_json(self.data / (name + ".json"), None)
+
+    def gun(self):
+        return next(g for g in self.read("weapons")["guns"] if g["slug"] == "m4")
+
+    def replay(self, errors, only=("m4",)):
+        files = {R.INFIL_PATCHES: "infil-patches.html", R.MW4INTEL_SITEMAP: "mi-sitemap.xml",
+                 R.INFIL.format(slug="m4"): "infil-m4.html", R.CODMUNITY.format(slug="m4"): "codmunity-m4.html",
+                 R.MW4INTEL_WEAPON.format(slug="m4"): "mi-weapon-m4.html"}
+        for page in self.pages.glob("mi-*.html"):
+            files[R.MW4INTEL_LOADOUT.format(slug=page.stem[3:])] = page.name
+
+        def respond(argv, **kwargs):
+            url = argv[-1]
+            self.urls.append(url)
+            code = next((v for k, v in errors.items() if k in url), 200 if url in files else 404)
+            body = (self.pages / files[url]).read_bytes() if code == 200 else b""
+            return subprocess.CompletedProcess(argv, 0, body + f"\n{code}".encode(), b"")
+
+        # external-boundary: simulate a second run with individual sites unavailable.
+        with patch("subprocess.run", side_effect=respond), patch("time.sleep"):
+            return R.main(["--data-dir", str(self.data), "--only", *only, "--now", "2026-11-18T12:00:00Z"])
+
+    def test_denied_keeps_levels_candidates_close_and_gate(self):
+        R.write_json(str(self.data / "registry.json"), {"guns": [g for g in self.read("registry")["guns"] if g["slug"] == "m4"]})
+        for _ in range(2):
+            self.assertEqual(self.replay({"codmunity.gg": 403}, only=()), 0)
+            gun = self.gun()
+            levels = {(s, c["name"]): c["level"] for s, cs in self.old["cands"].items() for c in cs}
+            for v in gun["variants"]:
+                for p in v["parts"]:
+                    known = levels.get((p["slot"], p["name"]))
+                    if known is not None:
+                        self.assertEqual(p["level"], known, p["name"])
+            self.assertEqual(gun["builds"]["close"], self.old["builds"]["close"])
+            self.assertEqual(gun["calc_gate"], self.old["calc_gate"])
+            self.assertEqual(self.read("calc_gate"), self.gates)
+            self.assertEqual(gun["cands"], self.old["cands"])
+
+    def test_intel_outage_and_recovery_keep_variants(self):
+        for errors in ({"mw4intel.app/sitemap": 500}, {}):
+            self.assertEqual(self.replay(errors), 0)
+            self.assertEqual({v["id"] for v in self.gun()["variants"]}, {v["id"] for v in self.old["variants"]})
+
+    def test_infil_error_then_removed(self):
+        self.assertEqual(self.replay({"infil.app/loadouts": 500, "codmunity.gg": 403}), 0)
+        self.assertIn("m4:infil", self.read("status")["source_warnings"])
+        self.assertEqual(self.gun()["builds"]["early"], self.old["builds"]["early"])
+        self.assertTrue(any(s["site"] == "Infil" for v in self.gun()["variants"] for s in v["sources"]))
+        self.assertEqual(self.replay({"infil.app/loadouts": 404}), 0)
+        self.assertIsNone(self.gun()["builds"]["early"])
+        self.assertNotIn("m4:infil", self.read("status")["source_warnings"])
+
+    def test_intel_only_main_keeps_level(self):
+        self.assertEqual(self.replay({"codmunity.gg": 403, "infil.app/loadouts": 500}), 0)
+        main = self.gun()["builds"]["main"]
+        self.assertIn("mw4intel.app", main["url"])
+        self.assertEqual(next(p["level"] for p in main["parts"] if p["name"] == "45 Round Mag"), 9)
+
+    def test_denials_are_per_host_and_reset_each_run(self):
+        for _ in range(2):
+            self.urls.clear()
+            self.assertEqual(self.replay({"": 403}, only=("m4", "han-86")), 1)
+            for host in ("infil.app", "codmunity.gg", "mw4intel.app"):
+                self.assertEqual(sum(host in u for u in self.urls), 1, host)
+            self.assertEqual(self.gun(), self.old)
+            self.assertEqual(self.read("status")["checked_at"], "2026-11-17T12:00:00Z")
+
+    def test_intel_weapon_error_does_not_duplicate_updated_loadout(self):
+        page = self.pages / "mi-pro-dashy-m4.html"
+        page.write_text(page.read_text().replace("5.56 NATO High Velocity", "5.56 NATO Hollow Point"))
+        self.assertEqual(self.replay({"mw4intel.app/weapons/": 500}), 0)
+        matches = [v for v in self.gun()["variants"] if any(
+            s["url"].endswith("/pro-dashy-m4") for s in v["sources"])]
+        self.assertEqual(len(matches), 1)
+        self.assertIn("5.56 NATO Hollow Point", [p["name"] for p in matches[0]["parts"]])
