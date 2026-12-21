@@ -84,12 +84,12 @@ class RefreshFetch(unittest.TestCase):
             rc = R.main(["--data-dir", str(data), "--only", "m4", "--now", "2026-12-15T12:00:00Z"])
         return rc, json.loads((data / "status.json").read_text()), json.loads((data / "weapons.json").read_text())["guns"]
 
-    def test_optional_403_refreshes_primary_builds(self):
+    def test_403_refreshes_primary_builds_but_reports_incomplete(self):
         rc, status, guns = self.refresh_m4()
-        self.assertEqual(rc, 0)
-        self.assertEqual(status["failed"], [])
+        self.assertEqual(rc, 1)
+        self.assertIn("m4:codmunity", status["failed"])
         self.assertTrue(status["codmunity_skipped"])
-        self.assertEqual(status["checked_at"], "2026-12-15T12:00:00Z")
+        self.assertIsNone(status["checked_at"])
         main = guns[0]["builds"]["main"]
         self.assertIn("infil.app", main["url"])
         self.assertTrue(main["date"])
@@ -108,7 +108,7 @@ class RefreshFetch(unittest.TestCase):
             for infil in (True, False):
                 with self.subTest(bad=bad, infil=infil):
                     rc, status, guns = self.refresh_m4(infil, not infil, status=bad)
-                    self.assertEqual(rc, 0)
+                    self.assertEqual(rc, 1)
                     self.assertIn("infil.app" if infil else "mw4intel.app", guns[0]["builds"]["main"]["url"])
 
     def test_malformed_response_trailer_is_not_a_status(self):
@@ -159,7 +159,7 @@ class PreviousData(unittest.TestCase):
     def test_denied_keeps_levels_candidates_close_and_gate(self):
         R.write_json(str(self.data / "registry.json"), {"guns": [g for g in self.read("registry")["guns"] if g["slug"] == "m4"]})
         for _ in range(2):
-            self.assertEqual(self.replay({"codmunity.gg": 403}, only=()), 0)
+            self.assertEqual(self.replay({"codmunity.gg": 403}, only=()), 1)
             gun = self.gun()
             levels = {(s, c["name"]): c["level"] for s, cs in self.old["cands"].items() for c in cs}
             for v in gun["variants"]:
@@ -174,20 +174,20 @@ class PreviousData(unittest.TestCase):
 
     def test_intel_outage_and_recovery_keep_variants(self):
         for errors in ({"mw4intel.app/sitemap": 500}, {}):
-            self.assertEqual(self.replay(errors), 0)
+            self.assertEqual(self.replay(errors), int(bool(errors)))
             self.assertEqual({v["id"] for v in self.gun()["variants"]}, {v["id"] for v in self.old["variants"]})
 
-    def test_infil_error_then_removed(self):
-        self.assertEqual(self.replay({"infil.app/loadouts": 500, "codmunity.gg": 403}), 0)
+    def test_infil_error_or_missing_does_not_confirm_removal(self):
+        self.assertEqual(self.replay({"infil.app/loadouts": 500, "codmunity.gg": 403}), 1)
         self.assertIn("m4:infil", self.read("status")["source_warnings"])
         self.assertEqual(self.gun()["builds"]["early"], self.old["builds"]["early"])
         self.assertTrue(any(s["site"] == "Infil" for v in self.gun()["variants"] for s in v["sources"]))
-        self.assertEqual(self.replay({"infil.app/loadouts": 404}), 0)
-        self.assertIsNone(self.gun()["builds"]["early"])
-        self.assertNotIn("m4:infil", self.read("status")["source_warnings"])
+        self.assertEqual(self.replay({"infil.app/loadouts": 404}), 1)
+        self.assertEqual(self.gun()["builds"]["early"], self.old["builds"]["early"])
+        self.assertIn("m4:infil", self.read("status")["source_warnings"])
 
     def test_intel_only_main_keeps_level(self):
-        self.assertEqual(self.replay({"codmunity.gg": 403, "infil.app/loadouts": 500}), 0)
+        self.assertEqual(self.replay({"codmunity.gg": 403, "infil.app/loadouts": 500}), 1)
         main = self.gun()["builds"]["main"]
         self.assertIn("mw4intel.app", main["url"])
         self.assertEqual(next(p["level"] for p in main["parts"] if p["name"] == "45 Round Mag"), 9)
@@ -204,8 +204,146 @@ class PreviousData(unittest.TestCase):
     def test_intel_weapon_error_does_not_duplicate_updated_loadout(self):
         page = self.pages / "mi-pro-dashy-m4.html"
         page.write_text(page.read_text().replace("5.56 NATO High Velocity", "5.56 NATO Hollow Point"))
-        self.assertEqual(self.replay({"mw4intel.app/weapons/": 500}), 0)
+        self.assertEqual(self.replay({"mw4intel.app/weapons/": 500}), 1)
         matches = [v for v in self.gun()["variants"] if any(
             s["url"].endswith("/pro-dashy-m4") for s in v["sources"])]
         self.assertEqual(len(matches), 1)
         self.assertIn("5.56 NATO Hollow Point", [p["name"] for p in matches[0]["parts"]])
+
+    def test_denied_exclusive_and_shared_records_survive_repeated_runs(self):
+        cm = self.pages / "codmunity-m4.html"
+        original = cm.read_text()
+        for split in (False, True):
+            if split:
+                cm.write_text(original.replace("FSS Tac90 Grip", "Fixture Grip")
+                              .replace("5.56 NATO Overpressured", "Fixture Rounds"))
+            self.assertEqual(self.replay({}), 0)
+            baseline = self.gun()
+            expected = [v for v in baseline["variants"] if any(s["site"] == "CODMunity" for s in v["sources"])]
+            self.assertEqual(len(expected), 1)
+            self.assertEqual(expected[0]["agree"], 1 if split else 2)
+            held = None
+            for _ in range(3):
+                self.assertEqual(self.replay({"codmunity.gg": 403}), 1)
+                status = self.read("status")
+                self.assertIn("m4:codmunity", status["failed"])
+                self.assertEqual(status["incomplete"], True)
+                self.assertEqual(self.gun()["variants"], baseline["variants"])
+                self.assertIn("CODMunity", self.gun()["stale_sources"])
+                if held:
+                    self.assertEqual(self.gun(), held)
+                held = self.gun()
+            self.assertEqual(self.replay({}), 0)
+            self.assertFalse(self.gun().get("stale_sources"))
+
+    def test_patch_floor_is_applied_before_merging(self):
+        page = self.pages / "mi-pro-dashy-m4.html"
+        page.write_text(page.read_text().replace("16 Nov 2026", "5 Nov 2026"))
+        self.assertEqual(self.replay({}), 0)
+        for _ in range(2):
+            self.assertEqual(self.replay({"codmunity.gg": 403, "infil.app/loadouts": 500}), 1)
+            self.assertEqual(self.gun()["patch_date"], self.old["patch_date"])
+            self.assertFalse(any("pro-dashy" in s["url"] for v in self.gun()["variants"] for s in v["sources"]))
+            self.assertTrue(any("pro-dashy" in d["url"] for d in self.gun()["dropped"]))
+
+    def test_malformed_page_retains_its_build_while_healthy_source_changes(self):
+        (self.pages / "mi-pro-dashy-m4.html").write_text("<html>Unavailable</html>")
+        page = self.pages / "codmunity-m4.html"
+        page.write_text(page.read_text().replace("FSS Tac90 Grip", "Fixture Grip"))
+        self.assertEqual(self.replay({}), 1)
+        self.assertIn("mw4intel:pro-dashy-m4", self.read("status")["failed"])
+        self.assertIn("Fixture Grip", [p["name"] for p in self.gun()["builds"]["main"]["parts"]])
+        self.assertEqual(sum("pro-dashy" in s["url"] for v in self.gun()["variants"] for s in v["sources"]), 1)
+
+    def test_missing_date_and_weapon_description_keep_previous_values(self):
+        page = self.pages / "mi-pro-dashy-m4.html"
+        page.write_text(page.read_text().replace("16 Nov 2026", "unknown"))
+        self.assertEqual(self.replay({"mw4intel.app/weapons/": 500}), 1)
+        self.assertEqual(self.gun()["variants"], self.old["variants"])
+
+    def test_rate_limit_stops_requests(self):
+        self.assertEqual(self.replay({"": 429}, only=("m4", "han-86")), 1)
+        self.assertEqual(sum("infil.app" in u for u in self.urls), 1)
+
+    def test_truncated_sitemap_is_unknown_but_verified_empty_is_not(self):
+        sitemap = self.pages / "mi-sitemap.xml"
+        sitemap.write_text("<urlset><url><loc>https://mw4intel.app/loadouts/m4-all-rounder</loc></url>")
+        self.assertEqual(self.replay({}), 1)
+        self.assertEqual(self.gun()["variants"], self.old["variants"])
+        sitemap.write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"/>')
+        self.assertEqual(self.replay({}), 0)
+        self.assertFalse(any(s["site"] == "MW4 Intel" for v in self.gun()["variants"] for s in v["sources"]))
+        self.assertIn("mw4intel:empty", self.read("status")["source_warnings"])
+        self.assertTrue(any(c["kind"] == "variant-removed" for c in self.read("changes")["history"][0]["changes"]))
+
+    def test_legacy_cluster_preserved_without_duplicate_or_invented_provenance(self):
+        old = self.read("weapons")
+        old["guns"][0].pop("source_builds", None)
+        R.write_json(str(self.data / "weapons.json"), old)
+        for _ in range(2):
+            self.assertEqual(self.replay({"codmunity.gg": 403}), 1)
+            self.assertEqual(self.gun()["variants"], self.old["variants"])
+            self.assertEqual(self.read("status")["checked_at"], "2026-11-17T12:00:00Z")
+
+    def test_unrecognized_primary_does_not_remove_known_intel_build(self):
+        page = self.pages / "mi-pro-dashy-m4.html"
+        page.write_text(page.read_text().replace("Primary: M4", "Primary: Unknown"))
+        self.assertEqual(self.replay({}), 1)
+        self.assertEqual(self.gun()["variants"], self.old["variants"])
+
+    def test_verified_change_and_addition_survive_unrelated_denial(self):
+        page = self.pages / "mi-pro-dashy-m4.html"
+        page.write_text(page.read_text().replace("5.56 NATO High Velocity", "5.56 NATO Hollow Point"))
+        sitemap = self.pages / "mi-sitemap.xml"
+        sitemap.write_text(sitemap.read_text().replace("</urlset>",
+            "<url><loc>https://mw4intel.app/loadouts/test-addition</loc></url></urlset>"))
+        (self.pages / "mi-test-addition.html").write_text(page.read_text().replace(
+            "5.56 NATO Hollow Point", "Fixture Rounds"))
+        self.assertEqual(self.replay({"codmunity.gg": 403}), 1)
+        urls = [s["url"] for v in self.gun()["variants"] for s in v["sources"]]
+        self.assertEqual(sum(u.endswith("/test-addition") for u in urls), 1)
+        self.assertEqual(sum(u.endswith("/pro-dashy-m4") for u in urls), 1)
+        self.assertTrue(any(p[1] == "5.56 NATO Hollow Point" for b in self.gun()["source_builds"] for p in b["parts"]))
+
+    def test_no_false_history_when_outage_changes_available_spelling(self):
+        cm = self.pages / "codmunity-m4.html"
+        cm.write_text(cm.read_text().replace("FSS Tac90 Grip", "Fixture Grip")
+                      .replace("5.56 NATO Overpressured", "Fixture Rounds"))
+        # Start a separate healthy baseline with no older attachment table.
+        R.write_json(str(self.data / "weapons.json"), {"guns": []})
+        self.assertEqual(self.replay({}), 0)
+        before = self.gun()
+        self.assertEqual(self.replay({"codmunity.gg": 403}), 1)
+        self.assertEqual([v["id"] for v in self.gun()["variants"]], [v["id"] for v in before["variants"]])
+        self.assertFalse(any(c["kind"].startswith("variant-") for c in self.read("changes")["history"][0]["changes"]))
+
+    def test_stale_only_primary_cannot_be_selected_as_main(self):
+        for path in self.pages.glob("mi-*.html"):
+            path.write_text(path.read_text().replace("16 Nov 2026", "5 Nov 2026"))
+        self.assertEqual(self.replay({"codmunity.gg": 403, "infil.app/loadouts": 500}), 1)
+        self.assertGreaterEqual(self.gun()["builds"]["main"]["date"], self.old["patch_date"])
+
+
+class SyntheticSourceMerge(unittest.TestCase):
+    def test_failed_url_is_local_to_its_owner_and_recovery_clears_stale_flag(self):
+        ctx = R.make_ctx(str(HERE.parent / "site/data"), [], "2026-12-21T00:00:00Z")
+        cm = {"builds": [], "table": {}, "patch_dates": ["2026-12-10"]}
+
+        def merge(gun, pages, previous, failed):
+            reg = {"name": gun, "slug": gun, "type": "AR"}
+            loads = [{"slug": name, "name": name, "updated": "2026-12-15",
+                      "parts": [[slot, name + slot] for slot in ("Muzzle", "Barrel", "Stock", "Laser")]}
+                     for name in pages]
+            return R._source_variants(reg, {"mw4intel": loads, "failed_loadouts": set(failed)},
+                                      cm, {}, {}, {}, ctx, previous)
+
+        a = merge("alpha", ["a1"], {}, ())
+        b = merge("beta", ["b1"], {}, ())
+        failed = [R.MW4INTEL_LOADOUT.format(slug="a1")]
+        held = merge("alpha", ["a2"], a, failed)
+        self.assertEqual(len(held["variants"]), 2)
+        self.assertEqual(held["stale_sources"], ["MW4 Intel"])
+        self.assertEqual(merge("beta", ["b1"], b, ()), b)
+        recovered = merge("alpha", ["a1", "a2"], held, ())
+        self.assertEqual(recovered["variants"], held["variants"])
+        self.assertEqual(recovered["stale_sources"], [])

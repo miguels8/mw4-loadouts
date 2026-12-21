@@ -4,7 +4,7 @@
   refresh.py [--data-dir data] [--offline DIR] [--today YYYY-MM-DD] [--only slug ...]
 
 Refresh from Infil and MW4 Intel. CODMunity adds optional builds and attachment data.
-If neither primary supplies a usable build, keep the last gun and report the failure.
+Keep last verified contributions on outages. An incomplete refresh exits nonzero.
 --offline DIR reads DIR/codmunity-<slug>.html and DIR/infil-<slug>.html instead of the network (tests, replays)."""
 import argparse
 import copy
@@ -16,6 +16,7 @@ import subprocess
 import sys
 import time
 from urllib.parse import urlsplit
+from xml.etree import ElementTree
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import calc as C  # noqa: E402
@@ -161,39 +162,77 @@ def _previous_table(prev):
     return table
 
 
-def _retain_variants(res, pg, prev):
-    """Keep previously checked variants from unreadable sources, subject to the patch cutoff."""
-    missing = set()
-    if pg.get("mw4intel_failed"):
-        missing.add("MW4 Intel")
-    if pg.get("dexerto_failed"):
-        missing.add("Dexerto")
-    if pg.get("infil") is None:
-        missing.add("Infil")
+def _source_key(b):
+    # CODMunity publishes multiple named builds at one URL. Intel has a URL per build.
+    return b["site"], b["url"], b["name"] if b["site"] == "CODMunity" else None
+
+
+def _patch_floor(c, pg, prev):
+    latest = V.gun_patch_date(c.get("patch_dates"), P.infil_balance_dates(pg.get("infil") or {}))
+    return max(latest or "", (prev or {}).get("patch_date") or "") or None
+
+
+def _source_variants(reg, pg, c, table, optics, use, ctx, prev):
+    """Reconcile contributions before applying the patch cutoff and clustering variants."""
+    missing = {site for key, site in (("mw4intel_failed", "MW4 Intel"), ("dexerto_failed", "Dexerto"),
+                                      ("codmunity_failed", "CODMunity"), ("infil_failed", "Infil")) if pg.get(key)}
     failed_urls = pg.get("failed_loadouts", set())
-    if not missing and not failed_urls:
-        return
-    current = {v["id"]: v for v in res["variants"]}
-    for old in prev.get("variants", []):
-        sources = [src for src in old["sources"] if src["site"] in missing or src["url"] in failed_urls]
-        if not sources or (res["patch_date"] and (old.get("date") or "") < res["patch_date"]):
-            continue
-        fresh = current.get(old["id"])
-        if fresh is None:
-            res["variants"].append(old)
-        else:
-            urls = {src["url"] for src in fresh["sources"]}
-            fresh["sources"].extend(src for src in sources if src["url"] not in urls)
-            fresh["agree"] = len({src["site"] for src in fresh["sources"]})
+
+    def unavailable(b):
+        return b["site"] in missing or b["url"] in failed_urls
+
+    # A description outage must not suppress a verified Intel loadout update.
+    weapon = pg.get("mw4intel_weapon") or prev.get("intel_weapon")
+    page = {**pg, "codmunity": c, "mw4intel_weapon": weapon}
+    patch = _patch_floor(c, pg, prev)
+    prior = {_source_key(b): b for b in prev.get("source_builds", [])}
+    records = {key: b for key, b in prior.items() if unavailable(b)}
+    for b in V.collect(reg, page, table, ctx["bf"], ctx["modes"]):
+        key = _source_key(b)
+        old = prior.get(key)
+        if old:
+            for field in ("date", "text", "site_kit"):
+                if not b.get(field):
+                    b[field] = old.get(field)
+            for part in b["parts"]:
+                prior_part = next((p for p in old["parts"] if p[0] == part[0]
+                                   and _norm(p[1]) == _norm(part[1])), None)
+                if prior_part:
+                    # A missing canonical table must not change the variant ID.
+                    if not c["table"] or part[2] is None:
+                        part[1] = prior_part[1]
+                    if part[2] is None:
+                        part[2] = prior_part[2]
+        records[key] = b
+
+    raw = [V.apply_rules(reg, records[k], table, optics, use) for k in sorted(records)]
+    kept, dropped = V.drop_stale(raw, patch)
+    variants = V.merge(reg["slug"], kept)
+    # Older files have only merged variants. Never invent a failed member's parts
+    # from the representative. Hold the ambiguous cluster until it can be rebuilt.
+    if missing or failed_urls:
+        for old in prev.get("variants", []):
+            sources = old.get("sources", [])
+            if sources and not any(unavailable(src) and _source_key(src) not in records for src in sources):
+                continue
+            if patch and (old.get("date") or "") < patch:
+                continue
+            keys = {_source_key(src) for src in sources}
+            variants = [v for v in variants if v["id"] != old["id"]
+                        and not any(_source_key(src) in keys for src in v["sources"])]
+            variants.append(old)
+    stale = set(missing)
+    if failed_urls or pg.get("weapon_failed"):
+        stale.add("MW4 Intel")
+    return {"variants": variants, "patch_date": patch, "kept": kept, "dropped": dropped,
+            "source_builds": [records[k] for k in sorted(records)], "intel_weapon": weapon,
+            "stale_sources": sorted(stale)}
 
 
 def _gun_extras(reg, pg, c, table, optics, use, ctx, prev, builds, listed0, gates):
     """Variants, published builds, candidate parts and the Q4 gate for one gun (schema 2)."""
     slug = reg["slug"]
-    page = {"codmunity": c, "infil": pg.get("infil"), "mw4intel": pg.get("mw4intel") or [],
-            "mw4intel_weapon": pg.get("mw4intel_weapon"), "dexerto": pg.get("dexerto")}
-    res = V.build_variants(reg, page, table, optics, use, ctx["bf"], ctx["modes"])
-    _retain_variants(res, pg, prev or {})
+    res = _source_variants(reg, pg, c, table, optics, use, ctx, prev or {})
     published = []
     e = builds.get("early")
     if e:
@@ -235,8 +274,8 @@ def _gun_extras(reg, pg, c, table, optics, use, ctx, prev, builds, listed0, gate
             continue
         ent["used"] = u["n"]
         ent["types"] = u["types"]
-    return {"patch_date": res["patch_date"], "variants": res["variants"], "published": published, "cands": cands,
-            "dropped": res["dropped"],
+    del res["kept"]
+    return {**res, "published": published, "cands": cands,
             "calc_gate": {k: gate[k] for k in ("pass", "matched", "of", "profile", "reason")}}
 
 
@@ -268,10 +307,13 @@ def build_data(registry, pages, old, today, ctx=None):
         primary = None
         if ctx and pg and "mw4intel" in pg:
             inf = pg.get("infil") or {}
-            if not (inf.get("valid") or inf.get("absent")):
-                pg = {**pg, "infil": None}
+            if not inf.get("valid"):
+                pg = {**pg, "infil": None, "infil_failed": True}
             candidates = V.collect(reg, {"infil": pg["infil"], "mw4intel": pg["mw4intel"]},
                                    table, ctx["bf"], ctx["modes"])
+            cutoff = _patch_floor(c, pg, prev)
+            if cutoff and not c["builds"]:
+                candidates = [b for b in candidates if (b.get("date") or "") >= cutoff]
             if not candidates:
                 failed.append(slug)
                 if pg.get("mw4intel_failed"):
@@ -422,8 +464,8 @@ def fetch_status(url, tries=2, wait=1.0, *, denied=None):
         try:
             result = subprocess.run(argv, capture_output=True, timeout=15)
             body, sep, code = result.stdout.rpartition(b"\n")
-            if sep and code.startswith(b"4") and code not in (b"408", b"429", b"404", b"410"):
-                if denied is not None and code in (b"401", b"403"):
+            if sep and code.startswith(b"4") and code not in (b"408", b"404", b"410"):
+                if denied is not None and code in (b"401", b"403", b"429"):
                     denied.add(host)
                 last = f"HTTP {code.decode(errors='replace')}"
                 break
@@ -534,47 +576,70 @@ def load_extras(registry, pages, offline=None, old=None, pause=0.6, *, denied=No
     if st == "error" or (st == "ok" and not patches):
         failed.append("infil:patches")
     st, xml = get("mi-sitemap.xml", MW4INTEL_SITEMAP)
-    page_slugs = P.parse_mw4intel_sitemap(xml) if st == "ok" else []
-    if st == "error" or (st == "ok" and not page_slugs):
+    # A partial XML body can still contain valid-looking loadout links. Only a
+    # complete sitemap is evidence that a formerly listed URL has gone away.
+    warnings = []
+    page_slugs = []
+    try:
+        root = ElementTree.fromstring(xml) if st == "ok" else None
+    except ElementTree.ParseError:
+        root = None
+    valid = root is not None and root.tag in ("urlset", "{http://www.sitemaps.org/schemas/sitemap/0.9}urlset")
+    if valid and all(node.tag.endswith("}url") or node.tag == "url" for node in root):
+        page_slugs = list(dict.fromkeys(P.parse_mw4intel_sitemap(xml)))
+    if valid and not len(root) and not (root.text or "").strip():
+        warnings.append("mw4intel:empty")
+    elif not page_slugs:
         failed.append("mw4intel:sitemap")
         for e in extras.values():
-            e["mw4intel_failed"] = True   # the page list is unknown: every gun keeps what it had
+            e["mw4intel_failed"] = True
+
+    previous = {g["slug"]: g for g in (old or {}).get("guns", []) if g["slug"] in extras}
+    owners = {}
+    for gun, prev in previous.items():
+        sources = [src for v in prev.get("variants", []) for src in v.get("sources", [])]
+        for src in sources + prev.get("source_builds", []):
+            if src["site"] == "MW4 Intel":
+                owners.setdefault(src["url"], set()).add(gun)
+
     for slug in page_slugs:
-        st, txt = get(f"mi-{slug}.html", MW4INTEL_LOADOUT.format(slug=slug))
-        if st == "error":
-            failed.append(f"mw4intel:{slug}")
-            for g in registry:   # which gun was it? the one whose previous variants cite this page
-                prev = next((x for x in (old or {}).get("guns", []) if x["slug"] == g["slug"]), None)
-                url = MW4INTEL_LOADOUT.format(slug=slug)
-                if any(src["url"] == url for v in (prev or {}).get("variants", []) for src in v["sources"]):
-                    extras[g["slug"]].setdefault("failed_loadouts", set()).add(url)
-            continue
+        url = MW4INTEL_LOADOUT.format(slug=slug)
+        st, txt = get(f"mi-{slug}.html", url)
         ld = P.parse_mw4intel_loadout(P.html_lines(txt)) if st == "ok" else None
-        if not ld:
-            continue
-        ld["slug"] = slug
-        gun = assign_gun(registry, ld)
+        gun = assign_gun(registry, ld) if ld and _build_ok(ld) else None
         if gun:
+            ld["slug"] = slug
             extras[gun]["mw4intel"].append(ld)
-        else:
+        elif url in owners or st == "error" or (st == "ok" and (not ld or not ld["primary"] or not _build_ok(ld))):
+            failed.append(f"mw4intel:{slug}")
+            for owner in owners.get(url, ()):
+                extras[owner].setdefault("failed_loadouts", set()).add(url)
+        elif ld:
             unmatched += 1
     for g in registry:
         slug, e = g["slug"], extras[g["slug"]]
+        prev = previous.get(slug, {})
         if g.get("mw4intel_slug"):
             st, txt = get(f"mi-weapon-{slug}.html", MW4INTEL_WEAPON.format(slug=g["mw4intel_slug"]))
             if st == "ok":
                 e["mw4intel_weapon"] = P.parse_mw4intel_weapon(P.html_lines(txt), g["name"])
-            elif st == "error":
+            if st == "error" or (st == "ok" and not any(e["mw4intel_weapon"].values())) or (
+                    st == "absent" and prev.get("intel_weapon")):
                 failed.append(f"{slug}:mw4intel")
-                # Only the weapon description failed. Loadouts have their own URLs.
+                e["weapon_failed"] = True
+                e["mw4intel_weapon"] = None
         if g.get("dexerto_path"):
             st, txt = get(f"dx-{slug}.html", DEXERTO.format(path=g["dexerto_path"]))
             if st == "ok":
                 e["dexerto"] = P.parse_dexerto(P.html_lines(txt))
-            elif st == "error":
+            had_dexerto = any(src["site"] == "Dexerto" for v in prev.get("variants", []) for src in v["sources"])
+            if st == "error" or (st == "ok" and (not e["dexerto"] or not _build_ok(e["dexerto"]))) or (
+                    st == "absent" and had_dexerto):
+                e["dexerto"] = None
                 failed.append(f"{slug}:dexerto")
                 e["dexerto_failed"] = True
-    return {"extras": extras, "failed": sorted(set(failed)), "patches": patches, "unmatched": unmatched}
+    return {"extras": extras, "failed": sorted(set(failed)), "patches": patches, "unmatched": unmatched,
+            "warnings": warnings}
 
 
 def make_ctx(data_dir, patches, now):
@@ -655,11 +720,17 @@ def main(argv=None):
         if pages.get(slug):
             pages[slug].update(e)
             inf = pages[slug].get("infil") or {}
-            if not (inf.get("valid") or inf.get("absent")):
+            cm = pages[slug]["codmunity"]
+            if not cm["builds"] or not all(_build_ok(b) for b in cm["builds"]):
+                ex["failed"].append(f"{slug}:codmunity")
+                pages[slug]["codmunity_failed"] = True
+            if not inf.get("valid"):
                 ex["failed"].append(f"{slug}:infil")
     ctx = make_ctx(d, ex["patches"], a.now)
     res = build_data(registry, pages, old, a.today, ctx)
-    failed = sorted(set(res["failed"]))
+    failed = sorted(set(res["failed"]) | set(ex["failed"]))
+    if failed:
+        res["data"]["checked"] = old.get("checked")
     if a.only:   # a partial run keeps the other guns exactly as they were
         keep = [g for g in old.get("guns", []) if g["slug"] not in a.only]
         res["data"]["guns"] = keep + res["data"]["guns"]
@@ -692,7 +763,7 @@ def main(argv=None):
               "last_attempt": a.now, "failed": failed, "guns": len(guns), "changes": len(res["changes"]),
               "codmunity_skipped": any(not any(_build_ok(b) for b in pg["codmunity"]["builds"])
                                        for pg in pages.values()),
-              "source_warnings": sorted(set(ex["failed"])),
+              "source_warnings": sorted(set(ex["failed"] + ex["warnings"])), "incomplete": bool(failed),
               "data_hash": _hash(_strip(data)), "patch": latest,
               "variants": sum(len(g.get("variants", [])) for g in guns),
               "dropped": sum(len(g.get("dropped", [])) for g in guns)}
