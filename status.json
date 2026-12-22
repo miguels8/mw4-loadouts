@@ -1,7 +1,7 @@
 {
  "checked_at": "2026-12-04T09:42:49Z",
  "checked": "2026-12-04",
- "last_attempt": "2026-12-22T03:34:30Z",
+ "last_attempt": "2026-12-22T04:34:42Z",
  "failed": [
   "50-gs:codmunity",
   "apoc-338:codmunity",
@@ -36,7 +36,7 @@
   "x-58-nyx:codmunity"
  ],
  "guns": 30,
- "changes": 54,
+ "changes": 0,
  "codmunity_skipped": true,
  "source_warnings": [
   "50-gs:codmunity",
@@ -72,7 +72,7 @@
   "x-58-nyx:codmunity"
  ],
  "incomplete": true,
- "data_hash": "3b2aa8004ee5359cca0ad09bbcd7c9877ec59025f1c7a33b290fd4b9f6980903",
+ "data_hash": "52c65308fc14de52f9861d5123b2f7beb3aa8a02eb2f0f93c6195aa8c05d45a9",
  "patch": {
   "date": "2026-12-14",
   "name": "Dec 14 tuning update",
