@@ -1,6 +1,550 @@
 {
  "history": [
   {
+   "date": "2026-12-22",
+   "changes": [
+    {
+     "gun": "Cronen Osprey",
+     "build": null,
+     "slot": null,
+     "old": "2026-12-02",
+     "new": "2026-12-14",
+     "kind": "patch",
+     "source_date": "2026-12-14"
+    },
+    {
+     "gun": "Han 86",
+     "build": null,
+     "slot": null,
+     "old": "Apex Attachment",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-21",
+     "sites": [
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "Han 86",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-21",
+     "sites": [
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "Han 86",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-13",
+     "new": "2026-12-14",
+     "kind": "patch",
+     "source_date": "2026-12-14"
+    },
+    {
+     "gun": "Hyeon Burst",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Apex",
+     "old": "on",
+     "new": "off",
+     "kind": "apex"
+    },
+    {
+     "gun": "Patriot XMR",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Apex",
+     "old": "on",
+     "new": "off",
+     "kind": "apex"
+    },
+    {
+     "gun": "VEL 46",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Apex",
+     "old": "on",
+     "new": "off",
+     "kind": "apex"
+    },
+    {
+     "gun": "ISO Nightshade",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Apex",
+     "old": "on",
+     "new": "off",
+     "kind": "apex"
+    },
+    {
+     "gun": "Wz.55 Striga",
+     "build": null,
+     "slot": null,
+     "old": "2026-12-02",
+     "new": "2026-12-14",
+     "kind": "patch",
+     "source_date": "2026-12-14"
+    },
+    {
+     "gun": "X-58 Nyx",
+     "build": null,
+     "slot": null,
+     "old": "2026-12-02",
+     "new": "2026-12-14",
+     "kind": "patch",
+     "source_date": "2026-12-14"
+    },
+    {
+     "gun": "CSG-35",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Apex",
+     "old": "on",
+     "new": "off",
+     "kind": "apex"
+    },
+    {
+     "gun": "CSG-35",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "Versatile",
+     "kind": "variant-added",
+     "source_date": "2026-12-17",
+     "sites": [
+      "Infil"
+     ]
+    },
+    {
+     "gun": "CSG-35",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "Versatile",
+     "kind": "variant-added",
+     "source_date": "2026-12-14",
+     "sites": [
+      "MW4 Intel"
+     ]
+    },
+    {
+     "gun": "CSG-35",
+     "build": null,
+     "slot": null,
+     "old": "Close Range",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-12-04",
+     "sites": [
+      "CODMunity",
+      "Infil"
+     ]
+    },
+    {
+     "gun": "CSG-35",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-12-03",
+     "sites": [
+      "CODMunity",
+      "MW4 Intel"
+     ]
+    },
+    {
+     "gun": "CSG-35",
+     "build": null,
+     "slot": null,
+     "old": "2026-12-02",
+     "new": "2026-12-14",
+     "kind": "patch",
+     "source_date": "2026-12-14"
+    },
+    {
+     "gun": "Rezi 12",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Apex",
+     "old": "on",
+     "new": "off",
+     "kind": "apex"
+    },
+    {
+     "gun": "Rezi 12",
+     "build": null,
+     "slot": null,
+     "old": "2026-12-02",
+     "new": "2026-12-14",
+     "kind": "patch",
+     "source_date": "2026-12-14"
+    },
+    {
+     "gun": "Warlord",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Apex",
+     "old": "on",
+     "new": "off",
+     "kind": "apex"
+    },
+    {
+     "gun": "Warlord",
+     "build": null,
+     "slot": null,
+     "old": "2026-12-02",
+     "new": "2026-12-14",
+     "kind": "patch",
+     "source_date": "2026-12-14"
+    },
+    {
+     "gun": "FiNN LMG",
+     "build": null,
+     "slot": null,
+     "old": "2026-12-02",
+     "new": "2026-12-14",
+     "kind": "patch",
+     "source_date": "2026-12-14"
+    },
+    {
+     "gun": "Type 73",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Apex",
+     "old": "on",
+     "new": "off",
+     "kind": "apex"
+    },
+    {
+     "gun": "APOC-338",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Barrel",
+     "old": "SA Trident 24.5\" (Lv 4)",
+     "new": null,
+     "kind": "part"
+    },
+    {
+     "gun": "APOC-338",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Laser",
+     "old": null,
+     "new": "SZ Gen.6 PEQ (Lv 10)",
+     "kind": "part"
+    },
+    {
+     "gun": "Oris 8.6",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Optic",
+     "old": "ZLR Type C",
+     "new": "Slimline Elite",
+     "kind": "part"
+    },
+    {
+     "gun": "Oris 8.6",
+     "build": "early",
+     "source_date": "2026-12-17",
+     "slot": "Optic",
+     "old": "ZLR Type C",
+     "new": "Slimline Elite",
+     "kind": "part"
+    },
+    {
+     "gun": "Oris 8.6",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "Versatile",
+     "kind": "variant-added",
+     "source_date": "2026-12-17",
+     "sites": [
+      "Infil"
+     ]
+    },
+    {
+     "gun": "Oris 8.6",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "Versatile",
+     "kind": "variant-added",
+     "source_date": "2026-12-14",
+     "sites": [
+      "MW4 Intel",
+      "MW4 Intel",
+      "MW4 Intel"
+     ]
+    },
+    {
+     "gun": "Oris 8.6",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-12-03",
+     "sites": [
+      "MW4 Intel",
+      "MW4 Intel",
+      "MW4 Intel"
+     ]
+    },
+    {
+     "gun": "Oris 8.6",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-12-03",
+     "sites": [
+      "Infil"
+     ]
+    },
+    {
+     "gun": "Mosin-Nagant",
+     "build": null,
+     "slot": null,
+     "old": "2026-12-02",
+     "new": "2026-12-14",
+     "kind": "patch",
+     "source_date": "2026-12-14"
+    },
+    {
+     "gun": "MAR-9",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Barrel",
+     "old": "Bruen Reaper-X",
+     "new": "Bruen Reaper-X (Lv 22)",
+     "kind": "part"
+    },
+    {
+     "gun": "MAR-9",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Underbarrel",
+     "old": "FSS Tac90 Grip",
+     "new": "FSS Tac90 Grip (Lv 4)",
+     "kind": "part"
+    },
+    {
+     "gun": "MAR-9",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Apex",
+     "old": "on",
+     "new": "off",
+     "kind": "apex"
+    },
+    {
+     "gun": "MAR-9",
+     "build": null,
+     "slot": null,
+     "old": "Close Range",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-11-13",
+     "sites": [
+      "CODMunity"
+     ]
+    },
+    {
+     "gun": "MAR-9",
+     "build": null,
+     "slot": null,
+     "old": "2026-11-13",
+     "new": "2026-12-14",
+     "kind": "patch",
+     "source_date": "2026-12-14"
+    },
+    {
+     "gun": "KG-7 Vulcan",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Apex",
+     "old": "on",
+     "new": "off",
+     "kind": "apex"
+    },
+    {
+     "gun": "Astaroth .57",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "Versatile",
+     "kind": "variant-added",
+     "source_date": "2026-12-17",
+     "sites": [
+      "Infil",
+      "MW4 Intel"
+     ]
+    },
+    {
+     "gun": "Astaroth .57",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-12-03",
+     "sites": [
+      "MW4 Intel",
+      "Infil"
+     ]
+    },
+    {
+     "gun": "SANG 9mm",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Apex",
+     "old": "on",
+     "new": "off",
+     "kind": "apex"
+    },
+    {
+     "gun": "Krait P68",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Apex",
+     "old": "on",
+     "new": "off",
+     "kind": "apex"
+    },
+    {
+     "gun": ".50 GS",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Muzzle",
+     "old": "FTAC HVY-S50",
+     "new": "TA SVG-50K",
+     "kind": "part"
+    },
+    {
+     "gun": ".50 GS",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Laser",
+     "old": "XT-100 (Lv 12)",
+     "new": null,
+     "kind": "part"
+    },
+    {
+     "gun": ".50 GS",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Optic",
+     "old": "FJX 708 PRO (Lv 30)",
+     "new": null,
+     "kind": "part"
+    },
+    {
+     "gun": ".50 GS",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Rear Grip",
+     "old": "TT Iron Guard Kit",
+     "new": "ZLR Tact-99 Grip",
+     "kind": "part"
+    },
+    {
+     "gun": ".50 GS",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Ammunition",
+     "old": null,
+     "new": ".50 Pistol Overpressured (Lv 31)",
+     "kind": "part"
+    },
+    {
+     "gun": ".50 GS",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Magazine",
+     "old": null,
+     "new": "14 Round Mag (Lv 9)",
+     "kind": "part"
+    },
+    {
+     "gun": "Mojave .357",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Barrel",
+     "old": "Bryson Snub 2\"",
+     "new": "XRK Greywolf 7.5\"",
+     "kind": "part"
+    },
+    {
+     "gun": "Mojave .357",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Rear Grip",
+     "old": "SA Tyrant Grip (Lv 3)",
+     "new": null,
+     "kind": "part"
+    },
+    {
+     "gun": "Mojave .357",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Ammunition",
+     "old": ".357 Magnum Overpressured",
+     "new": ".357 Magnum Snake Shot",
+     "kind": "part"
+    },
+    {
+     "gun": "Mojave .357",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Trigger Action",
+     "old": "M357 Light",
+     "new": "M357 Heavy",
+     "kind": "part"
+    },
+    {
+     "gun": "Mojave .357",
+     "build": "main",
+     "source_date": "2026-12-17",
+     "slot": "Laser",
+     "old": null,
+     "new": "Corvus Aves-3 (Lv 41)",
+     "kind": "part"
+    },
+    {
+     "gun": "Mojave .357",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "Versatile",
+     "kind": "variant-added",
+     "source_date": "2026-12-17",
+     "sites": [
+      "Infil"
+     ]
+    },
+    {
+     "gun": "Mojave .357",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-12-03",
+     "sites": [
+      "Infil"
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "changes": [
     {
