@@ -29071,7 +29071,11 @@
        "slot": "Cylinder",
        "name": "Mojave Speed Cylinder",
        "level": 9,
-       "stand_in": null
+       "stand_in": {
+        "slot": "Rear Grip",
+        "name": "SA Tyrant Grip",
+        "level": 3
+       }
       },
       {
        "slot": "Ammunition",
