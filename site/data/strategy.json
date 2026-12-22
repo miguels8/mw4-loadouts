@@ -442,5 +442,29 @@
   "model": "opencode-go pool (ask_opencode_go.py default)",
   "at": "2026-12-04T00:47:00Z",
   "attempts": 1
+ },
+ "oris-8-6-versatile-3719da": {
+  "text": "Use this ten-round marksman rifle to take careful shots at mid range. \nUse the attached Apex throwing knives for quiet, close-up kills. \nIt is a versatile weapon built for both distant and up-close combat.",
+  "model": "opencode-go pool (ask_opencode_go.py default)",
+  "at": "2026-12-22T03:47:00Z",
+  "attempts": 1
+ },
+ "oris-8-6-versatile-7d7b2e": {
+  "text": "Stay within 22 metres and pre-aim chest height around corners. Shoot immediately upon aiming to get one-shot kills. Use Fast Hands to compensate for the slow reload.",
+  "model": "opencode-go pool (ask_opencode_go.py default)",
+  "at": "2026-12-22T03:47:00Z",
+  "attempts": 1
+ },
+ "astaroth-57-versatile-55286f": {
+  "text": "Use this heavy-calibre sniper with its three-round magazine to eliminate targets. Level up its 54 tiers to unlock the shortest ladder among snipers. Finally, use its Apex ability to pulse and find enemies hiding behind cover.",
+  "model": "opencode-go pool (ask_opencode_go.py default)",
+  "at": "2026-12-22T03:47:00Z",
+  "attempts": 1
+ },
+ "mojave-357-versatile-6c7ff6": {
+  "text": "Wait until player level 48 to unlock this slow revolver. Equip the Lawless Apex mod to more than double its fire rate. This upgrade is essential to make the weapon actually playable.",
+  "model": "opencode-go pool (ask_opencode_go.py default)",
+  "at": "2026-12-22T03:47:00Z",
+  "attempts": 1
  }
 }
