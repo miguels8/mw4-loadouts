@@ -39,10 +39,12 @@ def _minutes_since(ts, now):
 
 
 def _age_hours(status, now):
-    """Hours since the record's last check, or None when it has no readable time."""
+    """Hours since the record's freshest check or attempt, or None when it has no readable time."""
     if not isinstance(status, dict):
         return None
-    return C.hours_between(status.get("checked_at") or status.get("checked"), now)
+    ages = [h for k in ("last_attempt", "checked_at", "checked")
+            if (h := C.hours_between(status.get(k), now)) is not None]
+    return min(ages) if ages else None
 
 
 def decide(status, runs, state, now):
