@@ -26,12 +26,15 @@ jobs:
     uses: ./.github/workflows/ci.yml
     permissions:
       contents: read
-  deploy:
+  build:
     needs: test
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      changed: ${{ steps.refresh.outputs.changed }}
+      should_deploy: ${{ steps.deploy_plan.outputs.should_deploy }}
+      refresh_outcome: ${{ steps.refresh.outcome }}
+      datacheck_outcome: ${{ steps.datacheck.outcome }}
+      heartbeat_outcome: ${{ steps.heartbeat.outcome }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -60,24 +63,62 @@ jobs:
         run: |
           export MW4_GIT_EXTRAHEADER="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
           python3 -I scripts/heartbeat.py --remote "https://github.com/${GITHUB_REPOSITORY}.git" --file site/data/status.json
-      - uses: actions/configure-pages@v5
-        if: github.event_name != 'schedule' || steps.refresh.outputs.changed == 'true'
-      - uses: actions/upload-pages-artifact@v3
-        if: github.event_name != 'schedule' || steps.refresh.outputs.changed == 'true'
+      - name: Decide whether this run deploys to GitHub Pages
+        id: deploy_plan
+        if: success()
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          DATA_CHANGED: ${{ steps.refresh.outputs.changed }}
+        run: |
+          if [ "$EVENT_NAME" != "schedule" ] || [ "$DATA_CHANGED" = "true" ]; then
+            echo "should_deploy=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_deploy=false" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/configure-pages@v6
+        if: steps.deploy_plan.outputs.should_deploy == 'true'
+      # Upload in the build job and deploy in a separate job so deploy-pages does not race artifact visibility
+      # right after upload-pages-artifact finalizes (actions/deploy-pages#451, #458) and can be re-run cleanly.
+      - uses: actions/upload-pages-artifact@v5
+        if: steps.deploy_plan.outputs.should_deploy == 'true'
         with:
           path: site
+      - name: Fail loudly when a no-deploy run had a refresh, data check or heartbeat failure
+        if: always() && !cancelled() && steps.deploy_plan.outputs.should_deploy != 'true' && (steps.refresh.outcome == 'failure' || steps.datacheck.outcome == 'failure' || steps.heartbeat.outcome == 'failure')
+        run: |
+          echo "::error::refresh, data check or heartbeat failed: see site/data/status.json (failed list) and this run's steps. The site may show the data as stale."
+          exit 1
+  deploy:
+    needs: build
+    if: needs.build.outputs.should_deploy == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
-        if: github.event_name != 'schedule' || steps.refresh.outputs.changed == 'true'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
+      - name: Checkout main for data pull request
+        id: checkout_datapr
+        if: always() && !cancelled() && github.event_name != 'push' && github.ref == 'refs/heads/main' && needs.build.outputs.changed == 'true' && needs.build.outputs.datacheck_outcome == 'success'
+        uses: actions/checkout@v4
+      - name: Download deployed Pages artifact for data pull request
+        id: download_datapr
+        if: always() && !cancelled() && github.event_name != 'push' && github.ref == 'refs/heads/main' && needs.build.outputs.changed == 'true' && needs.build.outputs.datacheck_outcome == 'success' && steps.checkout_datapr.outcome == 'success'
+        uses: actions/download-artifact@v8
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/pages-artifact
       - name: Land the data on main through a bot pull request
         id: datapr
         # After the deploy, so a refused or conflicting pull request can never keep the site stale. Runs when a source
         # failed too (the other guns still refreshed) but never on data that failed its tests.
-        if: always() && github.event_name != 'push' && github.ref == 'refs/heads/main' && steps.refresh.outputs.changed == 'true' && steps.datacheck.outcome == 'success'
+        if: always() && !cancelled() && github.event_name != 'push' && github.ref == 'refs/heads/main' && needs.build.outputs.changed == 'true' && needs.build.outputs.datacheck_outcome == 'success' && steps.download_datapr.outcome == 'success'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
+          tar -xf "${RUNNER_TEMP}/pages-artifact/artifact.tar" -C site ./data
           git config user.name "mw4-loadouts-bot"
           git config user.email "mw4-loadouts-bot@users.noreply.github.com"
           BRANCH="data/refresh-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
@@ -92,7 +133,7 @@ jobs:
             --body "Automatic data refresh from run ${GITHUB_RUN_ID}. The refreshed data passed the app logic tests and is already live on the site.")
           gh pr merge "$URL" --squash --delete-branch
       - name: Fail loudly when a source could not be read, the data check, the heartbeat or the data pull request failed
-        if: always() && (steps.refresh.outcome == 'failure' || steps.datacheck.outcome == 'failure' || steps.heartbeat.outcome == 'failure' || steps.datapr.outcome == 'failure')
+        if: always() && !cancelled() && (needs.build.outputs.refresh_outcome == 'failure' || needs.build.outputs.datacheck_outcome == 'failure' || needs.build.outputs.heartbeat_outcome == 'failure' || steps.checkout_datapr.outcome == 'failure' || steps.download_datapr.outcome == 'failure' || steps.datapr.outcome == 'failure')
         run: |
           echo "::error::refresh, data check, heartbeat or data pull request failed: see site/data/status.json (failed list) and this run's steps. The site may show the data as stale."
           exit 1

@@ -46,6 +46,19 @@ class Decide(unittest.TestCase):
     def test_failed_sources_alone_do_not_trigger_a_kick_only_age_does(self):
         self.assertEqual(self.d({"checked_at": ago(hours=1), "failed": ["mar-9"]})[0], "skip")
 
+    def test_recent_incomplete_attempt_does_not_trigger_a_kick(self):
+        """When an optional source fails, checked_at stays on the last complete run while last_attempt advances."""
+        status = {"checked_at": ago(hours=448), "last_attempt": ago(hours=1), "failed": ["m4:codmunity"], "incomplete": True}
+        self.assertEqual(self.d(status)[0], "skip")
+
+    def test_stale_incomplete_attempt_still_triggers_a_kick(self):
+        status = {"checked_at": ago(hours=448), "last_attempt": ago(hours=4), "failed": ["m4:codmunity"], "incomplete": True}
+        self.assertEqual(self.d(status)[0], "kick")
+
+    def test_unreadable_last_attempt_falls_back_to_checked_at(self):
+        self.assertEqual(self.d({"checked_at": ago(hours=1), "last_attempt": "garbage"})[0], "skip")
+        self.assertEqual(self.d({"checked_at": ago(hours=9), "last_attempt": "garbage"})[0], "kick")
+
     def test_a_refresh_run_in_flight_blocks_the_kick(self):
         for s in ("queued", "in_progress", "waiting", "pending", "requested"):
             self.assertEqual(self.d(st(9), [run(90, status=s)])[0], "skip", s)
