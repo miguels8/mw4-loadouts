@@ -100,20 +100,21 @@ jobs:
         uses: actions/deploy-pages@v5
       - name: Checkout main for data pull request
         id: checkout_datapr
-        if: always() && !cancelled() && github.event_name != 'push' && github.ref == 'refs/heads/main' && needs.build.outputs.changed == 'true' && needs.build.outputs.datacheck_outcome == 'success'
+        if: always() && !cancelled() && steps.deployment.outcome == 'success' && github.event_name != 'push' && github.ref == 'refs/heads/main' && needs.build.outputs.changed == 'true' && needs.build.outputs.datacheck_outcome == 'success'
         uses: actions/checkout@v4
       - name: Download deployed Pages artifact for data pull request
         id: download_datapr
-        if: always() && !cancelled() && github.event_name != 'push' && github.ref == 'refs/heads/main' && needs.build.outputs.changed == 'true' && needs.build.outputs.datacheck_outcome == 'success' && steps.checkout_datapr.outcome == 'success'
+        if: always() && !cancelled() && steps.deployment.outcome == 'success' && github.event_name != 'push' && github.ref == 'refs/heads/main' && needs.build.outputs.changed == 'true' && needs.build.outputs.datacheck_outcome == 'success' && steps.checkout_datapr.outcome == 'success'
         uses: actions/download-artifact@v8
         with:
           name: github-pages
           path: ${{ runner.temp }}/pages-artifact
       - name: Land the data on main through a bot pull request
         id: datapr
-        # After the deploy, so a refused or conflicting pull request can never keep the site stale. Runs when a source
-        # failed too (the other guns still refreshed) but never on data that failed its tests.
-        if: always() && !cancelled() && github.event_name != 'push' && github.ref == 'refs/heads/main' && needs.build.outputs.changed == 'true' && needs.build.outputs.datacheck_outcome == 'success' && steps.download_datapr.outcome == 'success'
+        # After a successful deploy, so a refused or conflicting pull request can never keep the site stale, and a
+        # failed deploy leaves main unchanged so the next scheduled run retries. Runs when a source failed too (the
+        # other guns still refreshed) but never on data that failed its tests.
+        if: always() && !cancelled() && steps.deployment.outcome == 'success' && github.event_name != 'push' && github.ref == 'refs/heads/main' && needs.build.outputs.changed == 'true' && needs.build.outputs.datacheck_outcome == 'success' && steps.download_datapr.outcome == 'success'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |

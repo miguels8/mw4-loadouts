@@ -115,6 +115,14 @@ class DeployDoesNotDependOnPushingToMain(unittest.TestCase):
         self.assertIsNotNone(dep)
         self.assertIsNotNone(pr)
         self.assertGreater(pr, dep)
+        self.assertEqual(self.deploy[dep]["id"], "deployment")
+
+    def test_data_pull_request_requires_successful_deploy(self):
+        """A failed Pages deploy must leave main unchanged so the next scheduled run sees DATA_CHANGED=1 and retries."""
+        for sid in ("checkout_datapr", "download_datapr", "datapr"):
+            i = index(self.deploy, lambda s, sid=sid: s["id"] == sid)
+            self.assertIsNotNone(i, f"missing deploy step {sid}")
+            self.assertIn("steps.deployment.outcome == 'success'", self.deploy[i]["if"])
 
     def test_data_pull_request_runs_even_when_an_earlier_source_failed_but_never_on_unchecked_data(self):
         s = self.ss[index(self.ss, lambda s: "gh pr create" in s["run"])]
