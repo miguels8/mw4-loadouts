@@ -1,6 +1,61 @@
 {
  "history": [
   {
+   "date": "2026-12-26",
+   "changes": [
+    {
+     "gun": "Hyeon Burst",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "Versatile",
+     "kind": "variant-added",
+     "source_date": "2026-12-26",
+     "sites": [
+      "MW4 Intel"
+     ]
+    },
+    {
+     "gun": "Hyeon Burst",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-12-14",
+     "sites": [
+      "MW4 Intel"
+     ]
+    },
+    {
+     "gun": "Astaroth .57",
+     "build": null,
+     "slot": null,
+     "old": null,
+     "new": "Versatile",
+     "kind": "variant-added",
+     "source_date": "2026-12-26",
+     "sites": [
+      "MW4 Intel",
+      "Infil"
+     ]
+    },
+    {
+     "gun": "Astaroth .57",
+     "build": null,
+     "slot": null,
+     "old": "Versatile",
+     "new": null,
+     "kind": "variant-removed",
+     "source_date": "2026-12-17",
+     "sites": [
+      "Infil",
+      "MW4 Intel"
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "changes": [
     {

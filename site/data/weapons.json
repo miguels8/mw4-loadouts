@@ -362,27 +362,27 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-12-17",
-     "url": "https://infil.app/loadouts/cronen-osprey/",
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/cronen-osprey-suppressed",
      "agree": 2,
      "sources": [
       {
-       "site": "Infil",
-       "name": "Endgame",
-       "date": "2026-12-17",
-       "url": "https://infil.app/loadouts/cronen-osprey/"
-      },
-      {
        "site": "MW4 Intel",
        "name": "Cronen Osprey Suppressed",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/cronen-osprey-suppressed"
       },
       {
        "site": "MW4 Intel",
        "name": "Cronen Osprey class",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/cronen-osprey-class"
+      },
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-17",
+       "url": "https://infil.app/loadouts/cronen-osprey/"
       }
      ],
      "parts": [
@@ -390,6 +390,16 @@
        "slot": "Muzzle",
        "name": "XRK Mil-Tac Suppressor",
        "level": 34
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Tac90 Grip",
+       "level": 6
+      },
+      {
+       "slot": "Magazine",
+       "name": "60 Round Mag",
+       "level": 42
       },
       {
        "slot": "Rear Grip",
@@ -400,16 +410,6 @@
        "slot": "Ammunition",
        "name": "5.56 NATO Overpressured",
        "level": 63
-      },
-      {
-       "slot": "Magazine",
-       "name": "60 Round Mag",
-       "level": 42
-      },
-      {
-       "slot": "Underbarrel",
-       "name": "FSS Tac90 Grip",
-       "level": 6
       }
      ],
      "alternatives": [],
@@ -540,7 +540,7 @@
      "name": "Cronen Osprey class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/cronen-osprey-class",
      "parts": [
       [
@@ -594,7 +594,7 @@
      "name": "Cronen Osprey Suppressed",
      "mode": "Any 6v6 · Mid range",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/cronen-osprey-suppressed",
      "parts": [
       [
@@ -650,7 +650,7 @@
      "Fit a larger magazine; 30 rounds go fast at this fire rate.",
      "Grind the Battle Pass early so you have it for the rest of the season."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -1321,14 +1321,14 @@
      ],
      "best_for_source": "default",
      "label_note": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/shipment-m4-suppressed-laser",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "#1 Suppressed M4",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/shipment-m4-suppressed-laser"
       }
      ],
@@ -1379,14 +1379,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/pro-dashy-m4",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Dashy M4",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/pro-dashy-m4"
       }
      ],
@@ -1437,32 +1437,32 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/m4-all-rounder",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "M4 All-Rounder",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/m4-all-rounder"
       },
       {
        "site": "MW4 Intel",
        "name": "M4 Defuse Cover",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/hijack-m4-defuse-cover"
       },
       {
        "site": "MW4 Intel",
        "name": "M4 Flag Control",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/domination-m4-flag-control"
       },
       {
        "site": "MW4 Intel",
        "name": "M4 class",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/m4-class"
       }
      ],
@@ -1523,14 +1523,14 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/search-and-destroy-suppressed-m4-entry",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Suppressed M4 Entry",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/search-and-destroy-suppressed-m4-entry"
       }
      ],
@@ -1751,7 +1751,7 @@
      "name": "M4 Flag Control",
      "mode": "Domination",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/domination-m4-flag-control",
      "parts": [
       [
@@ -1806,7 +1806,7 @@
      "name": "M4 Defuse Cover",
      "mode": "Hijack",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/hijack-m4-defuse-cover",
      "parts": [
       [
@@ -1861,7 +1861,7 @@
      "name": "M4 All-Rounder",
      "mode": "Any 6v6 · Mid range",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/m4-all-rounder",
      "parts": [
       [
@@ -1915,7 +1915,7 @@
      "name": "M4 class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/m4-class",
      "parts": [
       [
@@ -1969,7 +1969,7 @@
      "name": "Dashy M4",
      "mode": "Launch-week pro tournaments",
      "kind": "pro",
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/pro-dashy-m4",
      "parts": [
       [
@@ -2014,7 +2014,7 @@
      "name": "Suppressed M4 Entry",
      "mode": "Search & Destroy",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/search-and-destroy-suppressed-m4-entry",
      "parts": [
       [
@@ -2073,7 +2073,7 @@
      "name": "#1 Suppressed M4",
      "mode": "Shipment",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/shipment-m4-suppressed-laser",
      "parts": [
       [
@@ -2126,7 +2126,7 @@
      "Use it as your first class while you level everything else.",
      "On SMG-heavy maps, try the Hurricane Apex instead of switching guns."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -2889,6 +2889,368 @@
    },
    "variants": [
     {
+     "id": "han-86-versatile-d18051",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "Hardpoint",
+      "Hijack",
+      "Kill Confirmed",
+      "Drop Zone",
+      "Free-for-All",
+      "Grind",
+      "Possession",
+      "Infected",
+      "Frontline",
+      "TDM",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "mode",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/shipment-han-86-fold-rush",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "#4 Han 86 Fold-Stock Rush",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/shipment-han-86-fold-rush"
+      },
+      {
+       "site": "MW4 Intel",
+       "name": "Han 86 Push",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/frontline-han-86-push"
+      },
+      {
+       "site": "MW4 Intel",
+       "name": "Han 86 Starter",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/han-86-starter"
+      },
+      {
+       "site": "MW4 Intel",
+       "name": "Han 86 class",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/han-86-class"
+      },
+      {
+       "site": "MW4 Intel",
+       "name": "SANG 9mm class",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/sang-9mm-class"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "FSS IS300",
+       "level": 6
+      },
+      {
+       "slot": "Laser",
+       "name": "Schlager Visiv-5",
+       "level": 46
+      },
+      {
+       "slot": "Stock",
+       "name": "Meiko L9P-Fold",
+       "level": 45
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "Hanbit H86 Grip",
+       "level": 34
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Fireline Grip",
+       "level": 16
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": {
+      "perk1": "Quick Fix",
+      "perk2": "Fast Hands",
+      "perk3": "Scavenger"
+     },
+     "notes": [],
+     "source_text": "Our pick if you want an assault rifle that still wins close fights. The Han 86 kills about as quickly as the best SMGs at Shipment ranges, and its meta build (folding stock, Hanbit grip, Fireline grip and Visiv-5 laser) keeps it light enough to move with. It also covers the full length of the map when you're stuck spawning at one end. Battle Hardened works in the last slot if the lobby is spamming tacticals. Aim for the head; Season 1 made headshots worth more. Use it to learn recoil and range before moving to harder rifles. A strong DMZ choice where control beats raw speed."
+    },
+    {
+     "id": "han-86-pro-ranked-119958",
+     "type": "Pro (Ranked)",
+     "label": "Pro (Ranked)",
+     "best_for": [
+      "Hardpoint",
+      "S&D"
+     ],
+     "best_for_source": "type",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/pro-alluka-han-86",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "Alluka Han 86",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/pro-alluka-han-86"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "FTAC Dominion",
+       "level": 24
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Fireline Grip",
+       "level": 16
+      },
+      {
+       "slot": "Optic",
+       "name": "SZ Prima-4 Dot",
+       "level": 38
+      },
+      {
+       "slot": "Ammunition",
+       "name": "5.56 NATO High Velocity",
+       "level": 70
+      },
+      {
+       "slot": "Stock",
+       "name": "Meiko L9P-Fold",
+       "level": 45
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": null,
+     "notes": [],
+     "source_text": "Aim for the head; Season 1 made headshots worth more. Use it to learn recoil and range before moving to harder rifles. A strong DMZ choice where control beats raw speed."
+    },
+    {
+     "id": "han-86-pro-ranked-0520b2",
+     "type": "Pro (Ranked)",
+     "label": "Pro (Ranked)",
+     "best_for": [
+      "Hardpoint",
+      "S&D"
+     ],
+     "best_for_source": "type",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/pro-beans-han-86",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "Beans Han 86",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/pro-beans-han-86"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "TZL-110 V1",
+       "level": 32
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Tac90 Grip",
+       "level": 54
+      },
+      {
+       "slot": "Optic",
+       "name": "ZLR Type C",
+       "level": 27
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "XRK Justice II Grip",
+       "level": 14
+      },
+      {
+       "slot": "Stock",
+       "name": "Meiko L9P-Fold",
+       "level": 45
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": null,
+     "notes": [],
+     "source_text": "Aim for the head; Season 1 made headshots worth more. Use it to learn recoil and range before moving to harder rifles. A strong DMZ choice where control beats raw speed."
+    },
+    {
+     "id": "han-86-pro-ranked-177c01",
+     "type": "Pro (Ranked)",
+     "label": "Pro (Ranked)",
+     "best_for": [
+      "Hardpoint",
+      "S&D"
+     ],
+     "best_for_source": "type",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/pro-drazah-han-86",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "Drazah Han 86",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/pro-drazah-han-86"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Barrel",
+       "name": "SA H86 465mm",
+       "level": 68
+      },
+      {
+       "slot": "Optic",
+       "name": "Slimline Elite",
+       "level": 53
+      },
+      {
+       "slot": "Grip",
+       "name": "FTAC Griplord 80",
+       "level": null
+      },
+      {
+       "slot": "Ammunition",
+       "name": "5.56 NATO High Velocity",
+       "level": 70
+      },
+      {
+       "slot": "Stock",
+       "name": "Meiko L9P-Fold",
+       "level": 45
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": null,
+     "notes": [],
+     "source_text": "Aim for the head; Season 1 made headshots worth more. Use it to learn recoil and range before moving to harder rifles. A strong DMZ choice where control beats raw speed."
+    },
+    {
+     "id": "han-86-pro-ranked-35f8e2",
+     "type": "Pro (Ranked)",
+     "label": "Pro (Ranked)",
+     "best_for": [
+      "Hardpoint",
+      "S&D"
+     ],
+     "best_for_source": "type",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/pro-ghosty-han-86",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "Ghosty Han 86",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/pro-ghosty-han-86"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "Corvus LVL-40",
+       "level": 69
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Tac90 Grip",
+       "level": 54
+      },
+      {
+       "slot": "Optic",
+       "name": "Slimline Elite",
+       "level": 53
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "XRK Justice II Grip",
+       "level": 14
+      },
+      {
+       "slot": "Stock",
+       "name": "FR4 Retractable Stock",
+       "level": 4
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": null,
+     "notes": [],
+     "source_text": "Aim for the head; Season 1 made headshots worth more. Use it to learn recoil and range before moving to harder rifles. A strong DMZ choice where control beats raw speed."
+    },
+    {
+     "id": "han-86-pro-ranked-83361b",
+     "type": "Pro (Ranked)",
+     "label": "Pro (Ranked)",
+     "best_for": [
+      "Hardpoint",
+      "S&D"
+     ],
+     "best_for_source": "type",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/pro-simp-han-86",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "Simp Han 86",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/pro-simp-han-86"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "Corvus LVL-40",
+       "level": 69
+      },
+      {
+       "slot": "Barrel",
+       "name": "SA H86 465mm",
+       "level": 68
+      },
+      {
+       "slot": "Optic",
+       "name": "SZ Prima-4 Dot",
+       "level": 38
+      },
+      {
+       "slot": "Ammunition",
+       "name": "5.56 NATO High Velocity",
+       "level": 70
+      },
+      {
+       "slot": "Stock",
+       "name": "XRK Firewrath Stock",
+       "level": 30
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": null,
+     "notes": [],
+     "source_text": "Aim for the head; Season 1 made headshots worth more. Use it to learn recoil and range before moving to harder rifles. A strong DMZ choice where control beats raw speed."
+    },
+    {
      "id": "han-86-versatile-ebcbf8",
      "type": "Versatile",
      "label": "Versatile",
@@ -2943,368 +3305,6 @@
      "site_kit": null,
      "notes": [],
      "source_text": "An accurate 740 RPM rifle and your other day-one gun, so level it early alongside the ISO Nightshade. The Oct 28 update cut its neck and upper-chest damage but gave it more range."
-    },
-    {
-     "id": "han-86-versatile-d18051",
-     "type": "Versatile",
-     "label": "Versatile",
-     "best_for": [
-      "Hardpoint",
-      "Hijack",
-      "Kill Confirmed",
-      "Drop Zone",
-      "Free-for-All",
-      "Grind",
-      "Possession",
-      "Infected",
-      "Frontline",
-      "TDM",
-      "Inflation",
-      "Hardcore"
-     ],
-     "best_for_source": "mode",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/shipment-han-86-fold-rush",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "#4 Han 86 Fold-Stock Rush",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/shipment-han-86-fold-rush"
-      },
-      {
-       "site": "MW4 Intel",
-       "name": "Han 86 Push",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/frontline-han-86-push"
-      },
-      {
-       "site": "MW4 Intel",
-       "name": "Han 86 Starter",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/han-86-starter"
-      },
-      {
-       "site": "MW4 Intel",
-       "name": "Han 86 class",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/han-86-class"
-      },
-      {
-       "site": "MW4 Intel",
-       "name": "SANG 9mm class",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/sang-9mm-class"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Muzzle",
-       "name": "FSS IS300",
-       "level": 6
-      },
-      {
-       "slot": "Laser",
-       "name": "Schlager Visiv-5",
-       "level": 46
-      },
-      {
-       "slot": "Stock",
-       "name": "Meiko L9P-Fold",
-       "level": 45
-      },
-      {
-       "slot": "Rear Grip",
-       "name": "Hanbit H86 Grip",
-       "level": 34
-      },
-      {
-       "slot": "Underbarrel",
-       "name": "FSS Fireline Grip",
-       "level": 16
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": {
-      "perk1": "Quick Fix",
-      "perk2": "Fast Hands",
-      "perk3": "Scavenger"
-     },
-     "notes": [],
-     "source_text": "Our pick if you want an assault rifle that still wins close fights. The Han 86 kills about as quickly as the best SMGs at Shipment ranges, and its meta build (folding stock, Hanbit grip, Fireline grip and Visiv-5 laser) keeps it light enough to move with. It also covers the full length of the map when you're stuck spawning at one end. Battle Hardened works in the last slot if the lobby is spamming tacticals. Aim for the head; Season 1 made headshots worth more. Use it to learn recoil and range before moving to harder rifles. A strong DMZ choice where control beats raw speed."
-    },
-    {
-     "id": "han-86-pro-ranked-119958",
-     "type": "Pro (Ranked)",
-     "label": "Pro (Ranked)",
-     "best_for": [
-      "Hardpoint",
-      "S&D"
-     ],
-     "best_for_source": "type",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/pro-alluka-han-86",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "Alluka Han 86",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/pro-alluka-han-86"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Muzzle",
-       "name": "FTAC Dominion",
-       "level": 24
-      },
-      {
-       "slot": "Underbarrel",
-       "name": "FSS Fireline Grip",
-       "level": 16
-      },
-      {
-       "slot": "Optic",
-       "name": "SZ Prima-4 Dot",
-       "level": 38
-      },
-      {
-       "slot": "Ammunition",
-       "name": "5.56 NATO High Velocity",
-       "level": 70
-      },
-      {
-       "slot": "Stock",
-       "name": "Meiko L9P-Fold",
-       "level": 45
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": null,
-     "notes": [],
-     "source_text": "Aim for the head; Season 1 made headshots worth more. Use it to learn recoil and range before moving to harder rifles. A strong DMZ choice where control beats raw speed."
-    },
-    {
-     "id": "han-86-pro-ranked-0520b2",
-     "type": "Pro (Ranked)",
-     "label": "Pro (Ranked)",
-     "best_for": [
-      "Hardpoint",
-      "S&D"
-     ],
-     "best_for_source": "type",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/pro-beans-han-86",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "Beans Han 86",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/pro-beans-han-86"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Muzzle",
-       "name": "TZL-110 V1",
-       "level": 32
-      },
-      {
-       "slot": "Underbarrel",
-       "name": "FSS Tac90 Grip",
-       "level": 54
-      },
-      {
-       "slot": "Optic",
-       "name": "ZLR Type C",
-       "level": 27
-      },
-      {
-       "slot": "Rear Grip",
-       "name": "XRK Justice II Grip",
-       "level": 14
-      },
-      {
-       "slot": "Stock",
-       "name": "Meiko L9P-Fold",
-       "level": 45
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": null,
-     "notes": [],
-     "source_text": "Aim for the head; Season 1 made headshots worth more. Use it to learn recoil and range before moving to harder rifles. A strong DMZ choice where control beats raw speed."
-    },
-    {
-     "id": "han-86-pro-ranked-177c01",
-     "type": "Pro (Ranked)",
-     "label": "Pro (Ranked)",
-     "best_for": [
-      "Hardpoint",
-      "S&D"
-     ],
-     "best_for_source": "type",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/pro-drazah-han-86",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "Drazah Han 86",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/pro-drazah-han-86"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Barrel",
-       "name": "SA H86 465mm",
-       "level": 68
-      },
-      {
-       "slot": "Optic",
-       "name": "Slimline Elite",
-       "level": 53
-      },
-      {
-       "slot": "Grip",
-       "name": "FTAC Griplord 80",
-       "level": null
-      },
-      {
-       "slot": "Ammunition",
-       "name": "5.56 NATO High Velocity",
-       "level": 70
-      },
-      {
-       "slot": "Stock",
-       "name": "Meiko L9P-Fold",
-       "level": 45
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": null,
-     "notes": [],
-     "source_text": "Aim for the head; Season 1 made headshots worth more. Use it to learn recoil and range before moving to harder rifles. A strong DMZ choice where control beats raw speed."
-    },
-    {
-     "id": "han-86-pro-ranked-35f8e2",
-     "type": "Pro (Ranked)",
-     "label": "Pro (Ranked)",
-     "best_for": [
-      "Hardpoint",
-      "S&D"
-     ],
-     "best_for_source": "type",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/pro-ghosty-han-86",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "Ghosty Han 86",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/pro-ghosty-han-86"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Muzzle",
-       "name": "Corvus LVL-40",
-       "level": 69
-      },
-      {
-       "slot": "Underbarrel",
-       "name": "FSS Tac90 Grip",
-       "level": 54
-      },
-      {
-       "slot": "Optic",
-       "name": "Slimline Elite",
-       "level": 53
-      },
-      {
-       "slot": "Rear Grip",
-       "name": "XRK Justice II Grip",
-       "level": 14
-      },
-      {
-       "slot": "Stock",
-       "name": "FR4 Retractable Stock",
-       "level": 4
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": null,
-     "notes": [],
-     "source_text": "Aim for the head; Season 1 made headshots worth more. Use it to learn recoil and range before moving to harder rifles. A strong DMZ choice where control beats raw speed."
-    },
-    {
-     "id": "han-86-pro-ranked-83361b",
-     "type": "Pro (Ranked)",
-     "label": "Pro (Ranked)",
-     "best_for": [
-      "Hardpoint",
-      "S&D"
-     ],
-     "best_for_source": "type",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/pro-simp-han-86",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "Simp Han 86",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/pro-simp-han-86"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Muzzle",
-       "name": "Corvus LVL-40",
-       "level": 69
-      },
-      {
-       "slot": "Barrel",
-       "name": "SA H86 465mm",
-       "level": 68
-      },
-      {
-       "slot": "Optic",
-       "name": "SZ Prima-4 Dot",
-       "level": 38
-      },
-      {
-       "slot": "Ammunition",
-       "name": "5.56 NATO High Velocity",
-       "level": 70
-      },
-      {
-       "slot": "Stock",
-       "name": "XRK Firewrath Stock",
-       "level": 30
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": null,
-     "notes": [],
-     "source_text": "Aim for the head; Season 1 made headshots worth more. Use it to learn recoil and range before moving to harder rifles. A strong DMZ choice where control beats raw speed."
     }
    ],
    "patch_date": "2026-12-14",
@@ -3421,7 +3421,7 @@
      "name": "Han 86 Push",
      "mode": "Frontline",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/frontline-han-86-push",
      "parts": [
       [
@@ -3475,7 +3475,7 @@
      "name": "Han 86 class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/han-86-class",
      "parts": [
       [
@@ -3529,7 +3529,7 @@
      "name": "Han 86 Starter",
      "mode": "Any 6v6 · Levels 4–13",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/han-86-starter",
      "parts": [
       [
@@ -3583,7 +3583,7 @@
      "name": "Alluka Han 86",
      "mode": "Launch-week pro tournaments",
      "kind": "pro",
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/pro-alluka-han-86",
      "parts": [
       [
@@ -3628,7 +3628,7 @@
      "name": "Beans Han 86",
      "mode": "Launch-week pro tournaments",
      "kind": "pro",
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/pro-beans-han-86",
      "parts": [
       [
@@ -3673,7 +3673,7 @@
      "name": "Drazah Han 86",
      "mode": "Launch-week pro tournaments",
      "kind": "pro",
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/pro-drazah-han-86",
      "parts": [
       [
@@ -3718,7 +3718,7 @@
      "name": "Ghosty Han 86",
      "mode": "Launch-week pro tournaments",
      "kind": "pro",
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/pro-ghosty-han-86",
      "parts": [
       [
@@ -3763,7 +3763,7 @@
      "name": "Simp Han 86",
      "mode": "Launch-week pro tournaments",
      "kind": "pro",
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/pro-simp-han-86",
      "parts": [
       [
@@ -3808,7 +3808,7 @@
      "name": "SANG 9mm class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/sang-9mm-class",
      "parts": [
       [
@@ -3862,7 +3862,7 @@
      "name": "#4 Han 86 Fold-Stock Rush",
      "mode": "Shipment",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/shipment-han-86-fold-rush",
      "parts": [
       [
@@ -3919,7 +3919,7 @@
      "Use it to learn recoil and range before moving to harder rifles.",
      "A strong DMZ choice where control beats raw speed."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -4685,7 +4685,7 @@
    },
    "variants": [
     {
-     "id": "hyeon-burst-versatile-afada2",
+     "id": "hyeon-burst-versatile-be4d88",
      "type": "Versatile",
      "label": "Versatile",
      "best_for": [
@@ -4696,46 +4696,46 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/hyeon-burst-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Hyeon Burst class",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/hyeon-burst-class"
       }
      ],
      "parts": [
       {
        "slot": "Optic",
-       "name": "SZ Prima-4 Dot",
-       "level": 30
+       "name": "Slimline Elite",
+       "level": 17
+      },
+      {
+       "slot": "Muzzle",
+       "name": "FSS IS300",
+       "level": 67
+      },
+      {
+       "slot": "Barrel",
+       "name": "Mugi Ingoem 558.8mm",
+       "level": null
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "Mugi UN-R5 Grip",
+       "level": 43
       },
       {
        "slot": "Laser",
        "name": "SA Laz-500",
        "level": 51
-      },
-      {
-       "slot": "Barrel",
-       "name": "Mugi Hwando-Z3 520.7mm",
-       "level": null
-      },
-      {
-       "slot": "Muzzle",
-       "name": "ZLR Reverb90",
-       "level": 19
-      },
-      {
-       "slot": "Underbarrel",
-       "name": "FSS Fireline Grip",
-       "level": 7
       }
      ],
      "alternatives": [],
-     "apex_on": false,
+     "apex_on": true,
      "site_kit": {
       "perk1": "Ghost",
       "perk2": "Ninja",
@@ -4929,36 +4929,39 @@
      "name": "Hyeon Burst class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/hyeon-burst-class",
      "parts": [
       [
        "Optic",
-       "SZ Prima-4 Dot",
-       30
+       "Slimline Elite",
+       17
+      ],
+      [
+       "Muzzle",
+       "FSS IS300",
+       67
+      ],
+      [
+       "Barrel",
+       "Mugi Ingoem 558.8mm",
+       null
+      ],
+      [
+       "Rear Grip",
+       "Mugi UN-R5 Grip",
+       43
       ],
       [
        "Laser",
        "SA Laz-500",
        51
-      ],
-      [
-       "Barrel",
-       "Mugi Hwando-Z3 520.7mm",
-       null
-      ],
-      [
-       "Muzzle",
-       "ZLR Reverb90",
-       19
-      ],
-      [
-       "Underbarrel",
-       "FSS Fireline Grip",
-       7
       ]
      ],
-     "apex": null,
+     "apex": [
+      "Hyeon Hyperburst",
+      null
+     ],
      "text": "Ranged burst rifle; missed bursts hurt its TTK, so fight from mid-range lanes. Fire your second burst as the first one's recoil settles, not as fast as you can press. Run a fast sidearm or Overkill SMG for doorways where the burst delay gets you killed. Hold lanes rather than pushing; let enemies walk into your first burst.",
      "site_kit": {
       "perk1": "Ghost",
@@ -4985,7 +4988,7 @@
      "Run a fast sidearm or Overkill SMG for doorways where the burst delay gets you killed.",
      "Hold lanes rather than pushing; let enemies walk into your first burst."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -5037,6 +5040,14 @@
      },
      {
       "name": "Mugi Hwando-Z3 520.7mm",
+      "level": null,
+      "used": 1,
+      "types": [
+       "Versatile"
+      ]
+     },
+     {
+      "name": "Mugi Ingoem 558.8mm",
       "level": null,
       "used": 1,
       "types": [
@@ -5610,6 +5621,129 @@
    },
    "variants": [
     {
+     "id": "patriot-xmr-versatile-f6a516",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "default",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/shipment-patriot-xmr-red-dot",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "#5 Patriot XMR Red Dot",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/shipment-patriot-xmr-red-dot"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "ZLR Cold Echo",
+       "level": 2
+      },
+      {
+       "slot": "Laser",
+       "name": "SZ Gen.6 PEQ",
+       "level": 23
+      },
+      {
+       "slot": "Optic",
+       "name": "IOTA-D",
+       "level": 43
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "Schlager Attack-7 Grip",
+       "level": 30
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Fireline Grip",
+       "level": 33
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": {
+      "perk1": "Quick Fix",
+      "perk2": "Fast Hands",
+      "perk3": "Scavenger"
+     },
+     "notes": [],
+     "source_text": "The hard-hitting option. The Patriot XMR fires slower, but its higher damage per shot is forgiving when several enemies come round a corner at once. The IOTA-D mini reflex gives a clean sight picture through the clutter, and the Fireline grip keeps the recoil in check. Best played holding a lane rather than sprinting through the middle. Battle Hardened is the alternative in the last perk slot. Fit a larger magazine; 25 rounds disappear in Hardpoint. Play the long lane, not the doorway. Prioritise vertical recoil and aim stability in the build."
+    },
+    {
+     "id": "patriot-xmr-versatile-e14b68",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/patriot-xmr-class",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "Patriot XMR class",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/patriot-xmr-class"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "EXP Undertow Gen. 2",
+       "level": 25
+      },
+      {
+       "slot": "Barrel",
+       "name": "SO Bipod 898F 19\"",
+       "level": null
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Fireline Grip",
+       "level": 33
+      },
+      {
+       "slot": "Stock",
+       "name": "Hanbit Mk.3 H70",
+       "level": 9
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "Schlager Attack-7 Grip",
+       "level": 30
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": {
+      "perk1": "Ghost",
+      "perk2": "Ninja",
+      "perk3": "Battle Hardened",
+      "tactical": "Concussion Grenade",
+      "lethal": "Frag Grenade",
+      "field": "Trophy System"
+     },
+     "notes": [],
+     "source_text": "Hard-hitting mid-to-long rifle; carry the pistol for SMG and shotgun range. Fit a larger magazine; 25 rounds disappear in Hardpoint. Play the long lane, not the doorway. Prioritise vertical recoil and aim stability in the build."
+    },
+    {
      "id": "patriot-xmr-versatile-52265b",
      "type": "Versatile",
      "label": "Versatile",
@@ -5664,129 +5798,6 @@
      "site_kit": null,
      "notes": [],
      "source_text": "A predictable mid-range rifle. Its top build runs a 35-round magazine with Overpressured rounds."
-    },
-    {
-     "id": "patriot-xmr-versatile-f6a516",
-     "type": "Versatile",
-     "label": "Versatile",
-     "best_for": [
-      "TDM",
-      "Frontline",
-      "Inflation",
-      "Hardcore"
-     ],
-     "best_for_source": "default",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/shipment-patriot-xmr-red-dot",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "#5 Patriot XMR Red Dot",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/shipment-patriot-xmr-red-dot"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Muzzle",
-       "name": "ZLR Cold Echo",
-       "level": 2
-      },
-      {
-       "slot": "Laser",
-       "name": "SZ Gen.6 PEQ",
-       "level": 23
-      },
-      {
-       "slot": "Optic",
-       "name": "IOTA-D",
-       "level": 43
-      },
-      {
-       "slot": "Rear Grip",
-       "name": "Schlager Attack-7 Grip",
-       "level": 30
-      },
-      {
-       "slot": "Underbarrel",
-       "name": "FSS Fireline Grip",
-       "level": 33
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": {
-      "perk1": "Quick Fix",
-      "perk2": "Fast Hands",
-      "perk3": "Scavenger"
-     },
-     "notes": [],
-     "source_text": "The hard-hitting option. The Patriot XMR fires slower, but its higher damage per shot is forgiving when several enemies come round a corner at once. The IOTA-D mini reflex gives a clean sight picture through the clutter, and the Fireline grip keeps the recoil in check. Best played holding a lane rather than sprinting through the middle. Battle Hardened is the alternative in the last perk slot. Fit a larger magazine; 25 rounds disappear in Hardpoint. Play the long lane, not the doorway. Prioritise vertical recoil and aim stability in the build."
-    },
-    {
-     "id": "patriot-xmr-versatile-e14b68",
-     "type": "Versatile",
-     "label": "Versatile",
-     "best_for": [
-      "TDM",
-      "Frontline",
-      "Inflation",
-      "Hardcore"
-     ],
-     "best_for_source": "keyword",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/patriot-xmr-class",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "Patriot XMR class",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/patriot-xmr-class"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Muzzle",
-       "name": "EXP Undertow Gen. 2",
-       "level": 25
-      },
-      {
-       "slot": "Barrel",
-       "name": "SO Bipod 898F 19\"",
-       "level": null
-      },
-      {
-       "slot": "Underbarrel",
-       "name": "FSS Fireline Grip",
-       "level": 33
-      },
-      {
-       "slot": "Stock",
-       "name": "Hanbit Mk.3 H70",
-       "level": 9
-      },
-      {
-       "slot": "Rear Grip",
-       "name": "Schlager Attack-7 Grip",
-       "level": 30
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": {
-      "perk1": "Ghost",
-      "perk2": "Ninja",
-      "perk3": "Battle Hardened",
-      "tactical": "Concussion Grenade",
-      "lethal": "Frag Grenade",
-      "field": "Trophy System"
-     },
-     "notes": [],
-     "source_text": "Hard-hitting mid-to-long rifle; carry the pistol for SMG and shotgun range. Fit a larger magazine; 25 rounds disappear in Hardpoint. Play the long lane, not the doorway. Prioritise vertical recoil and aim stability in the build."
     }
    ],
    "patch_date": "2026-12-02",
@@ -5903,7 +5914,7 @@
      "name": "Patriot XMR class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/patriot-xmr-class",
      "parts": [
       [
@@ -5957,7 +5968,7 @@
      "name": "#5 Patriot XMR Red Dot",
      "mode": "Shipment",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/shipment-patriot-xmr-red-dot",
      "parts": [
       [
@@ -6010,7 +6021,7 @@
      "Play the long lane, not the doorway.",
      "Prioritise vertical recoil and aim stability in the build."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -6651,6 +6662,84 @@
    },
    "variants": [
     {
+     "id": "kastov-762-long-range-8aeca7",
+     "type": "Long Range",
+     "label": "Long Range",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore",
+      "S&D",
+      "Ground War",
+      "Domination"
+     ],
+     "best_for_source": "mode",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/kastov-762-class",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "Kastov 762 class",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/kastov-762-class"
+      },
+      {
+       "site": "MW4 Intel",
+       "name": "Kastov Lane Control",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/kastov-lane-control"
+      },
+      {
+       "site": "MW4 Intel",
+       "name": "Kastov Lane Holder",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/combat-outpost-kastov-lane-holder"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Barrel",
+       "name": "Hanbit 74U 205.74mm",
+       "level": null
+      },
+      {
+       "slot": "Laser",
+       "name": "Schlager Visiv-5",
+       "level": 30
+      },
+      {
+       "slot": "Stock",
+       "name": "Spetsnaz S10 Stock",
+       "level": 19
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "FJX Kastov Grip",
+       "level": 17
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Fireline Grip",
+       "level": 3
+      }
+     ],
+     "alternatives": [],
+     "apex_on": true,
+     "site_kit": {
+      "perk1": "Ghost",
+      "perk2": "Ninja",
+      "perk3": "Battle Hardened",
+      "tactical": "Flash Grenade",
+      "lethal": "Frag Grenade",
+      "field": "Trophy System"
+     },
+     "notes": [],
+     "source_text": "Hold angles at distance; the build exists to tame its kick. Spend attachment slots on vertical recoil before anything else. Hold angles and fire first; it loses mobile, close fights. Burst at long range rather than holding the trigger."
+    },
+    {
      "id": "kastov-762-versatile-43b265",
      "type": "Versatile",
      "label": "Versatile",
@@ -6705,84 +6794,6 @@
      "site_kit": null,
      "notes": [],
      "source_text": "Slow at 600 RPM, but it hits harder than any other AR. Best for holding a lane and winning long-range fights."
-    },
-    {
-     "id": "kastov-762-long-range-8aeca7",
-     "type": "Long Range",
-     "label": "Long Range",
-     "best_for": [
-      "TDM",
-      "Frontline",
-      "Inflation",
-      "Hardcore",
-      "S&D",
-      "Ground War",
-      "Domination"
-     ],
-     "best_for_source": "mode",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/kastov-762-class",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "Kastov 762 class",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/kastov-762-class"
-      },
-      {
-       "site": "MW4 Intel",
-       "name": "Kastov Lane Control",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/kastov-lane-control"
-      },
-      {
-       "site": "MW4 Intel",
-       "name": "Kastov Lane Holder",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/combat-outpost-kastov-lane-holder"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Barrel",
-       "name": "Hanbit 74U 205.74mm",
-       "level": null
-      },
-      {
-       "slot": "Laser",
-       "name": "Schlager Visiv-5",
-       "level": 30
-      },
-      {
-       "slot": "Stock",
-       "name": "Spetsnaz S10 Stock",
-       "level": 19
-      },
-      {
-       "slot": "Rear Grip",
-       "name": "FJX Kastov Grip",
-       "level": 17
-      },
-      {
-       "slot": "Underbarrel",
-       "name": "FSS Fireline Grip",
-       "level": 3
-      }
-     ],
-     "alternatives": [],
-     "apex_on": true,
-     "site_kit": {
-      "perk1": "Ghost",
-      "perk2": "Ninja",
-      "perk3": "Battle Hardened",
-      "tactical": "Flash Grenade",
-      "lethal": "Frag Grenade",
-      "field": "Trophy System"
-     },
-     "notes": [],
-     "source_text": "Hold angles at distance; the build exists to tame its kick. Spend attachment slots on vertical recoil before anything else. Hold angles and fire first; it loses mobile, close fights. Burst at long range rather than holding the trigger."
     }
    ],
    "patch_date": "2026-11-19",
@@ -6899,7 +6910,7 @@
      "name": "Kastov Lane Holder",
      "mode": "Combat Outpost",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/combat-outpost-kastov-lane-holder",
      "parts": [
       [
@@ -6955,7 +6966,7 @@
      "name": "Kastov 762 class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/kastov-762-class",
      "parts": [
       [
@@ -7012,7 +7023,7 @@
      "name": "Kastov Lane Control",
      "mode": "Long sightline maps",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/kastov-lane-control",
      "parts": [
       [
@@ -7070,7 +7081,7 @@
      "Hold angles and fire first; it loses mobile, close fights.",
      "Burst at long range rather than holding the trigger."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -7747,14 +7758,20 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/axion-class",
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/axion-all-rounder",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
+       "name": "Axion All-Rounder",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/axion-all-rounder"
+      },
+      {
+       "site": "MW4 Intel",
        "name": "Axion class",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/axion-class"
       }
      ],
@@ -7788,15 +7805,15 @@
      "alternatives": [],
      "apex_on": false,
      "site_kit": {
-      "perk1": "High Alert",
+      "perk1": "Ghost",
       "perk2": "Fast Hands",
-      "perk3": "Scavenger",
-      "tactical": "Stim",
-      "lethal": "Sticky Grenade",
-      "field": "Munitions Box"
+      "perk3": "Battle Hardened",
+      "tactical": "Flash Grenade",
+      "lethal": "Frag Grenade",
+      "field": "Trophy System"
      },
      "notes": [],
-     "source_text": "Safe mid-range build; Scavenger pairs with the 100-round drum on the Apex variant. Lean on its close-range speed; don't treat it like a long-range rifle. A velocity-focused barrel keeps it competitive at 40 metres and beyond. Good second rifle to level once the M4 is done."
+     "source_text": "The most-picked gun in multiplayer right now. The .300 BLK rifle kills almost as fast as an SMG up close and still holds mid-range lanes, and Ghost keeps you off enemy UAVs. Lean on its close-range speed; don't treat it like a long-range rifle. A velocity-focused barrel keeps it competitive at 40 metres and beyond. Good second rifle to level once the M4 is done."
     },
     {
      "id": "axion-versatile-4d7105",
@@ -7972,10 +7989,64 @@
     },
     {
      "site": "MW4 Intel",
+     "name": "Axion All-Rounder",
+     "mode": "Any 6v6 · Mid range",
+     "kind": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/axion-all-rounder",
+     "parts": [
+      [
+       "Muzzle",
+       "FSS IS40",
+       56
+      ],
+      [
+       "Laser",
+       "XRK Clutch-LS",
+       44
+      ],
+      [
+       "Optic",
+       "ZLR Type C",
+       51
+      ],
+      [
+       "Stock",
+       "Cronen Blackstone-6P",
+       15
+      ],
+      [
+       "Underbarrel",
+       "FSS Fireline Grip",
+       7
+      ]
+     ],
+     "apex": null,
+     "text": "The most-picked gun in multiplayer right now. The .300 BLK rifle kills almost as fast as an SMG up close and still holds mid-range lanes, and Ghost keeps you off enemy UAVs. Lean on its close-range speed; don't treat it like a long-range rifle. A velocity-focused barrel keeps it competitive at 40 metres and beyond. Good second rifle to level once the M4 is done.",
+     "site_kit": {
+      "perk1": "Ghost",
+      "perk2": "Fast Hands",
+      "perk3": "Battle Hardened",
+      "tactical": "Flash Grenade",
+      "lethal": "Frag Grenade",
+      "field": "Trophy System"
+     },
+     "type": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null
+    },
+    {
+     "site": "MW4 Intel",
      "name": "Axion class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/axion-class",
      "parts": [
       [
@@ -8031,7 +8102,7 @@
      "A velocity-focused barrel keeps it competitive at 40 metres and beyond.",
      "Good second rifle to level once the M4 is done."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -8656,6 +8727,69 @@
    },
    "variants": [
     {
+     "id": "oden-versatile-1311f5",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/oden-class",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "Oden class",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/oden-class"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "VLK SH-S12",
+       "level": 17
+      },
+      {
+       "slot": "Laser",
+       "name": "XRK Clutch-LS",
+       "level": 47
+      },
+      {
+       "slot": "Optic",
+       "name": "ZLR Type C",
+       "level": 34
+      },
+      {
+       "slot": "Magazine",
+       "name": "30 Round Mag",
+       "level": 10
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Fireline Grip",
+       "level": 22
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": {
+      "perk1": "Ghost",
+      "perk2": "Fast Hands",
+      "perk3": "Battle Hardened",
+      "tactical": "Flash Grenade",
+      "lethal": "Frag Grenade",
+      "field": "Trophy System"
+     },
+     "notes": [],
+     "source_text": "Slow, heavy-hitting rifle for lanes; Fast Hands covers its sluggish reloads. Aim before you peek; its aim speed can't win reaction fights. Count your shots; 20 rounds is only a few kills. Avoid tight maps where SMGs reach you before you can aim."
+    },
+    {
      "id": "oden-versatile-a2fc2b",
      "type": "Versatile",
      "label": "Versatile",
@@ -8710,69 +8844,6 @@
      "site_kit": null,
      "notes": [],
      "source_text": "A slower-firing rifle with a low pick rate (about 3%). Its Apex turns it into a semi-automatic sniper rifle, so expect it to play very differently once you reach Lvl 65."
-    },
-    {
-     "id": "oden-versatile-1311f5",
-     "type": "Versatile",
-     "label": "Versatile",
-     "best_for": [
-      "TDM",
-      "Frontline",
-      "Inflation",
-      "Hardcore"
-     ],
-     "best_for_source": "keyword",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/oden-class",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "Oden class",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/oden-class"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Muzzle",
-       "name": "VLK SH-S12",
-       "level": 17
-      },
-      {
-       "slot": "Laser",
-       "name": "XRK Clutch-LS",
-       "level": 47
-      },
-      {
-       "slot": "Optic",
-       "name": "ZLR Type C",
-       "level": 34
-      },
-      {
-       "slot": "Magazine",
-       "name": "30 Round Mag",
-       "level": 10
-      },
-      {
-       "slot": "Underbarrel",
-       "name": "FSS Fireline Grip",
-       "level": 22
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": {
-      "perk1": "Ghost",
-      "perk2": "Fast Hands",
-      "perk3": "Battle Hardened",
-      "tactical": "Flash Grenade",
-      "lethal": "Frag Grenade",
-      "field": "Trophy System"
-     },
-     "notes": [],
-     "source_text": "Slow, heavy-hitting rifle for lanes; Fast Hands covers its sluggish reloads. Aim before you peek; its aim speed can't win reaction fights. Count your shots; 20 rounds is only a few kills. Avoid tight maps where SMGs reach you before you can aim."
     }
    ],
    "patch_date": "2026-12-02",
@@ -8889,7 +8960,7 @@
      "name": "Oden class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/oden-class",
      "parts": [
       [
@@ -8945,7 +9016,7 @@
      "Count your shots; 20 rounds is only a few kills.",
      "Avoid tight maps where SMGs reach you before you can aim."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -9558,6 +9629,69 @@
    },
    "variants": [
     {
+     "id": "cronen-squall-versatile-8b24e8",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/cronen-squall-class",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "Cronen Squall class",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/cronen-squall-class"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "EXP Undertow Gen. 2",
+       "level": 22
+      },
+      {
+       "slot": "Optic",
+       "name": "ZLR Type C",
+       "level": 62
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "Cronen SQL Grip",
+       "level": 4
+      },
+      {
+       "slot": "Comb",
+       "name": "FJX C-Band",
+       "level": 65
+      },
+      {
+       "slot": "Magazine",
+       "name": "30 Round Mag",
+       "level": 10
+      }
+     ],
+     "alternatives": [],
+     "apex_on": true,
+     "site_kit": {
+      "perk1": "High Alert",
+      "perk2": "Blood Rush",
+      "perk3": "Scavenger",
+      "tactical": "Stim",
+      "lethal": "Sticky Grenade",
+      "field": "Munitions Box"
+     },
+     "notes": [],
+     "source_text": "The 30-round mag is essential; Munitions Box mainly for ammo-hungry modes. Upgrade the magazine first; 20 rounds is its biggest weakness. Play long lanes where its consistency pays off. Don't challenge SMGs around corners; reposition instead."
+    },
+    {
      "id": "cronen-squall-versatile-d9ab89",
      "type": "Versatile",
      "label": "Versatile",
@@ -9612,69 +9746,6 @@
      "site_kit": null,
      "notes": [],
      "source_text": "The last assault rifle to unlock. It kills quickly up close and pairs well with a large magazine, and its Apex adds a guided missile you steer with the laser."
-    },
-    {
-     "id": "cronen-squall-versatile-8b24e8",
-     "type": "Versatile",
-     "label": "Versatile",
-     "best_for": [
-      "TDM",
-      "Frontline",
-      "Inflation",
-      "Hardcore"
-     ],
-     "best_for_source": "keyword",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/cronen-squall-class",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "Cronen Squall class",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/cronen-squall-class"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Muzzle",
-       "name": "EXP Undertow Gen. 2",
-       "level": 22
-      },
-      {
-       "slot": "Optic",
-       "name": "ZLR Type C",
-       "level": 62
-      },
-      {
-       "slot": "Rear Grip",
-       "name": "Cronen SQL Grip",
-       "level": 4
-      },
-      {
-       "slot": "Comb",
-       "name": "FJX C-Band",
-       "level": 65
-      },
-      {
-       "slot": "Magazine",
-       "name": "30 Round Mag",
-       "level": 10
-      }
-     ],
-     "alternatives": [],
-     "apex_on": true,
-     "site_kit": {
-      "perk1": "High Alert",
-      "perk2": "Blood Rush",
-      "perk3": "Scavenger",
-      "tactical": "Stim",
-      "lethal": "Sticky Grenade",
-      "field": "Munitions Box"
-     },
-     "notes": [],
-     "source_text": "The 30-round mag is essential; Munitions Box mainly for ammo-hungry modes. Upgrade the magazine first; 20 rounds is its biggest weakness. Play long lanes where its consistency pays off. Don't challenge SMGs around corners; reposition instead."
     }
    ],
    "patch_date": "2026-12-02",
@@ -9791,7 +9862,7 @@
      "name": "Cronen Squall class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/cronen-squall-class",
      "parts": [
       [
@@ -9850,7 +9921,7 @@
      "Play long lanes where its consistency pays off.",
      "Don't challenge SMGs around corners; reposition instead."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -10458,32 +10529,32 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/shipment-vel-46-snap-shredder",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "#2 VEL 46 Snap Shredder",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/shipment-vel-46-snap-shredder"
       },
       {
        "site": "MW4 Intel",
        "name": "VEL 46 Forward Shredder",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/frontline-vel-46-forward-shredder"
       },
       {
        "site": "MW4 Intel",
        "name": "VEL 46 Shredder",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/vel-46-shredder"
       },
       {
        "site": "MW4 Intel",
        "name": "VEL 46 class",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/vel-46-class"
       }
      ],
@@ -10534,14 +10605,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/pro-hydra-afro-vel-46",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "HyDra / Afro VEL 46",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/pro-hydra-afro-vel-46"
       }
      ],
@@ -10755,7 +10826,7 @@
      "name": "VEL 46 Forward Shredder",
      "mode": "Frontline",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/frontline-vel-46-forward-shredder",
      "parts": [
       [
@@ -10817,7 +10888,7 @@
      "name": "HyDra / Afro VEL 46",
      "mode": "Launch-week pro tournaments",
      "kind": "pro",
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/pro-hydra-afro-vel-46",
      "parts": [
       [
@@ -10862,7 +10933,7 @@
      "name": "#2 VEL 46 Snap Shredder",
      "mode": "Shipment",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/shipment-vel-46-snap-shredder",
      "parts": [
       [
@@ -10920,7 +10991,7 @@
      "name": "VEL 46 class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/vel-46-class",
      "parts": [
       [
@@ -10977,7 +11048,7 @@
      "name": "VEL 46 Shredder",
      "mode": "Small maps · Shipment",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/vel-46-shredder",
      "parts": [
       [
@@ -11040,7 +11111,7 @@
      "Use the 40 rounds to chain fights instead of reloading after every kill.",
      "Avoid long lanes; it loses to rifles past 20 metres."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -11879,62 +11950,6 @@
    },
    "variants": [
     {
-     "id": "iso-nightshade-versatile-58eb1e",
-     "type": "Versatile",
-     "label": "Versatile",
-     "best_for": [
-      "TDM",
-      "Frontline",
-      "Inflation",
-      "Hardcore"
-     ],
-     "best_for_source": "keyword",
-     "label_note": null,
-     "date": "2026-12-17",
-     "url": "https://infil.app/loadouts/iso-nightshade/",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "Infil",
-       "name": "Endgame",
-       "date": "2026-12-17",
-       "url": "https://infil.app/loadouts/iso-nightshade/"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Muzzle",
-       "name": "XRK Herder 40",
-       "level": 17
-      },
-      {
-       "slot": "Stock",
-       "name": "Demo Kilo90 Stock",
-       "level": 47
-      },
-      {
-       "slot": "Rear Grip",
-       "name": "ZLR Veloci Gen.2",
-       "level": 60
-      },
-      {
-       "slot": "Magazine",
-       "name": "40 Round Mag",
-       "level": 10
-      },
-      {
-       "slot": "Underbarrel",
-       "name": "FSS Tac90 Grip",
-       "level": 55
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": null,
-     "notes": [],
-     "source_text": "The strongest close-range gun at launch, and one of your two day-one guns. Level it early so its attachment unlocks carry over to compatible guns."
-    },
-    {
      "id": "iso-nightshade-versatile-c173f2",
      "type": "Versatile",
      "label": "Versatile",
@@ -11946,14 +11961,14 @@
      ],
      "best_for_source": "default",
      "label_note": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/shipment-iso-nightshade-silent",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "#3 Silent ISO Nightshade",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/shipment-iso-nightshade-silent"
       }
      ],
@@ -12004,14 +12019,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/pro-hydra-iso-nightshade",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "HyDra ISO Nightshade",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/pro-hydra-iso-nightshade"
       }
      ],
@@ -12068,32 +12083,32 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/hardpoint-iso-hill-rush",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "ISO Hill Rush",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/hardpoint-iso-hill-rush"
       },
       {
        "site": "MW4 Intel",
        "name": "ISO Nightshade Rush",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/iso-nightshade-rush"
       },
       {
        "site": "MW4 Intel",
        "name": "ISO Nightshade class",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/iso-nightshade-class"
       },
       {
        "site": "MW4 Intel",
        "name": "Krait P68 class",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/krait-p68-class"
       }
      ],
@@ -12147,14 +12162,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/pro-shotzzy-iso-nightshade",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Shotzzy ISO Nightshade",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/pro-shotzzy-iso-nightshade"
       }
      ],
@@ -12201,14 +12216,14 @@
      ],
      "best_for_source": "type",
      "label_note": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/pro-simp-iso-nightshade",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Simp ISO Nightshade",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/pro-simp-iso-nightshade"
       }
      ],
@@ -12244,6 +12259,62 @@
      "site_kit": null,
      "notes": [],
      "source_text": "Level it first: it's free, it's meta, and it carries you to the later unlocks. Pick 30-round fights carefully; reload behind cover between engagements. Pair it with a rifle through Overkill on maps with long lanes."
+    },
+    {
+     "id": "iso-nightshade-versatile-58eb1e",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-17",
+     "url": "https://infil.app/loadouts/iso-nightshade/",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "Infil",
+       "name": "Endgame",
+       "date": "2026-12-17",
+       "url": "https://infil.app/loadouts/iso-nightshade/"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "XRK Herder 40",
+       "level": 17
+      },
+      {
+       "slot": "Stock",
+       "name": "Demo Kilo90 Stock",
+       "level": 47
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "ZLR Veloci Gen.2",
+       "level": 60
+      },
+      {
+       "slot": "Magazine",
+       "name": "40 Round Mag",
+       "level": 10
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Tac90 Grip",
+       "level": 55
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": null,
+     "notes": [],
+     "source_text": "The strongest close-range gun at launch, and one of your two day-one guns. Level it early so its attachment unlocks carry over to compatible guns."
     }
    ],
    "patch_date": "2026-12-02",
@@ -12360,7 +12431,7 @@
      "name": "ISO Hill Rush",
      "mode": "Hardpoint",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/hardpoint-iso-hill-rush",
      "parts": [
       [
@@ -12418,7 +12489,7 @@
      "name": "ISO Nightshade class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/iso-nightshade-class",
      "parts": [
       [
@@ -12472,7 +12543,7 @@
      "name": "ISO Nightshade Rush",
      "mode": "Hardpoint · Domination · Small maps",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/iso-nightshade-rush",
      "parts": [
       [
@@ -12530,7 +12601,7 @@
      "name": "Krait P68 class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/krait-p68-class",
      "parts": [
       [
@@ -12584,7 +12655,7 @@
      "name": "HyDra ISO Nightshade",
      "mode": "Launch-week pro tournaments",
      "kind": "pro",
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/pro-hydra-iso-nightshade",
      "parts": [
       [
@@ -12629,7 +12700,7 @@
      "name": "Shotzzy ISO Nightshade",
      "mode": "Launch-week pro tournaments",
      "kind": "pro",
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/pro-shotzzy-iso-nightshade",
      "parts": [
       [
@@ -12674,7 +12745,7 @@
      "name": "Simp ISO Nightshade",
      "mode": "Launch-week pro tournaments",
      "kind": "pro",
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/pro-simp-iso-nightshade",
      "parts": [
       [
@@ -12719,7 +12790,7 @@
      "name": "#3 Silent ISO Nightshade",
      "mode": "Shipment",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/shipment-iso-nightshade-silent",
      "parts": [
       [
@@ -12772,7 +12843,7 @@
      "Pick 30-round fights carefully; reload behind cover between engagements.",
      "Pair it with a rifle through Overkill on maps with long lanes."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -13415,6 +13486,69 @@
    },
    "variants": [
     {
+     "id": "ppsh-41-versatile-cd68ad",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/ppsh-41-class",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "PPSh-41 class",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/ppsh-41-class"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "L980-S Comp",
+       "level": 6
+      },
+      {
+       "slot": "Barrel",
+       "name": "Hanbit RDR-Tiger 50",
+       "level": 33
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Fireline Grip",
+       "level": 61
+      },
+      {
+       "slot": "Stock",
+       "name": "Hanbit RDW7-F",
+       "level": 8
+      },
+      {
+       "slot": "Magazine",
+       "name": "53 Round Mag",
+       "level": 3
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": {
+      "perk1": "Ghost",
+      "perk2": "Ninja",
+      "perk3": "Battle Hardened",
+      "tactical": "Flash Grenade",
+      "lethal": "Sticky Grenade",
+      "field": "Trophy System"
+     },
+     "notes": [],
+     "source_text": "Point-blank shredder; the 53-round mag offsets its fire rate. Build for recoil control; range comes second. Pre-aim before contact to hide its slow aim time. Stay inside its range; switch to a sidearm or Overkill rifle for long lanes."
+    },
+    {
      "id": "ppsh-41-versatile-83ba9b",
      "type": "Versatile",
      "label": "Versatile",
@@ -13469,69 +13603,6 @@
      "site_kit": null,
      "notes": [],
      "source_text": "Fires at 1,110 RPM and is built for fights inside rooms. The top build adds a stock and an underbarrel grip to keep it steady a little further out."
-    },
-    {
-     "id": "ppsh-41-versatile-cd68ad",
-     "type": "Versatile",
-     "label": "Versatile",
-     "best_for": [
-      "TDM",
-      "Frontline",
-      "Inflation",
-      "Hardcore"
-     ],
-     "best_for_source": "keyword",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/ppsh-41-class",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "PPSh-41 class",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/ppsh-41-class"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Muzzle",
-       "name": "L980-S Comp",
-       "level": 6
-      },
-      {
-       "slot": "Barrel",
-       "name": "Hanbit RDR-Tiger 50",
-       "level": 33
-      },
-      {
-       "slot": "Underbarrel",
-       "name": "FSS Fireline Grip",
-       "level": 61
-      },
-      {
-       "slot": "Stock",
-       "name": "Hanbit RDW7-F",
-       "level": 8
-      },
-      {
-       "slot": "Magazine",
-       "name": "53 Round Mag",
-       "level": 3
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": {
-      "perk1": "Ghost",
-      "perk2": "Ninja",
-      "perk3": "Battle Hardened",
-      "tactical": "Flash Grenade",
-      "lethal": "Sticky Grenade",
-      "field": "Trophy System"
-     },
-     "notes": [],
-     "source_text": "Point-blank shredder; the 53-round mag offsets its fire rate. Build for recoil control; range comes second. Pre-aim before contact to hide its slow aim time. Stay inside its range; switch to a sidearm or Overkill rifle for long lanes."
     }
    ],
    "patch_date": "2026-12-02",
@@ -13648,7 +13719,7 @@
      "name": "PPSh-41 class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/ppsh-41-class",
      "parts": [
       [
@@ -13704,7 +13775,7 @@
      "Pre-aim before contact to hide its slow aim time.",
      "Stay inside its range; switch to a sidearm or Overkill rifle for long lanes."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -14247,6 +14318,83 @@
    },
    "variants": [
     {
+     "id": "wz-55-striga-close-range-6174ac",
+     "type": "Close Range",
+     "label": "Close Range",
+     "best_for": [
+      "Hijack",
+      "Hardpoint",
+      "Kill Confirmed",
+      "Drop Zone",
+      "Free-for-All",
+      "Grind",
+      "Possession",
+      "Infected",
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "mode",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/hijack-striga-spike-runner",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "Striga Spike Runner",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/hijack-striga-spike-runner"
+      },
+      {
+       "site": "MW4 Intel",
+       "name": "Wz.55 Striga class",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/wz55-striga-class"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "330TC2 Gridlock",
+       "level": 28
+      },
+      {
+       "slot": "Barrel",
+       "name": "GW Sender 500",
+       "level": 5
+      },
+      {
+       "slot": "Laser",
+       "name": "XRK Clutch-LS",
+       "level": 8
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "Matuzek 532-L Grip",
+       "level": 15
+      },
+      {
+       "slot": "Magazine",
+       "name": "35 Round Mag",
+       "level": 10
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": {
+      "perk1": "Quick Fix",
+      "perk2": "Blood Rush",
+      "perk3": "Scavenger",
+      "tactical": "Stim",
+      "lethal": "Sticky Grenade",
+      "field": "Munitions Box"
+     },
+     "notes": [],
+     "source_text": "Blood Rush and Stim keep the Data Spike carrier moving and healed on the run to the Comm Station. Fit a 35 or 50-round magazine as soon as you can. Fight on the move; its mobility is the whole point. Save the Rampage akimbo build for small maps like Shipment."
+    },
+    {
      "id": "wz-55-striga-versatile-0716c7",
      "type": "Versatile",
      "label": "Versatile",
@@ -14301,83 +14449,6 @@
      "site_kit": null,
      "notes": [],
      "source_text": "Slow for an SMG at 651 RPM, but easy to control and quick to handle. Suits players who prefer accurate shots to spraying."
-    },
-    {
-     "id": "wz-55-striga-close-range-6174ac",
-     "type": "Close Range",
-     "label": "Close Range",
-     "best_for": [
-      "Hijack",
-      "Hardpoint",
-      "Kill Confirmed",
-      "Drop Zone",
-      "Free-for-All",
-      "Grind",
-      "Possession",
-      "Infected",
-      "TDM",
-      "Frontline",
-      "Inflation",
-      "Hardcore"
-     ],
-     "best_for_source": "mode",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/hijack-striga-spike-runner",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "Striga Spike Runner",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/hijack-striga-spike-runner"
-      },
-      {
-       "site": "MW4 Intel",
-       "name": "Wz.55 Striga class",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/wz55-striga-class"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Muzzle",
-       "name": "330TC2 Gridlock",
-       "level": 28
-      },
-      {
-       "slot": "Barrel",
-       "name": "GW Sender 500",
-       "level": 5
-      },
-      {
-       "slot": "Laser",
-       "name": "XRK Clutch-LS",
-       "level": 8
-      },
-      {
-       "slot": "Rear Grip",
-       "name": "Matuzek 532-L Grip",
-       "level": 15
-      },
-      {
-       "slot": "Magazine",
-       "name": "35 Round Mag",
-       "level": 10
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": {
-      "perk1": "Quick Fix",
-      "perk2": "Blood Rush",
-      "perk3": "Scavenger",
-      "tactical": "Stim",
-      "lethal": "Sticky Grenade",
-      "field": "Munitions Box"
-     },
-     "notes": [],
-     "source_text": "Blood Rush and Stim keep the Data Spike carrier moving and healed on the run to the Comm Station. Fit a 35 or 50-round magazine as soon as you can. Fight on the move; its mobility is the whole point. Save the Rampage akimbo build for small maps like Shipment."
     }
    ],
    "patch_date": "2026-12-14",
@@ -14494,7 +14565,7 @@
      "name": "Striga Spike Runner",
      "mode": "Hijack",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/hijack-striga-spike-runner",
      "parts": [
       [
@@ -14552,7 +14623,7 @@
      "name": "Wz.55 Striga class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/wz55-striga-class",
      "parts": [
       [
@@ -14608,7 +14679,7 @@
      "Fight on the move; its mobility is the whole point.",
      "Save the Rampage akimbo build for small maps like Shipment."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -15130,6 +15201,69 @@
    },
    "variants": [
     {
+     "id": "x-58-nyx-versatile-e5812c",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/x-58-nyx-class",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "X-58 Nyx class",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/x-58-nyx-class"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Barrel",
+       "name": "Mugi HYU-90 228.6mm",
+       "level": null
+      },
+      {
+       "slot": "Laser",
+       "name": "QFL-S4.5",
+       "level": 4
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "Mire-50 Tac Grip",
+       "level": 7
+      },
+      {
+       "slot": "Stock",
+       "name": "No Stock",
+       "level": 17
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "BOK-980",
+       "level": 20
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": {
+      "perk1": "Ghost",
+      "perk2": "Ninja",
+      "perk3": "Battle Hardened",
+      "tactical": "Concussion Grenade",
+      "lethal": "Sticky Grenade",
+      "field": "Trophy System"
+     },
+     "notes": [],
+     "source_text": "Internally suppressed flanker; low recoil but short damage range. Flank; don't take fair head-on fights. Run Ghost to make full use of the built-in suppressor. The Void Apex is the reason to level it."
+    },
+    {
      "id": "x-58-nyx-versatile-bdff14",
      "type": "Versatile",
      "label": "Versatile",
@@ -15184,69 +15318,6 @@
      "site_kit": null,
      "notes": [],
      "source_text": "A steady 800 RPM with very little recoil. None of the top builds bother with a muzzle, which leaves all five slots for handling."
-    },
-    {
-     "id": "x-58-nyx-versatile-e5812c",
-     "type": "Versatile",
-     "label": "Versatile",
-     "best_for": [
-      "TDM",
-      "Frontline",
-      "Inflation",
-      "Hardcore"
-     ],
-     "best_for_source": "keyword",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/x-58-nyx-class",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "X-58 Nyx class",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/x-58-nyx-class"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Barrel",
-       "name": "Mugi HYU-90 228.6mm",
-       "level": null
-      },
-      {
-       "slot": "Laser",
-       "name": "QFL-S4.5",
-       "level": 4
-      },
-      {
-       "slot": "Underbarrel",
-       "name": "Mire-50 Tac Grip",
-       "level": 7
-      },
-      {
-       "slot": "Stock",
-       "name": "No Stock",
-       "level": 17
-      },
-      {
-       "slot": "Rear Grip",
-       "name": "BOK-980",
-       "level": 20
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": {
-      "perk1": "Ghost",
-      "perk2": "Ninja",
-      "perk3": "Battle Hardened",
-      "tactical": "Concussion Grenade",
-      "lethal": "Sticky Grenade",
-      "field": "Trophy System"
-     },
-     "notes": [],
-     "source_text": "Internally suppressed flanker; low recoil but short damage range. Flank; don't take fair head-on fights. Run Ghost to make full use of the built-in suppressor. The Void Apex is the reason to level it."
     }
    ],
    "patch_date": "2026-12-14",
@@ -15363,7 +15434,7 @@
      "name": "X-58 Nyx class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/x-58-nyx-class",
      "parts": [
       [
@@ -15419,7 +15490,7 @@
      "Run Ghost to make full use of the built-in suppressor.",
      "The Void Apex is the reason to level it."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -15902,6 +15973,69 @@
    },
    "variants": [
     {
+     "id": "csg-35-versatile-93245e",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/csg-35-class",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "CSG-35 class",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/csg-35-class"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "EXP Forage-Tac",
+       "level": 41
+      },
+      {
+       "slot": "Stock",
+       "name": "RASH-90 Heavy Stock",
+       "level": 14
+      },
+      {
+       "slot": "Guard",
+       "name": "TA Ration-424",
+       "level": 19
+      },
+      {
+       "slot": "Magazine",
+       "name": "40 Round Mag",
+       "level": 17
+      },
+      {
+       "slot": "Ammunition",
+       "name": "9mm Parabellum Overpressured",
+       "level": 6
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": {
+      "perk1": "Ghost",
+      "perk2": "Ninja",
+      "perk3": "Battle Hardened",
+      "tactical": "Concussion Grenade",
+      "lethal": "Sticky Grenade",
+      "field": "Trophy System"
+     },
+     "notes": [],
+     "source_text": "Close-range flanker; the 40-round mags let you clear a room without reloading. Fit the 40-round magazine first. Stay inside 10 metres where it matches the VEL. Try it in Warzone, where it performs better."
+    },
+    {
      "id": "csg-35-versatile-e94ad7",
      "type": "Versatile",
      "label": "Versatile",
@@ -15956,69 +16090,6 @@
      "site_kit": null,
      "notes": [],
      "source_text": null
-    },
-    {
-     "id": "csg-35-versatile-93245e",
-     "type": "Versatile",
-     "label": "Versatile",
-     "best_for": [
-      "TDM",
-      "Frontline",
-      "Inflation",
-      "Hardcore"
-     ],
-     "best_for_source": "keyword",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/csg-35-class",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "CSG-35 class",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/csg-35-class"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Muzzle",
-       "name": "EXP Forage-Tac",
-       "level": 41
-      },
-      {
-       "slot": "Stock",
-       "name": "RASH-90 Heavy Stock",
-       "level": 14
-      },
-      {
-       "slot": "Guard",
-       "name": "TA Ration-424",
-       "level": 19
-      },
-      {
-       "slot": "Magazine",
-       "name": "40 Round Mag",
-       "level": 17
-      },
-      {
-       "slot": "Ammunition",
-       "name": "9mm Parabellum Overpressured",
-       "level": 6
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": {
-      "perk1": "Ghost",
-      "perk2": "Ninja",
-      "perk3": "Battle Hardened",
-      "tactical": "Concussion Grenade",
-      "lethal": "Sticky Grenade",
-      "field": "Trophy System"
-     },
-     "notes": [],
-     "source_text": "Close-range flanker; the 40-round mags let you clear a room without reloading. Fit the 40-round magazine first. Stay inside 10 metres where it matches the VEL. Try it in Warzone, where it performs better."
     }
    ],
    "patch_date": "2026-12-14",
@@ -16076,7 +16147,7 @@
      "name": "CSG-35 class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/csg-35-class",
      "parts": [
       [
@@ -16132,7 +16203,7 @@
      "Stay inside 10 metres where it matches the VEL.",
      "Try it in Warzone, where it performs better."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity",
@@ -16688,6 +16759,83 @@
    },
    "variants": [
     {
+     "id": "rezi-12-close-range-949503",
+     "type": "Close Range",
+     "label": "Close Range",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore",
+      "Hardpoint",
+      "Hijack",
+      "Kill Confirmed",
+      "Drop Zone",
+      "Free-for-All",
+      "Grind",
+      "Possession",
+      "Infected"
+     ],
+     "best_for_source": "mode",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/rezi-12-class",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "Rezi 12 class",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/rezi-12-class"
+      },
+      {
+       "site": "MW4 Intel",
+       "name": "Rezi Enforcer Breacher",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/hardpoint-rezi-enforcer-breacher"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "Haebang Bulsae-10",
+       "level": 28
+      },
+      {
+       "slot": "Laser",
+       "name": "Schlager Visiv-5",
+       "level": 5
+      },
+      {
+       "slot": "Stock",
+       "name": "No Stock",
+       "level": 18
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "XRK Bygone-39",
+       "level": 51
+      },
+      {
+       "slot": "Ammunition",
+       "name": "12 Gauge Slug",
+       "level": 10
+      }
+     ],
+     "alternatives": [],
+     "apex_on": true,
+     "site_kit": {
+      "perk1": "Quick Fix",
+      "perk2": "Bomb Squad",
+      "perk3": "Battle Hardened",
+      "tactical": "Flash Grenade",
+      "lethal": "Sticky Grenade",
+      "field": "Trophy System"
+     },
+     "notes": [],
+     "source_text": "Enforcer objective breacher for explosive-heavy points and tight interiors. Run Ghost and Ninja to reach close range unseen. Use slugs or the Enforcer Apex if you play mid-size maps. Don't challenge long lanes; flank instead."
+    },
+    {
      "id": "rezi-12-versatile-ecc60c",
      "type": "Versatile",
      "label": "Versatile",
@@ -16742,83 +16890,6 @@
      "site_kit": null,
      "notes": [],
      "source_text": "A shotgun you can use from the first few levels. At the very end of the weapon ladder its Apex turns it into a pump-action that can fire explosive slugs, which reach well past normal shotgun range."
-    },
-    {
-     "id": "rezi-12-close-range-949503",
-     "type": "Close Range",
-     "label": "Close Range",
-     "best_for": [
-      "TDM",
-      "Frontline",
-      "Inflation",
-      "Hardcore",
-      "Hardpoint",
-      "Hijack",
-      "Kill Confirmed",
-      "Drop Zone",
-      "Free-for-All",
-      "Grind",
-      "Possession",
-      "Infected"
-     ],
-     "best_for_source": "mode",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/rezi-12-class",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "Rezi 12 class",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/rezi-12-class"
-      },
-      {
-       "site": "MW4 Intel",
-       "name": "Rezi Enforcer Breacher",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/hardpoint-rezi-enforcer-breacher"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Muzzle",
-       "name": "Haebang Bulsae-10",
-       "level": 28
-      },
-      {
-       "slot": "Laser",
-       "name": "Schlager Visiv-5",
-       "level": 5
-      },
-      {
-       "slot": "Stock",
-       "name": "No Stock",
-       "level": 18
-      },
-      {
-       "slot": "Rear Grip",
-       "name": "XRK Bygone-39",
-       "level": 51
-      },
-      {
-       "slot": "Ammunition",
-       "name": "12 Gauge Slug",
-       "level": 10
-      }
-     ],
-     "alternatives": [],
-     "apex_on": true,
-     "site_kit": {
-      "perk1": "Quick Fix",
-      "perk2": "Bomb Squad",
-      "perk3": "Battle Hardened",
-      "tactical": "Flash Grenade",
-      "lethal": "Sticky Grenade",
-      "field": "Trophy System"
-     },
-     "notes": [],
-     "source_text": "Enforcer objective breacher for explosive-heavy points and tight interiors. Run Ghost and Ninja to reach close range unseen. Use slugs or the Enforcer Apex if you play mid-size maps. Don't challenge long lanes; flank instead."
     }
    ],
    "patch_date": "2026-12-14",
@@ -16935,7 +17006,7 @@
      "name": "Rezi Enforcer Breacher",
      "mode": "Hardpoint",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/hardpoint-rezi-enforcer-breacher",
      "parts": [
       [
@@ -16996,7 +17067,7 @@
      "name": "Rezi 12 class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/rezi-12-class",
      "parts": [
       [
@@ -17055,7 +17126,7 @@
      "Use slugs or the Enforcer Apex if you play mid-size maps.",
      "Don't challenge long lanes; flank instead."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -17699,21 +17770,21 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-12-17",
-     "url": "https://infil.app/loadouts/warlord/",
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/warlord-class",
      "agree": 2,
      "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "Warlord class",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/warlord-class"
+      },
       {
        "site": "Infil",
        "name": "Endgame",
        "date": "2026-12-17",
        "url": "https://infil.app/loadouts/warlord/"
-      },
-      {
-       "site": "MW4 Intel",
-       "name": "Warlord class",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/warlord-class"
       }
      ],
      "parts": [
@@ -17744,7 +17815,7 @@
       }
      ],
      "alternatives": [],
-     "apex_on": false,
+     "apex_on": true,
      "site_kit": {
       "perk1": "Quick Fix",
       "perk2": "Ninja",
@@ -17754,7 +17825,7 @@
       "field": "Portable Radar"
      },
      "notes": [],
-     "source_text": "A late-unlocking shotgun with a very slow fire rate. Its Apex fires a blinding strobe at whoever you aim at, and it blocks optics and lasers."
+     "source_text": "Room-clearing shotgun; Ninja and Radar let you reach corners before they hear you. Top up shells between fights rather than reloading the full tube. Stick to tight interiors where one shot is all you need. Choose the Rezi 12 if you want a shotgun to win games."
     }
    ],
    "patch_date": "2026-12-14",
@@ -17874,7 +17945,7 @@
      "name": "Warlord class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/warlord-class",
      "parts": [
       [
@@ -17933,7 +18004,7 @@
      "Stick to tight interiors where one shot is all you need.",
      "Choose the Rezi 12 if you want a shotgun to win games."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -18452,6 +18523,78 @@
    },
    "variants": [
     {
+     "id": "finn-lmg-long-range-3218a0",
+     "type": "Long Range",
+     "label": "Long Range",
+     "best_for": [
+      "Domination",
+      "S&D",
+      "Ground War",
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "mode",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/domination-finn-flag-anchor",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "FiNN Flag Anchor",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/domination-finn-flag-anchor"
+      },
+      {
+       "site": "MW4 Intel",
+       "name": "FiNN LMG class",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/finn-lmg-class"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Optic",
+       "name": "SZ Prima-4 Dot",
+       "level": 54
+      },
+      {
+       "slot": "Laser",
+       "name": "SA Laz-500",
+       "level": 34
+      },
+      {
+       "slot": "Barrel",
+       "name": "FTAC Firebase-70 15\"",
+       "level": null
+      },
+      {
+       "slot": "Muzzle",
+       "name": "ZLR Reverb90",
+       "level": 19
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "Bruen Renegade Grip",
+       "level": 51
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": {
+      "perk1": "High Alert",
+      "perk2": "Bomb Squad",
+      "perk3": "Battle Hardened",
+      "tactical": "Smoke Grenade",
+      "lethal": "Proximity Mine",
+      "field": "Trophy System"
+     },
+     "notes": [],
+     "source_text": "Big belt and a mine on the flank route let one player lock down a held flag. Pre-aim before contact to hide the slow aim time. Use the 100 rounds to hold objectives without reloading. Fire in bursts with the Apex to avoid overheating."
+    },
+    {
      "id": "finn-lmg-versatile-0d8f07",
      "type": "Versatile",
      "label": "Versatile",
@@ -18506,78 +18649,6 @@
      "site_kit": null,
      "notes": [],
      "source_text": "The first LMG, open from player Lvl 4. A quiet, easy-to-handle build covers most fights, and its Apex pushes the fire rate higher at the risk of overheating."
-    },
-    {
-     "id": "finn-lmg-long-range-3218a0",
-     "type": "Long Range",
-     "label": "Long Range",
-     "best_for": [
-      "Domination",
-      "S&D",
-      "Ground War",
-      "TDM",
-      "Frontline",
-      "Inflation",
-      "Hardcore"
-     ],
-     "best_for_source": "mode",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/domination-finn-flag-anchor",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "FiNN Flag Anchor",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/domination-finn-flag-anchor"
-      },
-      {
-       "site": "MW4 Intel",
-       "name": "FiNN LMG class",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/finn-lmg-class"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Optic",
-       "name": "SZ Prima-4 Dot",
-       "level": 54
-      },
-      {
-       "slot": "Laser",
-       "name": "SA Laz-500",
-       "level": 34
-      },
-      {
-       "slot": "Barrel",
-       "name": "FTAC Firebase-70 15\"",
-       "level": null
-      },
-      {
-       "slot": "Muzzle",
-       "name": "ZLR Reverb90",
-       "level": 19
-      },
-      {
-       "slot": "Underbarrel",
-       "name": "Bruen Renegade Grip",
-       "level": 51
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": {
-      "perk1": "High Alert",
-      "perk2": "Bomb Squad",
-      "perk3": "Battle Hardened",
-      "tactical": "Smoke Grenade",
-      "lethal": "Proximity Mine",
-      "field": "Trophy System"
-     },
-     "notes": [],
-     "source_text": "Big belt and a mine on the flank route let one player lock down a held flag. Pre-aim before contact to hide the slow aim time. Use the 100 rounds to hold objectives without reloading. Fire in bursts with the Apex to avoid overheating."
     }
    ],
    "patch_date": "2026-12-14",
@@ -18694,7 +18765,7 @@
      "name": "FiNN Flag Anchor",
      "mode": "Domination",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/domination-finn-flag-anchor",
      "parts": [
       [
@@ -18747,7 +18818,7 @@
      "name": "FiNN LMG class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/finn-lmg-class",
      "parts": [
       [
@@ -18803,7 +18874,7 @@
      "Use the 100 rounds to hold objectives without reloading.",
      "Fire in bursts with the Apex to avoid overheating."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -19622,20 +19693,20 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/type-73-hardpoint-anchor",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Type 73 Hardpoint Anchor",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/type-73-hardpoint-anchor"
       },
       {
        "site": "MW4 Intel",
        "name": "Type 73 class",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/type-73-class"
       }
      ],
@@ -19883,7 +19954,7 @@
      "name": "Type 73 class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/type-73-class",
      "parts": [
       [
@@ -19937,7 +20008,7 @@
      "name": "Type 73 Hardpoint Anchor",
      "mode": "Hardpoint · Domination",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/type-73-hardpoint-anchor",
      "parts": [
       [
@@ -19992,7 +20063,7 @@
      "Use the Assault Apex for mid-range fights rather than holding points.",
      "Carry a fast secondary for close threats."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -20632,14 +20703,14 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/apoc-338-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "APOC-338 class",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/apoc-338-class"
       }
      ],
@@ -20895,7 +20966,7 @@
      "name": "APOC-338 class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/apoc-338-class",
      "parts": [
       [
@@ -20951,7 +21022,7 @@
      "Try the Praetor Apex for a marksman-style setup.",
      "Reload behind cover; the reload is very slow."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -21620,6 +21691,86 @@
    },
    "variants": [
     {
+     "id": "oris-8-6-versatile-7d7b2e",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore",
+      "S&D",
+      "Ground War",
+      "Domination"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/mojave-357-class",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "Mojave .357 class",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/mojave-357-class"
+      },
+      {
+       "site": "MW4 Intel",
+       "name": "Oris 8.6 Aggressive Sniper",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/oris-8-6-aggressive-sniper"
+      },
+      {
+       "site": "MW4 Intel",
+       "name": "Oris 8.6 class",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/oris-86-class"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Barrel",
+       "name": "EXP Crosstac 22\"",
+       "level": 37
+      },
+      {
+       "slot": "Laser",
+       "name": "XRK Clutch-LS",
+       "level": 57
+      },
+      {
+       "slot": "Bolt",
+       "name": "Lightfire-5 Quick Bolt",
+       "level": 45
+      },
+      {
+       "slot": "Optic",
+       "name": "Slimline Elite",
+       "level": 6
+      },
+      {
+       "slot": "Rear Grip",
+       "name": "Bruen R7-TC Grip",
+       "level": 30
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": {
+      "perk1": "Ghost",
+      "perk2": "Fast Hands",
+      "perk3": "Battle Hardened",
+      "tactical": "Smoke Grenade",
+      "lethal": "Sticky Grenade",
+      "field": "Trophy System"
+     },
+     "notes": [
+      "Schlager 7x (a scope above 1x) swapped for Slimline Elite (1x dot, Lv 6): no big scope rule"
+     ],
+     "source_text": "Revolver sidearm for marksman classes; Fast Hands hides its slow reload. Play inside about 22 metres, where one shot kills. Pre-aim chest height on corners and fire as soon as you aim. Practise in private matches; precision is everything."
+    },
+    {
      "id": "oris-8-6-versatile-3719da",
      "type": "Versatile",
      "label": "Versatile",
@@ -21676,86 +21827,6 @@
       "Cronen R808 (a scope above 1x) swapped for Slimline Elite (1x dot, Lv 6): no big scope rule"
      ],
      "source_text": "A ten-round marksman rifle built for careful shots at mid range. Its Apex adds three throwing knives on the receiver for quiet kills up close."
-    },
-    {
-     "id": "oris-8-6-versatile-7d7b2e",
-     "type": "Versatile",
-     "label": "Versatile",
-     "best_for": [
-      "TDM",
-      "Frontline",
-      "Inflation",
-      "Hardcore",
-      "S&D",
-      "Ground War",
-      "Domination"
-     ],
-     "best_for_source": "keyword",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/mojave-357-class",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "Mojave .357 class",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/mojave-357-class"
-      },
-      {
-       "site": "MW4 Intel",
-       "name": "Oris 8.6 Aggressive Sniper",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/oris-8-6-aggressive-sniper"
-      },
-      {
-       "site": "MW4 Intel",
-       "name": "Oris 8.6 class",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/oris-86-class"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Barrel",
-       "name": "EXP Crosstac 22\"",
-       "level": 37
-      },
-      {
-       "slot": "Laser",
-       "name": "XRK Clutch-LS",
-       "level": 57
-      },
-      {
-       "slot": "Bolt",
-       "name": "Lightfire-5 Quick Bolt",
-       "level": 45
-      },
-      {
-       "slot": "Optic",
-       "name": "Slimline Elite",
-       "level": 6
-      },
-      {
-       "slot": "Rear Grip",
-       "name": "Bruen R7-TC Grip",
-       "level": 30
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": {
-      "perk1": "Ghost",
-      "perk2": "Fast Hands",
-      "perk3": "Battle Hardened",
-      "tactical": "Smoke Grenade",
-      "lethal": "Sticky Grenade",
-      "field": "Trophy System"
-     },
-     "notes": [
-      "Schlager 7x (a scope above 1x) swapped for Slimline Elite (1x dot, Lv 6): no big scope rule"
-     ],
-     "source_text": "Revolver sidearm for marksman classes; Fast Hands hides its slow reload. Play inside about 22 metres, where one shot kills. Pre-aim chest height on corners and fire as soon as you aim. Practise in private matches; precision is everything."
     }
    ],
    "patch_date": "2026-12-02",
@@ -21872,7 +21943,7 @@
      "name": "Mojave .357 class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/mojave-357-class",
      "parts": [
       [
@@ -21926,7 +21997,7 @@
      "name": "Oris 8.6 Aggressive Sniper",
      "mode": "S&D · Larger maps",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/oris-8-6-aggressive-sniper",
      "parts": [
       [
@@ -21979,7 +22050,7 @@
      "name": "Oris 8.6 class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/oris-86-class",
      "parts": [
       [
@@ -22035,7 +22106,7 @@
      "Pre-aim chest height on corners and fire as soon as you aim.",
      "Practise in private matches; precision is everything."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -22988,6 +23059,69 @@
    },
    "variants": [
     {
+     "id": "mosin-nagant-versatile-3f3ef6",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/mosin-nagant-class",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "Mosin-Nagant class",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/mosin-nagant-class"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Muzzle",
+       "name": "330TC2 Gridlock",
+       "level": 37
+      },
+      {
+       "slot": "Barrel",
+       "name": "762 Dozor Barrel",
+       "level": 41
+      },
+      {
+       "slot": "Laser",
+       "name": "XRK Clutch-LS",
+       "level": 20
+      },
+      {
+       "slot": "Bolt",
+       "name": "TV-Light 7-Bolt",
+       "level": 57
+      },
+      {
+       "slot": "Stock",
+       "name": "Lockwood Eagle Stock",
+       "level": 27
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": {
+      "perk1": "Quick Fix",
+      "perk2": "Fast Hands",
+      "perk3": "Cold-Blooded",
+      "tactical": "Flash Grenade",
+      "lethal": "Sticky Grenade",
+      "field": "Seeker Drone"
+     },
+     "notes": [],
+     "source_text": "Bolt-action marksman; the Harpoon Apex adds a retrievable bayonet shot. Stay within about 40 metres to keep the one-shot kill. Pre-aim common routes instead of reacting. Carry a fast sidearm for anyone who closes the distance."
+    },
+    {
      "id": "mosin-nagant-versatile-b06282",
      "type": "Versatile",
      "label": "Versatile",
@@ -23039,69 +23173,6 @@
       "Cronen R808 dropped: iron sights only (no big scope rule)"
      ],
      "source_text": "An old bolt-action that still hits hard at long range. It is the last marksman rifle to unlock, and its Apex adds a bayonet you can fire at people and pick back up."
-    },
-    {
-     "id": "mosin-nagant-versatile-3f3ef6",
-     "type": "Versatile",
-     "label": "Versatile",
-     "best_for": [
-      "TDM",
-      "Frontline",
-      "Inflation",
-      "Hardcore"
-     ],
-     "best_for_source": "keyword",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/mosin-nagant-class",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "Mosin-Nagant class",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/mosin-nagant-class"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Muzzle",
-       "name": "330TC2 Gridlock",
-       "level": 37
-      },
-      {
-       "slot": "Barrel",
-       "name": "762 Dozor Barrel",
-       "level": 41
-      },
-      {
-       "slot": "Laser",
-       "name": "XRK Clutch-LS",
-       "level": 20
-      },
-      {
-       "slot": "Bolt",
-       "name": "TV-Light 7-Bolt",
-       "level": 57
-      },
-      {
-       "slot": "Stock",
-       "name": "Lockwood Eagle Stock",
-       "level": 27
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": {
-      "perk1": "Quick Fix",
-      "perk2": "Fast Hands",
-      "perk3": "Cold-Blooded",
-      "tactical": "Flash Grenade",
-      "lethal": "Sticky Grenade",
-      "field": "Seeker Drone"
-     },
-     "notes": [],
-     "source_text": "Bolt-action marksman; the Harpoon Apex adds a retrievable bayonet shot. Stay within about 40 metres to keep the one-shot kill. Pre-aim common routes instead of reacting. Carry a fast sidearm for anyone who closes the distance."
     }
    ],
    "patch_date": "2026-12-14",
@@ -23218,7 +23289,7 @@
      "name": "Mosin-Nagant class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/mosin-nagant-class",
      "parts": [
       [
@@ -23274,7 +23345,7 @@
      "Pre-aim common routes instead of reacting.",
      "Carry a fast sidearm for anyone who closes the distance."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -23717,6 +23788,69 @@
    },
    "variants": [
     {
+     "id": "mar-9-versatile-761f18",
+     "type": "Versatile",
+     "label": "Versatile",
+     "best_for": [
+      "TDM",
+      "Frontline",
+      "Inflation",
+      "Hardcore"
+     ],
+     "best_for_source": "keyword",
+     "label_note": null,
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/mar-9-class",
+     "agree": 1,
+     "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "MAR-9 class",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/mar-9-class"
+      }
+     ],
+     "parts": [
+      {
+       "slot": "Barrel",
+       "name": "Bruen Reaper-X",
+       "level": 22
+      },
+      {
+       "slot": "Laser",
+       "name": "SZ Gen.6 PEQ",
+       "level": 5
+      },
+      {
+       "slot": "Optic",
+       "name": "Slimline Elite",
+       "level": null
+      },
+      {
+       "slot": "Magazine",
+       "name": "10 Round Mag",
+       "level": null
+      },
+      {
+       "slot": "Underbarrel",
+       "name": "FSS Fireline Grip",
+       "level": null
+      }
+     ],
+     "alternatives": [],
+     "apex_on": false,
+     "site_kit": {
+      "perk1": "Ghost",
+      "perk2": "Fast Hands",
+      "perk3": "Battle Hardened",
+      "tactical": "Smoke Grenade",
+      "lethal": "Sticky Grenade",
+      "field": "Trophy System"
+     },
+     "notes": [],
+     "source_text": "Marksman picks at mid-long range; the MAR-9 Auto Apex is the one to level towards. Aim for the head; its headshot multiplier doubles damage. Tap at a steady rhythm rather than as fast as possible. Hold mid-to-long lanes and avoid tight interiors."
+    },
+    {
      "id": "mar-9-versatile-293c14",
      "type": "Versatile",
      "label": "Versatile",
@@ -23771,69 +23905,6 @@
      "site_kit": null,
      "notes": [],
      "source_text": "A marksman rifle you can pick up straight away. Its Apex at the top of the ladder converts it to full auto, so it fires much faster, but the recoil gets rougher."
-    },
-    {
-     "id": "mar-9-versatile-761f18",
-     "type": "Versatile",
-     "label": "Versatile",
-     "best_for": [
-      "TDM",
-      "Frontline",
-      "Inflation",
-      "Hardcore"
-     ],
-     "best_for_source": "keyword",
-     "label_note": null,
-     "date": "2026-12-14",
-     "url": "https://mw4intel.app/loadouts/mar-9-class",
-     "agree": 1,
-     "sources": [
-      {
-       "site": "MW4 Intel",
-       "name": "MAR-9 class",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/mar-9-class"
-      }
-     ],
-     "parts": [
-      {
-       "slot": "Barrel",
-       "name": "Bruen Reaper-X",
-       "level": 22
-      },
-      {
-       "slot": "Laser",
-       "name": "SZ Gen.6 PEQ",
-       "level": 5
-      },
-      {
-       "slot": "Optic",
-       "name": "Slimline Elite",
-       "level": null
-      },
-      {
-       "slot": "Magazine",
-       "name": "10 Round Mag",
-       "level": null
-      },
-      {
-       "slot": "Underbarrel",
-       "name": "FSS Fireline Grip",
-       "level": null
-      }
-     ],
-     "alternatives": [],
-     "apex_on": false,
-     "site_kit": {
-      "perk1": "Ghost",
-      "perk2": "Fast Hands",
-      "perk3": "Battle Hardened",
-      "tactical": "Smoke Grenade",
-      "lethal": "Sticky Grenade",
-      "field": "Trophy System"
-     },
-     "notes": [],
-     "source_text": "Marksman picks at mid-long range; the MAR-9 Auto Apex is the one to level towards. Aim for the head; its headshot multiplier doubles damage. Tap at a steady rhythm rather than as fast as possible. Hold mid-to-long lanes and avoid tight interiors."
     }
    ],
    "patch_date": "2026-12-14",
@@ -23950,7 +24021,7 @@
      "name": "MAR-9 class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/mar-9-class",
      "parts": [
       [
@@ -24006,7 +24077,7 @@
      "Tap at a steady rhythm rather than as fast as possible.",
      "Hold mid-to-long lanes and avoid tight interiors."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -24487,32 +24558,32 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/50-gs-class",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": ".50 GS class",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/50-gs-class"
       },
       {
        "site": "MW4 Intel",
        "name": "KG-7 + ISO Overkill",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/search-and-destroy-kg-7-iso-overkill"
       },
       {
        "site": "MW4 Intel",
        "name": "KG-7 Vulcan + ISO (Overkill)",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/kg-7-vulcan-iso-overkill"
       },
       {
        "site": "MW4 Intel",
        "name": "KG-7 Vulcan class",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/kg-7-vulcan-class"
       }
      ],
@@ -24736,7 +24807,7 @@
      "name": ".50 GS class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/50-gs-class",
      "parts": [
       [
@@ -24793,7 +24864,7 @@
      "name": "KG-7 Vulcan class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/kg-7-vulcan-class",
      "parts": [
       [
@@ -24850,7 +24921,7 @@
      "name": "KG-7 Vulcan + ISO (Overkill)",
      "mode": "Larger maps · S&D",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/kg-7-vulcan-iso-overkill",
      "parts": [
       [
@@ -24906,7 +24977,7 @@
      "name": "KG-7 + ISO Overkill",
      "mode": "Search & Destroy",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/search-and-destroy-kg-7-iso-overkill",
      "parts": [
       [
@@ -24964,7 +25035,7 @@
      "Carry a fast secondary for when an SMG reaches you.",
      "Reposition after two or three kills; snipers are easy to trace."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -25724,20 +25795,20 @@
      ],
      "best_for_source": "mode",
      "label_note": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/combat-outpost-signal-50-support",
      "agree": 1,
      "sources": [
       {
        "site": "MW4 Intel",
        "name": "Signal 50 Support",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/combat-outpost-signal-50-support"
       },
       {
        "site": "MW4 Intel",
        "name": "Signal 50 class",
-       "date": "2026-12-14",
+       "date": "2026-12-26",
        "url": "https://mw4intel.app/loadouts/signal-50-class"
       }
      ],
@@ -26086,7 +26157,7 @@
      "name": "Signal 50 Support",
      "mode": "Combat Outpost",
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/combat-outpost-signal-50-support",
      "parts": [
       [
@@ -26139,7 +26210,7 @@
      "name": "Signal 50 class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/signal-50-class",
      "parts": [
       [
@@ -26195,7 +26266,7 @@
      "Lead moving targets more than you would with the KG-7.",
      "Hold a lane instead of quickscoping around corners."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -26815,7 +26886,7 @@
    },
    "variants": [
     {
-     "id": "astaroth-57-versatile-55286f",
+     "id": "astaroth-57-versatile-7dbf8a",
      "type": "Versatile",
      "label": "Versatile",
      "best_for": [
@@ -26826,21 +26897,21 @@
      ],
      "best_for_source": "keyword",
      "label_note": null,
-     "date": "2026-12-17",
-     "url": "https://infil.app/loadouts/astaroth-57/",
+     "date": "2026-12-26",
+     "url": "https://mw4intel.app/loadouts/astaroth-57-class",
      "agree": 2,
      "sources": [
+      {
+       "site": "MW4 Intel",
+       "name": "Astaroth .57 class",
+       "date": "2026-12-26",
+       "url": "https://mw4intel.app/loadouts/astaroth-57-class"
+      },
       {
        "site": "Infil",
        "name": "Endgame",
        "date": "2026-12-17",
        "url": "https://infil.app/loadouts/astaroth-57/"
-      },
-      {
-       "site": "MW4 Intel",
-       "name": "Astaroth .57 class",
-       "date": "2026-12-14",
-       "url": "https://mw4intel.app/loadouts/astaroth-57-class"
       }
      ],
      "parts": [
@@ -26861,8 +26932,8 @@
       },
       {
        "slot": "Stock",
-       "name": "Cronen Strand-BG Stock",
-       "level": 28
+       "name": "Usenko V8-LKR",
+       "level": 3
       },
       {
        "slot": "Rear Grip",
@@ -26873,9 +26944,9 @@
      "alternatives": [
       {
        "slot": "Stock",
-       "name": "Usenko V8-LKR",
-       "level": 3,
-       "site": "MW4 Intel"
+       "name": "Cronen Strand-BG Stock",
+       "level": 28,
+       "site": "Infil"
       }
      ],
      "apex_on": false,
@@ -26888,7 +26959,7 @@
       "field": "Trophy System"
      },
      "notes": [],
-     "source_text": "A heavy-calibre sniper with a three-round magazine and the shortest ladder of the snipers, at 54 levels. Its Apex gives up the scope for a pulse that finds enemies behind cover."
+     "source_text": "Heavy anchor sniper; Claymore watches your flank while you hold the long lane. Hold the longest lanes; it can't quickscope. Reposition between shots; the reload is slow. Use the KG-7 Vulcan for more consistent results."
     }
    ],
    "patch_date": "2026-12-02",
@@ -27005,7 +27076,7 @@
      "name": "Astaroth .57 class",
      "mode": null,
      "kind": null,
-     "date": "2026-12-14",
+     "date": "2026-12-26",
      "url": "https://mw4intel.app/loadouts/astaroth-57-class",
      "parts": [
       [
@@ -27061,7 +27132,7 @@
      "Reposition between shots; the reload is slow.",
      "Use the KG-7 Vulcan for more consistent results."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -27657,7 +27728,7 @@
      "Try akimbo with a rifle primary for close-range backup.",
      "Fit a larger magazine; 13 rounds empties quickly."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -28191,7 +28262,7 @@
      "Keep fights inside 10 metres.",
      "Fit a larger magazine; 10 rounds runs out quickly."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -28783,7 +28854,7 @@
      "Use it to finish damaged enemies, not start fresh fights.",
      "Fit a larger magazine as soon as possible."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
@@ -29428,7 +29499,7 @@
      "Use it to finish wounded enemies at mid range.",
      "Avoid close fights where faster pistols win."
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-26"
    },
    "stale_sources": [
     "CODMunity"
